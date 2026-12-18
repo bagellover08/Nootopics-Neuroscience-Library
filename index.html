@@ -653,8 +653,6 @@ dd{margin:0}
 </style>
 <style>#saved-actions,.collection-row,.annotation{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap}
 #saved-actions .text,.collection-row .text{min-height:36px}
-#saved-actions .filter{gap:7px}
-#saved-actions button:disabled{color:var(--ink-faint);border-color:var(--rule);cursor:default;background:none}
 #saved-bar{margin:0 0 20px}
 .collection-row .filter{position:relative;display:inline-flex;align-items:center;gap:0;max-width:min(100%,330px);padding:0}
 .collection-row svg{position:absolute;left:12px}
@@ -678,13 +676,11 @@ dd{margin:0}
 #saved-form input[type=checkbox]{width:17px;height:17px;flex:none;appearance:auto}
 #saved-form .saved-label{display:block;margin-top:14px}
 .saved-label input,.saved-label textarea{display:block;color:var(--ink);background:var(--paper);margin-top:6px;border:1px solid var(--rule-strong);border-radius:var(--radius-s);width:100%;padding:9px 11px;font:400 16px/1.45 var(--font-ui);resize:vertical}
-#content #bib{min-height:42px;padding-inline:20px}
 .heading:has(#saved-actions:not([hidden])){flex-wrap:wrap}
 @media(max-width:600px){
  .heading:has(#saved-actions:not([hidden])){gap:6px;padding-bottom:10px;margin-bottom:12px}
  #saved-actions{width:100%;gap:6px}
  #saved-actions .text:first-child{padding-left:0}
- #cite{margin-left:auto}
  .collection-row{gap:0 8px}
  .collection-row .filter{max-width:calc(100% - 114px)}
  #saved-bar{margin-bottom:14px}
@@ -693,6 +689,51 @@ dd{margin:0}
  .annotation button{font-size:12px}
 }
 @media print{#saved-actions,#saved-bar,.annotation button{display:none}.annotation p{display:block}}
+
+/* Public result selection and file downloads. */
+#toolbar:has(#export-tools:not([hidden])){flex-wrap:wrap;gap:8px 16px}
+#toolbar #summary{margin-right:auto}
+#export-tools,#selection,#selection label,#export-options label{display:flex;align-items:center;gap:10px}
+#export-tools .filter{gap:7px}
+#export-tools button:disabled,#selection button:disabled{color:var(--ink-muted);opacity:.65;cursor:default;text-decoration:none;background:none}
+#selection{position:sticky;top:0;z-index:2;background:var(--paper);padding:7px 0;gap:4px 15px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);flex-wrap:wrap;font:400 13px/1.5 var(--font-ui)}
+#selection label,#export-options label,.pick-paper{cursor:pointer}
+#selected-count{margin-right:auto;color:var(--ink-muted);font-variant-numeric:tabular-nums}
+#selection input,.pick-paper input,#export-options input{appearance:auto;width:17px;height:17px;flex:none;cursor:pointer}
+.selecting article{position:relative;padding-left:34px}
+.pick-paper{display:flex;position:absolute;left:-6px;top:16px;width:34px;height:36px;align-items:center;padding-left:6px}
+.selecting article:has(.pick-paper :checked){background:var(--active)}
+#export-options{font:400 14px/1.5 var(--font-ui)}
+#export-options>label:first-child,#export-options legend{font-weight:600;font-size:14px;color:var(--ink)}
+#export-format{display:block;appearance:auto;cursor:pointer;background:var(--paper);border:1px solid var(--rule-strong);padding:8px 10px;width:100%;font-size:16px;margin:7px 0}
+#export-options #csv-headers{padding:6px 0}
+#export-options fieldset{margin:16px 0 6px}
+#export-options legend{padding:0 0 6px}
+#export-options fieldset label{gap:10px;font-size:14px;border-top:1px solid var(--rule);color:var(--ink);padding:9px 0}
+#export-options fieldset label:has(:disabled){color:var(--ink-muted);cursor:default}
+#export-options fieldset label span{margin-left:auto;font-variant-numeric:tabular-nums}
+#choose-papers{padding-left:0}
+#export-options .saved-help{margin:4px 0}
+#export-hint{padding-top:12px}
+@media(max-width:680px),(min-width:841px) and (max-width:945px){
+ #export-tools{width:100%;justify-content:space-between}
+ #export-tools .text{padding-left:0}
+ #export-tools button{font-size:13px;min-height:36px}
+}
+@media(max-width:600px){
+ #selection{font-size:12px;gap:4px 10px}
+ #selection .text{padding-inline:0}
+ #selection label{gap:5px}
+ .selecting article{padding-left:26px}
+ .pick-paper{top:10px;width:30px}
+}
+@media print{#export-tools,#selection,.pick-paper{display:none}.selecting article{padding-left:0}}
+
+@media(max-width:370px){
+ #saved-form:has(#export-options) .actions{gap:6px}
+ #saved-form:has(#export-options) .primary{padding-inline:10px;font-size:13px}
+ #saved-form:has(#export-options) .text{padding-inline:2px}
+}
 </style></head>
 <body><svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
 <symbol id="BookOpen" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
@@ -1027,7 +1068,57 @@ const Reading = (() => {
     return '@' + (article ? 'article' : 'misc') + '{' + citeKey + ',\n' +
       fields.filter(([,v]) => v).map(([k,v]) => '  ' + k + ' = {' + (k==='author'?v:tex(v)) + '}').join(',\n') + '\n}\n';
   }
-  return {key, maxBytes, empty, uniqueName, rename, encode, decode, merge, comparePublished, citation};
+  // An explicit field list keeps reading notes, collection names and the search index private.
+  const columns = {
+    title:'Title', authors:'Authors', journal:'Journal', publication_date:'Publication date',
+    doi:'DOI', pmid:'PMID', url:'Source URL', study_type:'Study type', topic:'Research topic',
+    compounds:'Compounds', preprint:'Preprint', retracted:'Retracted',
+    first_shared:'First shared', shares:'Shares'
+  };
+  function record(row) {
+    const identifier = row.identifier || '';
+    return {
+      title:row.title || null, authors:row.authors || [], journal:row.journal || null,
+      publication_date:row.published || (row.year ? String(row.year) : null),
+      doi:row.doi || (identifier.startsWith('DOI ') ? identifier.slice(4) : null),
+      pmid:row.pmid || (identifier.startsWith('PMID ') ? identifier.slice(5) : null),
+      url:row.url, study_type:row.study_type || null, topic:row.topic || null,
+      compounds:row.compounds || [], preprint:!!row.preprint, retracted:!!row.retracted,
+      first_shared:row.first_shared || null, shares:row.shares ?? null
+    };
+  }
+  function csvCell(value) {
+    let text = Array.isArray(value) ? value.join('; ') : String(value ?? '');
+    // Quoting alone does not prevent a spreadsheet from evaluating a formula.
+    if (/^[\s\u0000-\u001f]*[=+\-@＝＋－＠]/u.test(text)) text = "'" + text;
+    return '"' + text.replaceAll('"','""') + '"';
+  }
+  function serialize(items, type, headers=true) {
+    if (type === 'json') return JSON.stringify(items.map(record));
+    if (type === 'csv') {
+      const keys = Object.keys(columns);
+      const lines = headers ? [Object.values(columns).map(csvCell).join(',')] : [];
+      for (const item of items) {
+        const data = record(item);
+        lines.push(keys.map(k=>csvCell(data[k])).join(','));
+      }
+      // The UTF-8 byte order mark lets Excel recognize accented names and Greek letters.
+      return '\uFEFF' + lines.join('\r\n') + '\r\n';
+    }
+    if (type !== 'ris' && type !== 'bib') throw Error('Choose a supported format.');
+    return items.map(row=>citation(row,type)).join(type === 'ris' ? '\r\n' : '\n');
+  }
+  function filename(opts, scope, type, now=new Date()) {
+    const slug = value => String(value).normalize('NFKD').replace(/\p{M}/gu,'')
+      .toLowerCase().replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'');
+    const terms = [opts.q, opts.compound, opts.topic, opts.study_type, opts.author, opts.journal, opts.year]
+      .filter(Boolean).map(slug).filter(Boolean).join('_');
+    const name = [...terms].slice(0,48).join('').replace(/[-_]+$/,'') || 'results';
+    const day = [now.getFullYear(),now.getMonth()+1,now.getDate()].map(n=>String(n).padStart(2,'0')).join('-');
+    const suffix = scope==='page' ? 'page-'+(opts.offset/opts.limit+1) : scope==='selected' ? 'selected' : '';
+    return [opts.kind==='saved'?'saved':'', name, suffix, day].filter(Boolean).join('_')+'.'+type;
+  }
+  return {key, maxBytes, empty, uniqueName, rename, encode, decode, merge, comparePublished, citation, serialize, filename};
 })();
 if (typeof module !== 'undefined') module.exports = Reading;
 
@@ -1148,7 +1239,7 @@ function createShelf() {
       (choices ? '<fieldset><legend>Collections</legend><div>' + choices + '</div></fieldset>' : '') +
       nameInput('New collection (optional)') +
       '<label class="saved-label">Personal note<textarea id="paper-note" maxlength="10000" rows="4" placeholder="What would you like to remember?"></textarea></label>' +
-      '<p class="saved-help">Stored in this browser. Notes are included in backups and left out of citation exports.</p>',
+      '<p class="saved-help">Stored in this browser. Notes are included in backups and left out of result exports.</p>',
       item ? 'Save changes' : 'Save paper', () => {
         const next = structuredClone(list);
         const groups = Array.from($('saved-form').querySelectorAll(':checked'), el => list.collections[el.value]);
@@ -1242,19 +1333,139 @@ function createShelf() {
       }
     };
   }
-  function citations(items) {
-    showDialog('Saved papers', 'Export citations',
-      '<p>Export ' + number(items.length) + (items.length === 1 ? ' matching paper' : ' matching papers') +
-      ' across all result pages. Personal notes and collection names stay out of the file.</p>' +
-      '<div class="actions"><button class="primary" id="ris">RIS for Zotero</button><button class="filter" id="bib">BibTeX</button></div>' +
-      '<h3 class="tr-h3">Using Zotero</h3><p>Choose File → Import → A file, then select the downloaded RIS file.</p>' +
-      '<p class="saved-help">Exports include author names, publication dates and identifiers when available. Check incomplete entries against the original papers before citing.</p>');
-    for (const type of ['ris','bib']) $(type).onclick = () => {
-      download('citations.' + type, items.map(r => Reading.citation(r,type)).join(type === 'ris' ? '\r\n' : '\n'),
-        type === 'ris' ? 'application/x-research-info-systems' : 'application/x-bibtex');
+  // Selections belong to one search. Sort order and pagination can change independently.
+  const picked = new Set();
+  let selecting = false, previousSearch, total = 0;
+  const tools = document.createElement('div');
+  tools.id = 'export-tools';
+  tools.innerHTML = '<button class="text" id="select-papers" aria-pressed="false">Select papers</button>'+
+    '<button class="filter" id="export-results" aria-haspopup="dialog">'+
+    '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Export results</button>';
+  $('toolbar').append(tools);
+  const selection = document.createElement('div');
+  selection.id = 'selection';
+  selection.innerHTML = '<label><input type="checkbox" id="select-page">Select page</label>'+
+    '<span role="status" id="selected-count"></span><button id="export-picked" class="text">Export selected</button>';
+  $('results').before(selection);
+  function updateCount() {
+    const count = rows.filter(r=>picked.has(r.url)).length;
+    $('select-page').checked = count === rows.length && count > 0;
+    $('select-page').indeterminate = count > 0 && count < rows.length;
+    $('selected-count').textContent = number(picked.size)+' selected';
+    $('export-picked').disabled = !picked.size;
+  }
+  function paintSelection() {
+    selection.hidden = !selecting;
+    $('select-papers').textContent = selecting ? 'Cancel selection' : 'Select papers';
+    $('select-papers').setAttribute('aria-pressed', String(selecting));
+    $('results').classList.toggle('selecting', selecting);
+    $('results').querySelectorAll('.pick-paper').forEach(label=>label.remove());
+    if (!selecting) return;
+    $('results').querySelectorAll('article').forEach((article,i)=>{
+      const row = rows[i];
+      const label = document.createElement('label');
+      label.className = 'pick-paper';
+      const input = document.createElement('input');
+      input.type = 'checkbox';
+      input.setAttribute('aria-label','Select '+title(row));
+      input.checked = picked.has(row.url);
+      input.onchange = ()=>{
+        if (input.checked) picked.add(row.url);
+        else picked.delete(row.url);
+        updateCount();
+      };
+      label.append(input);
+      article.firstElementChild.prepend(label);
+    });
+    updateCount();
+  }
+  function results(count) {
+    if ($('all-saved')) $('all-saved').onclick = () => { selected = ''; section('saved'); };
+    const visible = ['papers','saved'].includes(page.kind);
+    const searchKey = JSON.stringify([page.kind, page.q, selected, ...available(page.kind).map(k=>page[k])]);
+    if (searchKey !== previousSearch || !count) {
+      selecting = false;
+      picked.clear();
+    } else if (page.kind === 'saved') {
+      for (const url of picked) if (!matches(url)) picked.delete(url);
+    }
+    previousSearch = searchKey;
+    total = count;
+    tools.hidden = !visible;
+    $('export-results').disabled = $('select-papers').disabled = !total;
+    paintSelection();
+  }
+  $('select-papers').onclick = ()=>{
+    search(false);
+    if (!total) return;
+    selecting = !selecting;
+    picked.clear();
+    paintSelection();
+  };
+  $('select-page').onchange = ev=>{
+    for (const row of rows) {
+      if (ev.target.checked) picked.add(row.url);
+      else picked.delete(row.url);
+    }
+    paintSelection();
+  };
+  const formats = {
+    csv:['CSV','Spreadsheets','text/csv;charset=utf-8'],
+    ris:['RIS','Zotero or EndNote','application/x-research-info-systems'],
+    bib:['BibTeX','LaTeX','application/x-bibtex'],
+    json:['JSON','Data analysis','application/json']
+  };
+  function exportResults() {
+    // Flush a pending type-ahead search before taking the export snapshot.
+    search(false);
+    if (!total) return announce('No papers match this search.');
+    const options = {...page,limit,sort:$('sort').value};
+    const all = find(papers,options,true).items;
+    const groups = {all, page:rows, selected:all.filter(row=>picked.has(row.url))};
+    const initial = groups.selected.length ? 'selected' : 'all';
+    const scopes = {all:'All matching results',page:'Current page',selected:'Selected papers'};
+    const choice = ([key,name])=>'<label><input type="radio" name="scope" value="'+key+'"'+
+      (key===initial?' checked':'')+(groups[key].length?'':' disabled')+'>'+name+
+      '<span>'+number(groups[key].length)+'</span></label>';
+    form(keys[page.kind], 'Export results',
+      '<div id="export-options"><label for="export-format">File format</label>'+
+      '<select id="export-format">'+Object.entries(formats).map(([key,[name,usage]])=>
+        '<option value="'+key+'">'+name+' — '+usage+'</option>').join('')+'</select>'+
+      '<label id="csv-headers"><input type="checkbox" checked id="include-headers">Include column headers</label>'+
+      '<fieldset><legend>Which papers?</legend>'+Object.entries(scopes).map(choice).join('')+'</fieldset>'+
+      (!groups.selected.length?'<button type="button" class="text" id="choose-papers">Choose papers across pages</button>':'')+
+      '<p class="saved-help" id="export-hint"></p>'+
+      '<p class="saved-help">Notes and collection names stay private.</p></div>',
+      'Export', ()=>{
+        const type = $('export-format').value;
+        const scope = $('saved-form').elements.scope.value;
+        const items = groups[scope];
+        if (!items.length) return error('Select at least one paper.');
+        download(Reading.filename(options,scope,type), Reading.serialize(items,type,$('include-headers').checked), formats[type][2]);
+        $('dialog').close();
+      });
+    function update() {
+      const type = $('export-format').value;
+      const count = groups[$('saved-form').elements.scope.value].length;
+      $('csv-headers').hidden = type !== 'csv';
+      $('saved-form').querySelector('.primary').textContent = 'Export '+number(count)+(count===1?' paper':' papers');
+      $('export-hint').textContent = {
+        csv:'Authors and compounds are separated by semicolons within each cell.',
+        ris:'In Zotero, choose File → Import → A file, then select the RIS file.',
+        bib:'Check incomplete entries against the original papers before citing.',
+        json:'For a restorable copy of saved papers and notes, use Back up in Saved.'
+      }[type];
+    }
+    $('saved-form').onchange = update;
+    update();
+    if ($('choose-papers')) $('choose-papers').onclick = ()=>{
       $('dialog').close();
+      selecting = true;
+      paintSelection();
+      $('select-page').focus();
     };
   }
+  $('export-results').onclick = $('export-picked').onclick = exportResults;
   function display() {
     const visible = page.kind === 'saved';
     actions.hidden = bar.hidden = !visible;
@@ -1267,11 +1478,9 @@ function createShelf() {
       if (!urls.has(url)) { missing++; continue; }
       for (const name of item.collections) counts.set(name, counts.get(name) + 1);
     }
-    actions.innerHTML = '<button class="text" id="backup">Back up</button><button class="text" id="restore">Import</button>' +
-      '<button class="filter" id="cite">' + icon('FileText') + 'Export citations</button>';
+    actions.innerHTML = '<button class="text" id="backup">Back up</button><button class="text" id="restore">Import</button>';
     $('backup').onclick = backup;
     $('restore').onclick = restore;
-    $('cite').onclick = () => citations(find(papers, {...page, sort:$('sort').value}, true).items);
     bar.innerHTML = '<div class="collection-row"><label class="filter">' + icon('BookMarked') +
       '<select aria-label="Collection" id="collection"><option value="">All saved papers (' +
       number(list.papers.size - missing) + ')</option>' +
@@ -1298,10 +1507,6 @@ function createShelf() {
       '<button class="text" id="all-saved">View all saved papers</button>');
     return message('No saved papers yet', 'Select the bookmark beside a paper, or import a backup from another device.',
       '<button class="text" id="browse">Browse papers</button>');
-  }
-  function results(count) {
-    $('cite').disabled = !count;
-    if ($('all-saved')) $('all-saved').onclick = () => { selected = ''; section('saved'); };
   }
   return {display, results, emptyMessage, matches, edit, toggle, annotation, has:url => list.papers.has(url)};
 }
@@ -1359,7 +1564,7 @@ $('about').onclick=()=>showDialog('About the library','NooTopics Neuroscience Li
  '<h3 class="tr-h3">Finding research</h3><p>Enter keywords or a paper identifier. Combine filters to narrow the results. Select a title for details or use the diagonal arrow to open the source.</p>'+
  (local?'<p>All links includes nonacademic resources. Anecdotes contain private member reports. Keep this information on your Mac.</p>':'<p>Search by researcher name or use Author and Journal to narrow the list. Select an author in a paper’s details to see other papers credited to that name. Different researchers can share a name.</p>'+
  '<p>Publication dates can reflect online publication. Some sources supply only a month or year. The same paper may appear under several source links.</p>'+
- '<p>Bookmark a paper, then choose Organize to add it to collections or write a note. Saved papers stay in this browser. Back up from Saved before clearing site data or changing devices. Export citations there for Zotero or BibTeX.</p>')+
+ '<p>Bookmark a paper, then choose Organize to add it to collections or write a note. Saved papers stay in this browser. Back up from Saved before clearing site data or changing devices. Use Export results in Papers or Saved for CSV, RIS, BibTeX or JSON. Select papers to choose across pages. Changing the search, filters or collection clears the selection.</p>')+
  '<p class="tr-remark"><strong class="tr-remark__title">Note.</strong>Topics and study types are assigned automatically and may be inaccurate. Check the original source before drawing conclusions.</p>');
 
 function preparePublic(){
@@ -1648,7 +1853,7 @@ async function render(){
     $('summary').textContent=(result.total?number(page.offset+1)+'–'+number(page.offset+rows.length)+' of ':'')+number(result.total)+(result.total===1?' result':' results');
     $('results').innerHTML=rows.map(rowHtml).join('')||(page.kind==='saved' && shelf.emptyMessage())||
       message('No matches','Try fewer words or remove a filter.','<button class="text" data-reset>Clear search and filters</button>');
-    if(page.kind==='saved')shelf.results(result.total);
+    shelf?.results(result.total);
     if($('browse'))$('browse').onclick=()=>section('papers');
     pagination(result.total);
   }catch(err){
