@@ -1,0 +1,25 @@
+---
+title: "Archive glossary"
+description: "These terms distinguish search results from material you save."
+type: reference
+applies_to: "offline-01d78b59462c"
+last_verified: null
+---
+
+# Archive glossary
+
+These terms distinguish search results from material you save.
+
+- **Backup:** Private JSON file of saved URLs, notes and collections.
+- **Collection:** Named group of saved paper URLs.
+- **DOI:** Digital object identifier, used here to locate research records.
+- **Export:** Download of results without private reading notes. Threads include other participants’ replies.
+- **Manifest:** Record of a compound package’s dataset, selected categories, matching rules and counts.
+- **First shared:** When a link first appeared in the indexed material, distinct from publication date.
+- **PMID:** PubMed identifier for a bibliographic record.
+- **Snapshot:** Fixed set of records embedded in one archive file.
+- **Thread:** Group of messages displayed together in Anecdotes.
+
+## Related
+
+[Data flow](concepts/overview.md) · [Why the reader works offline](concepts/design-decisions.md)

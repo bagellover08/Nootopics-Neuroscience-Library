@@ -1,0 +1,17 @@
+product: NooTopics Neuroscience Library (Member archive)
+version_documented: "offline-01d78b59462c"
+commit: null
+dataset_source_commit: 56dbda5b089a0314012c14e2c737f951446eb490
+html_sha256: 01d78b59462cf582132192d2295c874be4f0eb61539ddfceb6969c1cee949345
+one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
+audiences: [reader, contributor]
+platforms: [JavaScript-enabled browser; minimum versions unspecified]
+install_methods: {recommended: Open the downloaded HTML file}
+config: {locations: [URL fragment, browser storage], precedence: independent settings}
+terminology: {backup: private saved data, export: downloaded results including conversation context where applicable, thread: grouped messages}
+top_tasks: [find papers, search members, download compound records, trace discussions, export references, move saved papers]
+ranking_basis: Interface and About text, not usage analytics
+common_failures: [No matches, Search unavailable, unreadable backup, temporary storage, missing saved papers]
+audit: The original dataset source commit contains only the generated reader. Keep the in-page About dialog. Local operator documents describe a separate project.
+open_questions: [Browser support policy, project license, private reporting channel]
+phases: [discovery, architecture, quickstart, reference, guides, tutorial, explanation, supporting, verification, report]

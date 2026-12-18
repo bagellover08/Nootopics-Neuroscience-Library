@@ -1,0 +1,2168 @@
+{
+  "version": "offline-01d78b59462c",
+  "commit": null,
+  "dataset_source_commit": "56dbda5b089a0314012c14e2c737f951446eb490",
+  "html_sha256": "01d78b59462cf582132192d2295c874be4f0eb61539ddfceb6969c1cee949345",
+  "items": [
+    {
+      "kind": "fragment_example",
+      "name": "#view=papers&q=caffeine",
+      "source": "index.html:2040",
+      "facts": {
+        "total": 589
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "control",
+      "name": "Skip to results",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "About the library",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Dark mode",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Light mode",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Close",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Search",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Search library",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Clear all",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Previous",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Next",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Show more",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Open source",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "/",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Enter",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "control",
+      "name": "Escape",
+      "source": "index.html:937",
+      "facts": {
+        "context": "Reader navigation and dialogs"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
+    },
+    {
+      "kind": "view",
+      "name": "Papers",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "view",
+      "name": "Topics",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "view",
+      "name": "Compounds",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "view",
+      "name": "Anecdotes",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "view",
+      "name": "All links",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "view",
+      "name": "Saved",
+      "source": "index.html:2026",
+      "facts": {
+        "context": "Section buttons reset the search"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Topic",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Compound",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Study type",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Publication year",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Author",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Journal",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Source",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Channel",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Server",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Member",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "First-hand only",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "filter",
+      "name": "Mentions a dose",
+      "source": "index.html:2032",
+      "facts": {
+        "context": "One value per field"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Recently shared",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Relevance",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Newest publication",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Most shared",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "A–Z",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Most links",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Most anecdotes",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Newest first",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Oldest first",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "sort",
+      "name": "Longest threads",
+      "source": "index.html:2083",
+      "facts": {
+        "context": "Choices depend on section and query"
+      },
+      "doc_anchor": "reference/reader.md#sections"
+    },
+    {
+      "kind": "control",
+      "name": "Record details",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Related compounds",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Community discussion",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "View paper",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Read earlier thread",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Back to later thread",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Preprint",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "Retracted",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "control",
+      "name": "First-hand report",
+      "source": "index.html:1703",
+      "facts": {
+        "context": "Conditional detail fields or actions"
+      },
+      "doc_anchor": "reference/reader.md#details"
+    },
+    {
+      "kind": "fragment",
+      "name": "view",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "papers",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "topics",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "compounds",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "anecdotes",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "links",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "saved",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "q",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "sort",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "offset",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "author",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "journal",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "year",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "study_type",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "topic",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "compound",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "source",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "channel",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "server",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "member",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "firsthand",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "dose",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "yes",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "recent",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "relevance",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "shares",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "name",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "newest",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "oldest",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "longest",
+      "source": "index.html:2040",
+      "facts": {
+        "context": "URL fragment, restricted by active section"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "storage",
+      "name": "nt.theme",
+      "source": "index.html:1237",
+      "facts": {
+        "context": "Browser storage, legacy saved array only when new key absent"
+      },
+      "doc_anchor": "reference/files.md#storage"
+    },
+    {
+      "kind": "storage",
+      "name": "nt.nootopics.reading.v1",
+      "source": "index.html:1237",
+      "facts": {
+        "context": "Browser storage, legacy saved array only when new key absent"
+      },
+      "doc_anchor": "reference/files.md#storage"
+    },
+    {
+      "kind": "storage",
+      "name": "nt.saved",
+      "source": "index.html:1237",
+      "facts": {
+        "context": "Browser storage, legacy saved array only when new key absent"
+      },
+      "doc_anchor": "reference/files.md#storage"
+    },
+    {
+      "kind": "storage",
+      "name": "localStorage",
+      "source": "index.html:1237",
+      "facts": {
+        "context": "Browser storage, legacy saved array only when new key absent"
+      },
+      "doc_anchor": "reference/files.md#storage"
+    },
+    {
+      "kind": "control",
+      "name": "Save paper",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Remove from saved",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Remove paper",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Organize & add note",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Organize & edit note",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "New collection (optional)",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Personal note",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Save changes",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Collection",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "All saved papers",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "New collection",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Create collection",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Rename",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Delete collection",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Discard your unsaved note changes?",
+      "source": "index.html:1304",
+      "facts": {
+        "context": "Saved paper management"
+      },
+      "doc_anchor": "reference/files.md#organizing"
+    },
+    {
+      "kind": "control",
+      "name": "Back up",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Download backup",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Import",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Choose backup",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Merge backup",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Download original data",
+      "source": "index.html:1389",
+      "facts": {
+        "context": "Private data transfer or recovery"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "nootopics-saved",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "format",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "version",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "collections",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "papers",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "url",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "field",
+      "name": "note",
+      "source": "index.html:1011",
+      "facts": {
+        "context": "Backup v1"
+      },
+      "doc_anchor": "reference/files.md#backups"
+    },
+    {
+      "kind": "control",
+      "name": "Select papers",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Paper results only"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Cancel selection",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Select page",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Export selected",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Export results",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "File format",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Include column headers",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "All matching results",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Current page",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Selected papers",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Paper results only"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Choose papers across pages",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Paper results only"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "CSV",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "RIS",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Paper results only"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "BibTeX",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Paper results only"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "JSON",
+      "source": "index.html:1441",
+      "facts": {
+        "context": "Result export controls for all sections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "title",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "authors",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "journal",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "publication_date",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "doi",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "pmid",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "url",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "study_type",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "topic",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "compounds",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "preprint",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "retracted",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "first_shared",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "shares",
+      "source": "index.html:1094",
+      "facts": {
+        "context": "JSON result fields in CSV order"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "file",
+      "name": "index.html",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "dataset",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "community",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "rows",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "anec",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "anecAuthors",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "compoundCats",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "sources",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "channels",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "servers",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "studyTypes",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "file",
+      "name": "subtopics",
+      "source": "index.html:984",
+      "facts": {
+        "context": "Embedded snapshot"
+      },
+      "doc_anchor": "reference/files.md#archive"
+    },
+    {
+      "kind": "error",
+      "name": "Turn on JavaScript to search the library.",
+      "source": "index.html:976",
+      "facts": {
+        "context": "Enable JavaScript and reopen the complete file."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Could not load the library",
+      "source": "index.html:2312",
+      "facts": {
+        "context": "Enable JavaScript and reopen the complete file."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Refresh this page to try again.",
+      "source": "index.html:2312",
+      "facts": {
+        "context": "Enable JavaScript and reopen the complete file."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Search unavailable",
+      "source": "index.html:2300",
+      "facts": {
+        "context": "Reset the search. If it repeats, check the file version."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Reset search",
+      "source": "index.html:2300",
+      "facts": {
+        "context": "Reset the search. If it repeats, check the file version."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "No matches",
+      "source": "index.html:2133",
+      "facts": {
+        "context": "Remove a constraint or switch sections."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Try fewer words or remove a filter.",
+      "source": "index.html:2293",
+      "facts": {
+        "context": "Remove a constraint or switch sections."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "No matches. Try another name or clear a filter.",
+      "source": "index.html:2133",
+      "facts": {
+        "context": "Remove a constraint or switch sections."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "No results match this search.",
+      "source": "index.html:1527",
+      "facts": {
+        "context": "Remove a constraint or switch sections."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "No saved papers yet",
+      "source": "index.html:1617",
+      "facts": {
+        "context": "Save a paper or assign it to this collection."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "This collection is empty",
+      "source": "index.html:1615",
+      "facts": {
+        "context": "Save a paper or assign it to this collection."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Select at least one paper.",
+      "source": "index.html:1551",
+      "facts": {
+        "context": "Check a paper before exporting."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Enter a collection name.",
+      "source": "index.html:1308",
+      "facts": {
+        "context": "Use a nonempty, distinct collection name."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "A collection with that name already exists.",
+      "source": "index.html:1002",
+      "facts": {
+        "context": "Use a nonempty, distinct collection name."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Saved data could not be read. Changes are paused to protect the original.",
+      "source": "index.html:1250",
+      "facts": {
+        "context": "Preserve the original via **Download original data**. Do not clear storage."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Changes are paused because saved data could not be read.",
+      "source": "index.html:1276",
+      "facts": {
+        "context": "Preserve the original via **Download original data**. Do not clear storage."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Changes are only in this tab. Back up before leaving, or enable browser storage and try again.",
+      "source": "index.html:1251",
+      "facts": {
+        "context": "Back up before closing the tab."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Saved in this tab only. Make a backup before leaving.",
+      "source": "index.html:1289",
+      "facts": {
+        "context": "Back up before closing the tab."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Saved papers changed in another tab. Copy any edits, close this window and try again.",
+      "source": "index.html:1278",
+      "facts": {
+        "context": "Copy your draft elsewhere, close the dialog and reopen the paper."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "This list is too large. Try a smaller backup or shorter notes.",
+      "source": "index.html:1281",
+      "facts": {
+        "context": "Reduce note size or use a smaller backup."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Choose a backup under 16 MB.",
+      "source": "index.html:1426",
+      "facts": {
+        "context": "Reduce note size or use a smaller backup."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "File too large",
+      "source": "index.html:1407",
+      "facts": {
+        "context": "Reduce note size or use a smaller backup."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Choose a valid NooTopics backup (.json).",
+      "source": "index.html:993",
+      "facts": {
+        "context": "Use an intact backup, not a result export. For a rejected collection name, check the name limits."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Could not read this backup. Choose a NooTopics JSON file. Nothing has changed.",
+      "source": "index.html:1426",
+      "facts": {
+        "context": "Use an intact backup, not a result export. For a rejected collection name, check the name limits."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Choose a supported format.",
+      "source": "index.html:1130",
+      "facts": {
+        "context": "Choose a listed export format."
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "control",
+      "name": "Member search mode",
+      "source": "index.html:2073",
+      "facts": {
+        "context": "Member filter in Anecdotes"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "control",
+      "name": "Messages by member",
+      "source": "index.html:2073",
+      "facts": {
+        "context": "Member filter in Anecdotes"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "control",
+      "name": "Threads started by member",
+      "source": "index.html:2073",
+      "facts": {
+        "context": "Member filter in Anecdotes"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "control",
+      "name": "Threads involving member",
+      "source": "index.html:2073",
+      "facts": {
+        "context": "Member filter in Anecdotes"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "control",
+      "name": "Previous match",
+      "source": "index.html:1762",
+      "facts": {
+        "context": "Multiple matches in one thread"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "control",
+      "name": "Next match",
+      "source": "index.html:1762",
+      "facts": {
+        "context": "Multiple matches in one thread"
+      },
+      "doc_anchor": "reference/reader.md#member-modes"
+    },
+    {
+      "kind": "fragment",
+      "name": "mode",
+      "source": "index.html:2045",
+      "facts": {
+        "context": "Only applies with member filter"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "messages",
+      "source": "index.html:2045",
+      "facts": {
+        "context": "Only applies with member filter"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "started",
+      "source": "index.html:2045",
+      "facts": {
+        "context": "Only applies with member filter"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "fragment",
+      "name": "involved",
+      "source": "index.html:2045",
+      "facts": {
+        "context": "Only applies with member filter"
+      },
+      "doc_anchor": "reference/reader.md#address"
+    },
+    {
+      "kind": "control",
+      "name": "Select results",
+      "source": "index.html:1457",
+      "facts": {
+        "context": "Non-paper selections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Selected results",
+      "source": "index.html:1457",
+      "facts": {
+        "context": "Non-paper selections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Selected threads",
+      "source": "index.html:1457",
+      "facts": {
+        "context": "Non-paper selections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Choose results across pages",
+      "source": "index.html:1457",
+      "facts": {
+        "context": "Non-paper selections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Choose threads across pages",
+      "source": "index.html:1457",
+      "facts": {
+        "context": "Non-paper selections"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Markdown",
+      "source": "index.html:1530",
+      "facts": {
+        "context": "Anecdote export"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "thread_id",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "starter",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "previous_thread",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "firsthand",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "position",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "posted",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "body",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "reply_to",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "field",
+      "name": "member_match",
+      "source": "index.html:1166",
+      "facts": {
+        "context": "Message metadata"
+      },
+      "doc_anchor": "reference/files.md#exports"
+    },
+    {
+      "kind": "control",
+      "name": "Download compound data",
+      "source": "index.html:1888",
+      "facts": {
+        "context": "Offline member reader"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "control",
+      "name": "Compound information",
+      "source": "index.html:1888",
+      "facts": {
+        "context": "Offline member reader"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "control",
+      "name": "Include additional keyword matches",
+      "source": "index.html:1888",
+      "facts": {
+        "context": "Offline member reader"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "control",
+      "name": "ZIP",
+      "source": "index.html:1888",
+      "facts": {
+        "context": "Offline member reader"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "control",
+      "name": "Download",
+      "source": "index.html:1888",
+      "facts": {
+        "context": "Offline member reader"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "manifest",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "association",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "tagged",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "keyword",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "both",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "schema_version",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "exported_at",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "dataset_sha256",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "association_filter",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "keyword_rule",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "warning",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "included",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "field",
+      "name": "counts",
+      "source": "index.html:1810",
+      "facts": {
+        "context": "Compound package metadata"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "README.md",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "manifest.json",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "compound.json",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "research/papers.json",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "research/papers.csv",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "research/references.bib",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "research/references.ris",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "links/links.json",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "links/links.csv",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "anecdotes/threads.json",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "anecdotes/threads.csv",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "file",
+      "name": "anecdotes/threads.md",
+      "source": "index.html:1830",
+      "facts": {
+        "context": "ZIP entries"
+      },
+      "doc_anchor": "reference/files.md#compound-packages"
+    },
+    {
+      "kind": "error",
+      "name": "Select at least one result.",
+      "source": "index.html:1551",
+      "facts": {
+        "context": "Empty export selection"
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Select at least one thread.",
+      "source": "index.html:1551",
+      "facts": {
+        "context": "Empty export selection"
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Select at least one category.",
+      "source": "index.html:1895",
+      "facts": {
+        "context": "No package category selected"
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    },
+    {
+      "kind": "error",
+      "name": "Package too large. Choose fewer categories.",
+      "source": "index.html:1856",
+      "facts": {
+        "context": "ZIP32 size limit"
+      },
+      "doc_anchor": "reference/errors.md#messages"
+    }
+  ]
+}

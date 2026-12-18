@@ -1,0 +1,28 @@
+# NooTopics Neuroscience Library
+
+> Offline Member archive 01d78b59462c, data from 56dbda5. The HTML and discussion exports include identifiable conversations.
+
+## Documentation
+
+- [Quick Start](quickstart.md): Find a paper and see where the community discussed it without leaving the archive.
+- [Reader controls and search](reference/reader.md): The Member archive searches the current section, not the entire file at once.
+- [Saved data and file formats](reference/files.md): The reader distinguishes the archive, browser storage, private backups and citation exports.
+- [Reader messages](reference/errors.md): These strings cover application errors, empty states and storage warnings in the standalone archive.
+- [Find papers by keyword or tag](how-to/find-papers.md): Use the Papers section to distinguish text matches from assigned compound labels.
+- [Trace a paper to its discussion](how-to/trace-discussions.md): Use the Member archive to separate the original citation from comments and personal reports.
+- [Export selected references](how-to/export-references.md): Create a bibliography from Papers or Saved without exporting personal notes.
+- [Move saved papers to another browser](how-to/move-saved.md): Transfer collections and notes between two copies of the reader.
+- [Build a reading list with a research question](tutorials/01-reading-list.md): After the Quick Start, make a one-paper collection and a private backup in a fresh browser profile.
+- [How the Member archive works](concepts/overview.md): The reader searches a fixed copy of shared material in the browser.
+- [Why the reader works offline](concepts/design-decisions.md): These trade-offs follow from the published file. The repository does not record which alternatives its authors considered.
+- [NooTopics Neuroscience Library](../README.md): Search research papers, shared links and member discussions from NooTopics in a standalone browser archive.
+- [Member archive documentation](index.md): Choose a task for the offline NooTopics Member archive.
+- [Find messages by a member](how-to/search-members.md): Separate author matches from thread context.
+- [Download compound data](how-to/download-compound.md): Choose tagged or expanded packages.
+- [Open or update the offline archive](install/index.md): A browser runs the downloaded Member archive directly.
+- [What leaves your browser](security.md): The Member archive contains names, comments and personal reports in the downloaded HTML itself.
+- [Troubleshoot the Member archive](troubleshooting.md): Start with the symptom in your downloaded copy. Protect unsaved notes before reloading.
+- [Archive glossary](glossary.md): These terms distinguish search results from material you save.
+- [Check a reader change](contributing.md): The public repository at 56dbda5 contains only the generated HTML file.
+- [Public reader maintenance](../AGENTS.md): These instructions apply to this documentation package and the corresponding public archive, not the private generator workspace.
+- [Changelog](../CHANGELOG.md): This record covers the documented snapshot, not reconstructed release history.

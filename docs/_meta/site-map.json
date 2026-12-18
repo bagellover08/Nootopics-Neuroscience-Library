@@ -1,0 +1,40 @@
+{
+  "landing": [
+    "README",
+    "docs/index"
+  ],
+  "quickstart": [
+    "docs/quickstart"
+  ],
+  "reference": [
+    "docs/reference/reader",
+    "docs/reference/files",
+    "docs/reference/errors",
+    "docs/glossary",
+    "AGENTS"
+  ],
+  "how-to": [
+    "docs/how-to/find-papers",
+    "docs/how-to/search-members",
+    "docs/how-to/download-compound",
+    "docs/how-to/trace-discussions",
+    "docs/how-to/export-references",
+    "docs/how-to/move-saved",
+    "docs/install/index",
+    "docs/contributing"
+  ],
+  "tutorial": [
+    "docs/tutorials/01-reading-list"
+  ],
+  "explanation": [
+    "docs/concepts/overview",
+    "docs/concepts/design-decisions",
+    "docs/security"
+  ],
+  "troubleshooting": [
+    "docs/troubleshooting"
+  ],
+  "changelog": [
+    "CHANGELOG"
+  ]
+}
