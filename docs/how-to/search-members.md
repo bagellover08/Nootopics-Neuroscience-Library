@@ -2,11 +2,13 @@
 title: "Find messages by a member"
 description: "Distinguish a member’s own words from replies in the same conversation."
 type: how-to
-applies_to: "offline-78340a94e9bc"
+applies_to: "offline-087d3b53b534"
 last_verified: 2026-12-26
 ---
 
 # Find messages by a member
+
+Looking for studies someone posted? Use [Papers → Member](find-papers.md#find-papers-a-member-shared). The names available there come from shared links and can differ from the names in discussions.
 
 Use the **Member** filter in **Anecdotes** when you need to know who said something. Typing a name in the main search box alone does not restrict authorship.
 

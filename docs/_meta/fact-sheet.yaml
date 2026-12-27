@@ -1,10 +1,10 @@
 product: NooTopics Neuroscience Library (Member archive)
-version_documented: "offline-78340a94e9bc"
+version_documented: "offline-087d3b53b534"
 commit: null
 dataset_source_commit: null
 dataset_sha256: 29eb35a8cd9ed5c1ff99531dcb5c081dadbdb4ec958d10fb6e43a6a6e98d89ee
 snapshot_date: "2026-12-23"
-html_sha256: 78340a94e9bc91b54d06362c190d53a09e4df0abae3aef3d71f88cc46c1394b7
+html_sha256: 087d3b53b534ff738b3cf55ea2004558d0cb936f788455df8dcd6bf32f61f33f
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]

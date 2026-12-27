@@ -2,7 +2,7 @@
 title: "Quick Start"
 description: "Find a paper and see where the community discussed it without leaving the archive."
 type: quickstart
-applies_to: "offline-78340a94e9bc"
+applies_to: "offline-087d3b53b534"
 last_verified: 2026-12-26
 ---
 
@@ -12,7 +12,7 @@ Find a paper and see where the community discussed it without leaving the archiv
 
 ## Before you begin
 
-Use a browser with JavaScript enabled. No Discord account, token, Python installation or local service is required. These checks use the **Member archive** from v1.0.1. The file includes identifiable discussions. [Read the privacy notes](security.md) before sharing a file or screenshot.
+Use a browser with JavaScript enabled. No Discord account, token, Python installation or local service is required. These checks use the December 23, 2026 dataset from v1.0.1. The file includes identifiable discussions. [Read the privacy notes](security.md) before sharing a file or screenshot.
 
 ## Open the archive
 

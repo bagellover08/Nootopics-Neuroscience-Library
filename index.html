@@ -1632,6 +1632,8 @@ function communityReader(data) {
   const field = (name,value)=>value?'<dt>'+name+'</dt><dd>'+e(value)+'</dd>':'';
   const timestamp = value=>date(value)+' · '+value.slice(11,16)+' UTC';
   const withContext = new Map();
+  const paperMembers = new Set();
+  const paperSharers = ref=>withContext.get(ref)?.sharers;
   const counts = data.compounds.map(([name,group,category])=>({
     name,class:group,category:data.compoundCats[category],papers:0,links:0,anecdotes:0
   }));
@@ -1652,8 +1654,14 @@ function communityReader(data) {
     row.text=plain([row.title,url,identifier,row.journal,row.year,row.study_type,row.topic,row.subtopic,...row.other,
       ...row.compounds,comment,...sharers,...row.channels,...row.servers,row.source].join(' '));
     if(ref){
-      if(!withContext.has(ref))withContext.set(ref,[]);
-      withContext.get(ref).push(row);
+      // Several shared links can point to one citation. Count each member once per paper.
+      if(!withContext.has(ref))withContext.set(ref,{links:[],sharers:new Set()});
+      const shared=withContext.get(ref);
+      shared.links.push(row);
+      for(const name of sharers)if(name){
+        shared.sharers.add(name);
+        paperMembers.add(name);
+      }
     }
     return row;
   }).sort((a,b)=>b.first_shared.localeCompare(a.first_shared));
@@ -1690,19 +1698,22 @@ function communityReader(data) {
   }
   const test=(row,opts,terms)=>
     (!opts.firsthand||opts.member||row.firsthand) && (!opts.dose||row.doses.length) &&
-    (!opts.member||memberMatches(row,opts,terms).length>0) &&
+    (!opts.member||(row.messages?memberMatches(row,opts,terms).length>0:paperSharers(row)?.has(opts.member))) &&
     (!opts.source||row.source===opts.source) && (!opts.server||row.servers.includes(opts.server)) &&
     (!opts.channel||row.channels.includes(opts.channel));
-  function provenance(row) {
+  function provenance(row,linkMembers=false) {
     const extra=row.sharerCount-row.sharers.length;
-    return '<dl class="shared-by">'+field('Shared by',row.sharers.join(', ')+(extra>0?' and '+extra+' more':''))+
+    const names=row.sharers.map(name=>linkMembers&&name?
+      '<button class="credit" data-member="'+e(name)+'">'+e(name)+'</button>':e(name)).join(', ');
+    const shared=names+(extra>0?' and '+extra+' more':'');
+    return '<dl class="shared-by">'+(shared?'<dt>Shared by</dt><dd>'+shared+'</dd>':'')+
       field('Channel',row.channels.join(', '))+field('Server',row.servers.join(', '))+
       field('First shared',date(row.first_shared))+field('Times shared',row.shares)+
       field('Comment',row.comment)+'</dl>';
   }
   function context(ref) {
     const shared=withContext.get(ref);
-    return shared?'<h3 class="tr-h3">Community discussion</h3>'+shared.map(provenance).join(''):'';
+    return shared?'<h3 class="tr-h3">Community discussion</h3>'+shared.links.map(link=>provenance(link,true)).join(''):'';
   }
   const options=(kind,names)=>names.length?'<div class="related">'+names.map(name=>
     '<button class="text" data-browse="'+kind+'" data-tag="'+e(name)+'">'+e(name)+'</button>').join('')+'</div>':'';
@@ -1780,7 +1791,7 @@ function communityReader(data) {
     if($('previous-thread'))$('previous-thread').onclick=()=>threadDetail(threads[row.previous],[...trail,row.id]);
     if($('return-thread'))$('return-thread').onclick=()=>threadDetail(threads[trail.at(-1)],trail.slice(0,-1));
   }
-  return {links,anecdotes:threads,author,memberMatches,tagNames,test,context,linkDetail,threadCard,threadDetail,compoundDetail};
+  return {links,anecdotes:threads,author,memberMatches,paperMembers,paperSharers,tagNames,test,context,linkDetail,threadCard,threadDetail,compoundDetail};
 }
 
 // Offline member edition. The package is a snapshot, never a request to external sites.
@@ -1964,6 +1975,7 @@ $('dialog').onclick=ev=>{if(ev.target===$('dialog')){
 $('about').onclick=()=>showDialog('About the library','NooTopics Neuroscience Library',
  '<p>A searchable index of research shared in the NooTopics neuroscience and bioscience channels.</p>'+
  (community?'<p class="tr-remark">This public archive includes member names, personal reports and comments. Anyone can download the page and read these discussions. Use All links for the original sharing context and Anecdotes for discussion threads.</p>'+
+ '<p>In Papers, choose Member to find studies someone shared. You can also select a name under Shared by in a paper’s details. Author searches the researchers credited on the paper.</p>'+
  '<p>Choose Member in Anecdotes to search one author’s messages. Each matching message must contain all keywords. Thread modes search the whole conversation. First-hand only requires a first-hand message by the selected member. Results and downloads include full conversations.</p>'+
  '<p>Export results in any section. Open a compound to download its tagged records together, with optional keyword matches.</p>':'')+
  '<h3 class="tr-h3">Finding research</h3><p>Enter keywords or a paper identifier. Combine filters to narrow the results. Select a title for details or use the diagonal arrow to open the source.</p>'+
@@ -2034,8 +2046,12 @@ function available(kind){
   if(kind==='anecdotes')return community?['compound','member','firsthand','dose']:['compound'];
   if(community&&kind==='links')return ['topic','compound','source','channel','server','study_type','year'];
   const fields=['topic','compound','study_type','year'];
+  if(kind==='papers'&&community?.paperMembers.size)fields.push('member');
   if(!local)for(const k of ['author','journal'])if(filters[k].size)fields.push(k);
   return fields;
+}
+function filterValues(kind,k){
+  return kind==='papers'&&k==='member'?community.paperMembers:filters[k];
 }
 function options(){
   const fragment=new URLSearchParams(location.hash.slice(1));
@@ -2044,16 +2060,17 @@ function options(){
    q:(fragment.get('q')||'').slice(0,200),sort:fragment.get('sort')||'',offset:Math.max(0,Math.min(1000000,parseInt(fragment.get('offset'),10)||0))};
   for(const k of available(p.kind)){
     const value=fragment.get(k);
-    if(value && (filters[k] instanceof Set?filters[k].has(value):filters[k].some(v=>String(v)===value)))p[k]=value;
+    const values=filterValues(p.kind,k);
+    if(value && (values instanceof Set?values.has(value):values.some(v=>String(v)===value)))p[k]=value;
   }
-  if(p.member)p.mode=['started','involved'].includes(fragment.get('mode'))?fragment.get('mode'):'messages';
+  if(p.kind==='anecdotes'&&p.member)p.mode=['started','involved'].includes(fragment.get('mode'))?fragment.get('mode'):'messages';
   return p;
 }
 function go(changes,replace=false){
   const next={...page,offset:0,...changes};
   const f=new URLSearchParams({view:next.kind});
   for(const k of ['q','sort','offset',...available(next.kind)])if(next[k])f.set(k,next[k]);
-  if(next.member && next.mode && next.mode!=='messages')f.set('mode',next.mode);
+  if(next.kind==='anecdotes' && next.member && next.mode && next.mode!=='messages')f.set('mode',next.mode);
   history[replace?'replaceState':'pushState'](null,'','#'+f);
   render();
 }
@@ -2068,15 +2085,21 @@ $('sections').onclick=event=>{
 };
 function controls(){
   const fields=available(page.kind);
-  const buttons=fields.map(k=>['firsthand','dose'].includes(k)?
-    '<button class="filter'+(page[k]?' chosen':'')+'" data-toggle="'+k+'" aria-pressed="'+!!page[k]+'">'+(page[k]?icon('Check'):'')+labels[k]+'</button>':'<button class="filter'+(page[k]?' chosen':'')+'" data-filter="'+k+'" aria-label="'+e(labels[k]+(page[k]?', '+page[k]:''))+'"><span>'+e(page[k]||labels[k])+'</span>'+icon('ChevronDown')+'</button>');
-  if(page.member)buttons.push('<select class="filter" id="member-mode" aria-label="Member search mode">'+
+  const buttons=fields.map(k=>{
+    const button='<button class="filter'+(page[k]?' chosen':'')+'"';
+    if(['firsthand','dose'].includes(k))return button+' data-toggle="'+k+'" aria-pressed="'+!!page[k]+'">'+
+      (page[k]?icon('Check'):'')+labels[k]+'</button>';
+    const value=k==='member'&&page.kind==='papers'&&page.member?'Shared by '+page.member:page[k];
+    return button+' data-filter="'+k+'" aria-label="'+e(labels[k]+(value?', '+value:''))+'"><span>'+
+      e(value||labels[k])+'</span>'+icon('ChevronDown')+'</button>';
+  });
+  if(page.mode)buttons.push('<select class="filter" id="member-mode" aria-label="Member search mode">'+
     '<option value="messages">Messages by member</option><option value="started">Threads started by member</option>'+
     '<option value="involved">Threads involving member</option></select>');
   const active=fields.some(k=>page[k])||page.q;
   if(active)buttons.push('<button class="text" data-reset>Clear all</button>');
   $('filters').innerHTML=buttons.join('');
-  if(page.member){
+  if(page.mode){
     $('member-mode').value=page.mode;
     $('member-mode').onchange=ev=>go({mode:ev.target.value});
   }
@@ -2090,14 +2113,15 @@ function publicationOptions(k){
   const counts=new Map();
   const candidates=find(papers,{...page,[k]:'',sort:''},true).items;
   for(const row of candidates){
-    const names=k==='author'?new Set(row.authors):[row.journal];
+    const names=k==='author'?new Set(row.authors):k==='member'?community.paperSharers(row)||[]:[row.journal];
     for(const name of names)if(name)counts.set(name,(counts.get(name)||0)+1);
   }
   return [...counts].sort((a,b)=>b[1]-a[1]);
 }
 function pick(k){
-  const publication=filters[k] instanceof Set;
-  const source=community&&k==='compound'?community.tagNames(page.kind):filters[k];
+  const source=community&&k==='compound'?community.tagNames(page.kind):filterValues(page.kind,k);
+  const publication=source instanceof Set;
+  if(publication)search(true); // Include pending keywords in the counts.
   const values=publication?publicationOptions(k):source.map(v=>[String(v)]);
   const hint=k==='author'?'Find an author…':'Find a '+(k==='year'?'year':labels[k].toLowerCase())+'…';
   showDialog('Filter by',labels[k],(publication||values.length>15?'<input id="lookup" type="search" placeholder="'+hint+'" aria-label="Search options" autocomplete="off">':'')+
@@ -2127,8 +2151,9 @@ function pick(k){
     shown=0;
     choices.innerHTML='<button data-value="" aria-pressed="'+(!page[k])+'">Any '+labels[k].toLowerCase()+(!page[k]?icon('Check'):'')+'</button>';
     if(publication){
-      const noun=k==='author'?'author name':'journal';
-      $('option-summary').textContent=number(found.length)+' '+noun+(found.length===1?'':'s')+' · Counts reflect current results';
+      const noun=k==='author'?'author name':labels[k].toLowerCase();
+      $('option-summary').textContent=number(found.length)+' '+noun+(found.length===1?'':'s')+
+        (k==='member'?' · Counts show papers shared within these results':' · Counts reflect current results');
     }
     if(!found.length)choices.insertAdjacentHTML('beforeend','<p>No matches. Try another name or clear a filter.</p>');
     batch();
@@ -2233,10 +2258,10 @@ function detail(r){
     '<div class="actions">'+sourceLink(r,true)+(!local?'<button class="text" id="edit-paper">'+(shelf.has(r.url)?'Organize &amp; edit note':'Save paper')+'</button>':'')+'</div>');
   if(!local)$('edit-paper').onclick=()=>shelf.edit(r);
   $('content').onclick=ev=>{
-    const button=ev.target.closest('[data-compound],[data-author]');
+    const button=ev.target.closest('[data-compound],[data-author],[data-member]');
     if(!button)return;
     $('dialog').close();
-    section('papers',button.dataset.author?{author:button.dataset.author}:{compound:button.dataset.compound});
+    section('papers',{...button.dataset});
   };
 }
 $('results').onclick=ev=>{

@@ -2,13 +2,17 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-78340a94e9bc"
+applies_to: "offline-087d3b53b534"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 1.0.2 - 2026-12-27
+
+- [Find papers a member shared](docs/how-to/find-papers.md#find-papers-a-member-shared) with the **Member** filter in **Papers** or by selecting a name under **Shared by** in a paper’s details.
 
 ## 1.0.1
 
