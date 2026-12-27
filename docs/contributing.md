@@ -2,7 +2,7 @@
 title: "Check a reader change"
 description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-d4e6193bf1d1"
+applies_to: "offline-90c16057e30c"
 last_verified: null
 ---
 
@@ -15,6 +15,8 @@ Check the full reader and its documentation against the same archive snapshot.
 Use a clean browser profile and the [Quick Start](quickstart.md). Record the revision and browser version. Compare behavior with the same dataset. A refreshed snapshot can change results without changing search logic.
 
 ## Review a change
+
+Check [compound profiles](how-to/download-compound.md#explore-a-profile) offline. Verify that Lithium orotate has its own record, Lithium has no assigned structure and the Caffeine year and topic counts each total 301. Compare both download formats with and without keyword matches.
 
 1. Identify whether the change affects layout, search, saved data or the embedded records. Request the matching generator source before changing generated output.
 2. Keep data changes separate from interface changes. Retain asset notices and use synthetic examples for notes or user reports.

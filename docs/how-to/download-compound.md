@@ -2,13 +2,25 @@
 title: "Download a compound’s papers, links and discussions"
 description: "Get the associated records rather than a summary of compound counts."
 type: how-to
-applies_to: "offline-d4e6193bf1d1"
-last_verified: 2026-12-26
+applies_to: "offline-90c16057e30c"
+last_verified: 2026-12-27
 ---
 
 # Download a compound’s papers, links and discussions
 
 In the Member archive, **Export results** on the Compounds list downloads summary rows. To get the records behind those counts, open the compound first.
+
+## Explore a profile
+
+In **Compounds**, select **Has structure** to see Aspirin, Caffeine, Lithium orotate, Paracetamol, Paraxanthine and Theobromine. Open **Caffeine**. The drawing, formula and molecular weight describe the linked PubChem record. Expand **Structure identifiers** to copy its InChIKey or SMILES. The reader works offline. Opening a source website requires a connection.
+
+Select a publication year or paper topic to see the matching sources. Each breakdown counts every citation URL with the exact tag once, including undated sources under **Unknown**. The bars compare counts within each breakdown. Tags and topics can be inaccurate. A paper may mention a substance without testing it.
+
+Choose **Paraxanthine** under **Related forms** to inspect its own profile. A related form can have different properties. **Target evidence** describes selected studies and links to the reports. Coverage is incomplete. An absent target entry says nothing about activity.
+
+Clear **Has structure** to browse the whole archive. **Identity unresolved** means the label is ambiguous or underspecified, as with Lithium. **Identity not reviewed** means the pilot has no chemical record for that label. Both keep the archive matches available without assigning a structure.
+
+## Download records
 
 **Privacy:** Shared links and conversations can contain original names and personal reports. Deselect those categories if you only need citations.
 

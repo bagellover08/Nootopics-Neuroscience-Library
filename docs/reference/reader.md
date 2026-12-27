@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-d4e6193bf1d1"
+applies_to: "offline-90c16057e30c"
 last_verified: null
 ---
 
@@ -53,7 +53,7 @@ The first sort listed is the default. For Papers, Saved and All links, a nonempt
 |---|---|---|---|
 | Papers | Title, URL, identifier, DOI, PMID, journal, primary topic, compounds, authors | Topic, Compound, Study type, Publication year, Member, Author, Journal | Recently shared, Newest publication, Most shared |
 | Topics | Topic name | None | A–Z, Most links (counts paper records) |
-| Compounds | Compound name | None | A–Z, Most links, Most anecdotes |
+| Compounds | Compound name | Has structure | A–Z, Most links, Most anecdotes |
 | Anecdotes | Messages, participant names, compounds, extracted doses, routes and durations | Compound, Member, First-hand only, Mentions a dose | Newest first, Oldest first, Longest threads (message count) |
 | All links | Title, URL, identifier, journal, year, study type, topics, compounds, comment, sharers, channels, servers and source | Topic, Compound, Source, Channel, Server, Study type, Publication year | Recently shared, Newest publication, Most shared |
 | Saved | Same as Papers, excluding notes and collection names | Paper filters except Member, plus the current collection | Same as Papers |
@@ -82,7 +82,7 @@ The preview shows the selected member’s first qualifying message. Opening a th
 
 Open **Study evidence and status** for study design, species or model, publication status and the available sources. Unknown means the archive lacks a classification. Unverified flags can be incomplete or out of date. Different sources can disagree. The pilot record `pmid:34836235` also includes sample size, population, measured outcomes, funding and access with a citation. Source links require an internet connection.
 
-A topic offers **View papers** and its paper count. A compound opens counts and shortcuts for nonempty sections. **Record details** includes available bibliographic fields, first share, share count, **Related compounds** and linked **Community discussion**. Selecting an author, compound or name under **Shared by** starts a new paper search. **Preprint** and **Retracted** reflect recorded flags only. **Open source** opens an external HTTP or HTTPS address in a new tab.
+A topic offers **View papers** and its paper count. A [compound profile](../how-to/download-compound.md#explore-a-profile) links to tagged records and breaks down paper sources by year and topic. **Record details** includes available bibliographic fields, first share, share count, **Related compounds** and linked **Community discussion**. Selecting an author, compound or name under **Shared by** starts a new paper search. **Preprint** and **Retracted** reflect recorded flags only. **Open source** opens an external HTTP or HTTPS address in a new tab.
 
 **View paper** appears on linked records with a paper reference. Threads show timestamps in UTC, replies and **First-hand report** labels. Without a search some short replies collapse. **Read earlier thread** follows a recorded predecessor. **Back to later thread** retraces that path.
 
@@ -94,7 +94,7 @@ The URL fragment stores search state. The `member` value is a sharer in **Papers
 
 Filter keys are **author**, **journal**, **year**, **study_type**, **topic**, **compound**, **source**, **channel**, **server**, **member**, **firsthand** and **dose**. The last two accept **yes**. Repeat `compound` for multiple tags and add `match=all` to require all of them. The default is any. Advanced controls use `year_from`, `year_to`, `shared_from`, `shared_to`, `has`, `is` and `literal=yes`.
 
-Use `grouped=yes` in Papers for [publication groups](../how-to/find-papers.md#compare-publications-and-sources). The flags `synonyms=yes` and `related=yes` enable [compound expansion](../how-to/find-papers.md#expand-compound-names). All three default to off.
+Use `structure=yes` in Compounds to show only labels with a verified 2D structure. Use `grouped=yes` in Papers for [publication groups](../how-to/find-papers.md#compare-publications-and-sources). The flags `synonyms=yes` and `related=yes` enable [compound expansion](../how-to/find-papers.md#expand-compound-names). All three default to off.
 
 The `record` key opens a [specific detail or message](../how-to/trace-discussions.md#share-a-record-or-reply). Back and Forward restore search and detail state. A reviewed correction may redirect an old ID. A missing or ambiguous ID opens an explanation. Collections, selections and personal notes stay out of the address.
 

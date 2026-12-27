@@ -1,8 +1,10 @@
 # NooTopics Neuroscience Library
 
-> Offline Member archive v1.2.0 candidate (d4e6193bf1d1), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v1.3.0 candidate (90c16057e30c), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
+
+- [Compound profiles](how-to/download-compound.md#explore-a-profile) include offline structures, sources and publication counts.
 
 - [Share a record or reply](how-to/trace-discussions.md#share-a-record-or-reply) covers website links and offline fragments.
 - [Advanced search](reference/reader.md#advanced-search) explains quoted phrases, operators, fields and date ranges.

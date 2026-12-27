@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-d4e6193bf1d1"
+applies_to: "offline-90c16057e30c"
 last_verified: null
 ---
 
@@ -14,7 +14,7 @@ The reader distinguishes the archive, browser storage, private backups and citat
 
 `index.html` contains UTF-8 markup, styles, assets, scripts and a JSON block named `dataset`. The paper tuples contain title, URL, identifier, year, journal, source, topic, study type, flags, shares, first share, compounds, authors, publication date, DOI and PMID in order. Flag bits 1 and 2 mark preprint and retraction respectively.
 
-The v2 dataset adds `research`. It holds citation evidence, source groups, review flags, version links, a study pilot and the compound dictionary. Group positions refer to the paper array in this copy.
+The v3 dataset adds `profiles`, keyed by exact archive label. It retains `research` from v2. It holds citation evidence, source groups, review flags, version links, a study pilot and the compound dictionary. Group positions refer to the paper array in this copy.
 
 The `community` object holds shared links in `rows` and threads in `anec`. Tables include `anecAuthors`, `compoundCats`, `sources`, `channels`, `servers`, `studyTypes`, `subtopics`, `topics` and `compounds`. Links can point to paper positions. Threads contain start, main participant, tags, firsthand marker, doses, routes, durations, previous thread and messages. This internal layout differs from every download below.
 
@@ -79,7 +79,11 @@ Result files exclude personal notes and collections. Filenames can include searc
 
 **Include additional keyword matches** starts off. A name substring can match a title, journal, identifier, DOI, URL, comment or message body, ignoring case and accents. The test excludes assigned tags and member names. Unlike a [Papers search](reader.md#sections), it does not split the compound name into separate terms or search all indexed fields.
 
-Version 2 packages include an `expansion` manifest entry with both switches and the names tested. Each record lists `matched_tags` and `matched_keywords`. Keywords refer to the included names. Leaving keyword expansion off still records text matches on already tagged records.
+Version 3 packages add `manifest.associations` for each selected record category. The sum of `exact_tag`, `expanded_tag` and `keyword_only` equals that category’s count. A record with an exact tag takes precedence over an expanded tag. A text hit adds a record only when it has neither tag and the keyword option is on.
+
+**Compound information** includes `profile` with identity status, reviewed names, relationships, available target evidence and exact-tag year and topic counts. Missing years are null. Verified profiles include the PubChem CID, source URL, retrieval date, formula, molecular weight with unit, InChIKey, SMILES and 2D drawing data. Structure atoms use `[label, x, y]` in drawing units with y increasing downward. An empty label denotes carbon. Bonds use two zero-based atom indexes followed by bond order. These drawings omit carbon-bound hydrogens.
+
+Packages retain an `expansion` manifest entry with both switches and the names tested. Each record lists `matched_tags` and `matched_keywords`. Keywords refer to the included names. Leaving keyword expansion off still records text matches on already tagged records.
 
 Each record has an `association`: `tagged` for an assigned label alone, `keyword` for text alone or `both`. The default includes tagged and both. Expanding adds keyword-only records. A record appears once per category. A link and its associated paper can both appear.
 

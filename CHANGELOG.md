@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-d4e6193bf1d1"
+applies_to: "offline-90c16057e30c"
 last_verified: null
 ---
 
@@ -10,7 +10,12 @@ last_verified: null
 
 This record covers the documented snapshot, not reconstructed release history.
 
-## 1.2.0 - Candidate
+## 1.3.0 - Candidate
+
+- [Explore a compound](docs/how-to/download-compound.md#explore-a-profile) by publication year or topic. Use **Has structure** to find six profiles with chemical identifiers and offline drawings.
+- [Compound packages](docs/reference/files.md#compound-packages) now include the profile and separate counts for exact tags, expanded tags and additional keyword matches. The saved backup format is unchanged.
+
+## 1.2.0 - 2026-12-27
 
 - [Group matching sources by publication](docs/how-to/find-papers.md#compare-publications-and-sources) and switch between their original records, notes and discussions.
 - [Expand compound tags](docs/how-to/find-papers.md#expand-compound-names) using synonyms or related forms. Compound packages record the included names.
