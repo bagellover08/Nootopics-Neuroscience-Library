@@ -1,6 +1,6 @@
 # NooTopics Neuroscience Library
 
-> Offline Member archive v1.4.0 candidate (2c24c74612ed), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v1.4.1 (2fe5e4bb6bd2), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 title: "Open or update the offline archive"
 description: "A browser runs the downloaded Member archive directly."
 type: how-to
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
@@ -13,10 +13,10 @@ A browser runs the downloaded Member archive directly.
 ## Open a copy
 
 1. If you received a ZIP containing this reader, extract it. Locate **index.html** beside the README. A compound ZIP contains records, not the reader.
-2. Check that the extracted HTML file is 29,437,846 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
+2. Check that the extracted HTML file is 29,438,333 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
 3. Confirm **Member archive** and the [first search result](../quickstart.md). The public repository has no package manifest or build step.
 
-For an exact check, the SHA-256 of this HTML file is `2c24c74612edc8fc19fe9dc66fdc7bb03673572f1fe4342394dec8f9f596402b`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
+For an exact check, the SHA-256 of this HTML file is `2fe5e4bb6bd2d09423512da7a451c2fd74464e35f5bd9b4b41cb2fcee199db28`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
 
 ## Update or remove
 

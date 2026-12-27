@@ -2,7 +2,7 @@
 title: "Trace a paper to its discussion"
 description: "Use the Member archive to separate the original citation from comments and personal reports."
 type: how-to
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: 2026-12-26
 ---
 
@@ -22,7 +22,7 @@ Use the Member archive to separate the original citation from comments and perso
 3. A full website address opens directly in a browser. A link beginning with `#` is a fragment for a compatible reader. Open the HTML file, replace everything from the first `#` in its address with the fragment, then press Enter. If there is no `#`, append the fragment.
 4. Check the heading or highlighted reply. Message links open the surrounding conversation, including replies that would normally be collapsed.
 
-**Copy link** leaves out your search, collection, file path and notes. The browser address bar can include your filters. A link to a saved paper opens its entry in **Papers**. Versions before 1.1.0 cannot open record links.
+The hosted reader copies full links at [nootopicslibrary.com](https://nootopicslibrary.com/). Offline copies use fragments. **Copy link** leaves out your search, collection, file path and notes. The browser address bar can include your filters. A link to a saved paper opens its entry in **Papers**. Versions before 1.1.0 cannot open record links.
 
 **No unique link** means the archive cannot reliably distinguish this item. For an ambiguous reply, copy the thread link instead. If you see **Record unavailable**, check the reader version and try the latest compatible copy. Never infer the target from a nearby result.
 

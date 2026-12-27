@@ -1402,7 +1402,10 @@ if (typeof module !== 'undefined') module.exports = Reading;
 // URLs contain one opaque reference. Never copy a file path, search or note.
 const RecordLinks = (() => {
   const sections = {p:'papers', t:'topics', c:'compounds', l:'links', a:'anecdotes', m:'anecdotes'};
-  const site = 'https://bagellover08.github.io/Nootopics-Neuroscience-Library/';
+  const site = 'https://nootopicslibrary.com/';
+  const previous = 'https://bagellover08.github.io/Nootopics-Neuroscience-Library/';
+  const at = base => [base, base + 'index.html'].includes(location.origin + location.pathname);
+  const onDomain = () => at(site) || at('https://www.nootopicslibrary.com/');
   // Pin a dataset here only after verifying direct links on the published site.
   // v1.0.2 contains the data, but its reader cannot open record fragments.
   const published = new Set();
@@ -1447,9 +1450,7 @@ const RecordLinks = (() => {
   function address(id) {
     const kind = sectionFor(id);
     if (!kind) return;
-    const online = location.origin + location.pathname;
-    const live = online === site || online === site + 'index.html';
-    const base = live || (community && published.has(dataset.dataset.sha256)) ? site : '';
+    const base = onDomain() || (community && published.has(dataset.dataset.sha256)) ? site : at(previous) ? previous : '';
     return base + '#' + new URLSearchParams({view:kind, record:id});
   }
 
@@ -1548,7 +1549,7 @@ const RecordLinks = (() => {
     });
   }
 
-  return {readIndex, sectionFor, current, resolve, address, button, clearTools, open, restore, install};
+  return {readIndex, sectionFor, current, resolve, onDomain, address, button, clearTools, open, restore, install};
 })();
 
 // A publication is a view over immutable source rows. Saved and record links
@@ -2994,10 +2995,14 @@ async function createShelf() {
       });
     if ($('previous-backup')) $('previous-backup').onclick = () => downloadPrevious(previous);
   }
+  function recoveryLink() {
+    return RecordLinks.onDomain() ?
+      '<p>Used the old GitHub Pages site? <a href="https://bagellover08.github.io/nootopics-saved-recovery/" target="_blank" rel="noopener noreferrer">Recover your saved items</a> in the same browser, then import the backup here.</p>' : '';
+  }
   function restore() {
     showDialog('Saved', 'Import a backup',
       '<p>Choose a NooTopics JSON backup or collection export. You can review the changes before importing.</p>' +
-      '<input type="file" id="backup-file" aria-label="Choose backup" accept=".json,application/json"><div role="alert" id="saved-error"></div>');
+      '<input type="file" id="backup-file" aria-label="Choose backup" accept=".json,application/json"><div role="alert" id="saved-error"></div>' + recoveryLink());
     const input = $('backup-file');
     input.onchange = async () => {
       const file = input.files[0];
@@ -3184,7 +3189,7 @@ async function createShelf() {
     if (filters.view==='queue') return message('Your reading queue is empty','Choose Add to queue beside a saved item.',
       '<button class="text" id="all-saved">View all saved items</button>');
     return message('No saved items yet', 'Bookmark a paper, save a search, or open a compound, shared link or discussion to save it. Back up before switching devices or reader copies.',
-      '<button class="text" id="browse">Browse papers</button>');
+      '<button class="text" id="browse">Browse papers</button>' + recoveryLink());
   }
   function results(count,items) {
     if ($('all-saved')) $('all-saved').onclick = () => { selected=''; resetFilters(); section('saved'); };

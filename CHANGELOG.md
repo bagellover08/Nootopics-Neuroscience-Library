@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
@@ -10,7 +10,12 @@ last_verified: null
 
 This record covers the documented snapshot, not reconstructed release history.
 
-## 1.4.0 - Candidate
+## 1.4.1 - 2026-12-27
+
+- [Open the library at nootopicslibrary.com](https://nootopicslibrary.com/). The hosted reader copies record and reply links using the new address.
+- [Recover Saved from the old site](docs/how-to/move-saved.md#recover-saved-after-the-domain-change) using a private download and import. The dataset, record IDs and backup format are unchanged.
+
+## 1.4.0 - 2026-12-27
 
 - [Save papers, shared links, compounds, threads, messages and searches](docs/reference/files.md#organizing). Add notes and tags, track reading status and reorder a reading queue.
 - [Export a collection or move the whole library](docs/how-to/move-saved.md) between the website and offline copies. Version 2 backups include private annotations. The reader still imports version 1.

@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
@@ -19,6 +19,8 @@ Use **Copy link** to omit search terms, local paths and personal notes. The copi
 ## Network and files
 
 The downloaded reader searches locally. No analytics or search requests appear in its standalone script. Downloading the archive contacts the host. **Open source** visits another site, which can receive network information. The reader uses a no-referrer policy.
+
+The [recovery page](how-to/move-saved.md#recover-saved-after-the-domain-change) is hosted at `bagellover08.github.io`, the old site’s address. Opening it contacts GitHub Pages. Its download button reads the old Saved entry locally. It sends no backup data to either site.
 
 Import reads the file you choose. Backups and collection exports include private notes, tags, saved queries, reading status, queue order and collection names. Result exports omit those fields but can reveal research interests through filenames, citations or selected IDs. Message titles in mixed results can identify participants. Anyone using the same browser profile may see saved data, including the previous version retained after an upgrade.
 

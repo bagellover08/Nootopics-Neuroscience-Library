@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
@@ -39,6 +39,8 @@ You exported the Compounds list. Open the compound and select [Download compound
 Choose **Reset search**. Retry the [Quick Start](quickstart.md) in the same file without address parameters. If it still fails, note the browser version and any nonidentifying error text.
 
 ## Saved items disappeared or changes are temporary
+
+If this happened after the move to nootopicslibrary.com, [recover Saved from GitHub Pages](how-to/move-saved.md#recover-saved-after-the-domain-change) before clearing any site data.
 
 Return to the original browser profile and file location. Choose **All items** and **All collections** and clear filters. Check **Unavailable** for records missing in this copy.
 

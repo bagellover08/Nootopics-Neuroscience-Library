@@ -2,13 +2,24 @@
 title: "Move your personal library"
 description: "Transfer Saved or a single collection between the website, offline files and browser profiles."
 type: how-to
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
 # Move your personal library
 
 Use a private JSON backup to transfer Saved. The website and downloaded copies do not sync. Moving the HTML file alone can leave notes behind.
+
+## Recover Saved after the domain change
+
+Browser storage belongs to the address where you used the library. Following a redirect to nootopicslibrary.com does not move notes or bookmarks.
+
+1. On the same device and in the same browser profile you used for the old website, open [Recover your saved items](https://bagellover08.github.io/nootopics-saved-recovery/). Leave the old site’s storage intact.
+2. Choose **Download previous backup**. Keep the JSON file private. The recovery page reads the old entry only when you choose the button. It never uploads or deletes the data.
+3. [Open Saved on the new site](https://nootopicslibrary.com/#view=saved). Back up any new items first. Choose **Import**, select the file and review the changes.
+4. Choose **Merge backup**. Check your notes and collections. If a note conflicts, the destination copy wins. Keep both files.
+
+You can also reach recovery from an empty **Saved** list or from **Import** on the new site. If the old browser data was cleared, use an earlier backup. For downloaded copies, open the original HTML file in its original location and follow the transfer steps below.
 
 ## Upgrade from an earlier reader
 

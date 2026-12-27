@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-2c24c74612ed"
+applies_to: "offline-2fe5e4bb6bd2"
 last_verified: null
 ---
 
@@ -22,7 +22,7 @@ A separate `record-index` block maps [record links](../how-to/trace-discussions.
 
 ## Storage
 
-Saved uses the browser’s IndexedDB database `nootopics.reading.v2`. Downloaded files use a separate entry per file path. Browsers may further isolate local files. The hosted reader uses its own entry. There is no account or automatic sync. Use [backup and import](../how-to/move-saved.md) to transfer your library.
+Saved uses the browser’s IndexedDB database `nootopics.reading.v2`. Downloaded files use a separate entry per file path. Browsers may further isolate local files. Each website address has its own storage. Use [the recovery page](../how-to/move-saved.md#recover-saved-after-the-domain-change) to retrieve the old GitHub Pages entry. There is no account or automatic sync. Use [backup and import](../how-to/move-saved.md) to transfer your library.
 
 The theme stays in `localStorage` under `nt.theme`. If no v2 snapshot exists, the reader checks `nt.nootopics.reading.v1`, then the legacy `nt.saved` URL array. **Back up original** lets you save a copy before upgrading. The reader validates the new data and reads it back within a single transaction. It leaves both old keys untouched.
 
