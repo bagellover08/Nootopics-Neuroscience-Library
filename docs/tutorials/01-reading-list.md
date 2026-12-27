@@ -2,7 +2,7 @@
 title: "Build a reading list with a research question"
 description: "After the Quick Start, make a one-paper collection and a private backup in a fresh browser profile."
 type: tutorial
-applies_to: "offline-01d78b59462c"
+applies_to: "offline-78340a94e9bc"
 last_verified: null
 ---
 

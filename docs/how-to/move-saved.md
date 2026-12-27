@@ -2,7 +2,7 @@
 title: "Move saved papers to another browser"
 description: "Transfer collections and notes between two copies of the reader."
 type: how-to
-applies_to: "offline-01d78b59462c"
+applies_to: "offline-78340a94e9bc"
 last_verified: null
 ---
 

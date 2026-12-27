@@ -2,7 +2,7 @@
 title: "How the Member archive works"
 description: "The reader searches a fixed copy of shared material in the browser."
 type: explanation
-applies_to: "offline-01d78b59462c"
+applies_to: "offline-78340a94e9bc"
 last_verified: null
 ---
 
@@ -24,7 +24,7 @@ Saved papers use a separate list of URLs. The reader compares those URLs with th
 
 ## Why counts differ
 
-Revision 56dbda5 contains 22,057 paper URLs, 26,096 shared links, 5,906 threads, 970 compounds and 77 topics. Links can point to papers, so adding these counts would double-count material. Multiple URLs can refer to one study. The **Through** date comes from the first paper’s first-share timestamp, not an audit of Discord coverage.
+Version 1.0.1 contains 22,135 paper URLs, 26,186 shared links, 5,933 threads with 27,022 messages, 970 compounds and 77 topics. Links can point to papers, so adding these counts would double-count material. Multiple URLs can refer to one study. The **Through** date comes from the first paper’s first-share timestamp, not an audit of Discord coverage.
 
 ## Related
 

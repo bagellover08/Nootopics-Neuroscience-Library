@@ -2,8 +2,8 @@
 title: "Download a compound’s papers, links and discussions"
 description: "Get the associated records rather than a summary of compound counts."
 type: how-to
-applies_to: "offline-01d78b59462c"
-last_verified: 2026-12-18
+applies_to: "offline-78340a94e9bc"
+last_verified: 2026-12-26
 ---
 
 # Download a compound’s papers, links and discussions
@@ -19,7 +19,7 @@ In the Member archive, **Export results** on the Compounds list downloads summar
 
 ## Verify the package
 
-Compare the manifest counts with the download dialog. With all categories selected in this snapshot, the tagged package contains 301 papers, 336 links and 303 threads. Enabling keyword matches gives 304 papers, 342 links and 304 threads. Counts overlap across categories.
+Compare the manifest counts with the download dialog. With all categories selected in this snapshot, the tagged package contains 301 papers, 336 links and 305 threads. Enabling keyword matches gives 304 papers, 342 links and 306 threads. Counts overlap across categories.
 
 For a ZIP, open `manifest.json`. For JSON, inspect the manifest at the top of the file. Keep it with your analysis so you can identify the dataset and inclusion rules later.
 

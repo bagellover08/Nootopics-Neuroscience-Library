@@ -1,14 +1,14 @@
 ---
 title: "Check a reader change"
-description: "The public repository at 56dbda5 contains only the generated HTML file."
+description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-01d78b59462c"
+applies_to: "offline-78340a94e9bc"
 last_verified: null
 ---
 
 # Check a reader change
 
-The public repository at 56dbda5 contains only the generated HTML file.
+Check the full reader and its documentation against the same archive snapshot.
 
 ## Establish the baseline
 

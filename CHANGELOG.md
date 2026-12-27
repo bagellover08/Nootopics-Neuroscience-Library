@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-01d78b59462c"
+applies_to: "offline-78340a94e9bc"
 last_verified: null
 ---
 
@@ -10,7 +10,16 @@ last_verified: null
 
 This record covers the documented snapshot, not reconstructed release history.
 
-## Unreleased
+## 1.0.1
+
+### Updated archive
+
+- The December 23 refresh adds 78 paper records, 90 links, 27 threads and 91 messages compared with v1.0.0. The [archive overview](docs/concepts/overview.md) explains how these counts overlap.
+- The [compound download guide](docs/how-to/download-compound.md) includes updated counts for the caffeine example.
+
+### Corrected citation
+
+- A supplementary appendix in the December 23 refresh appeared as a separate paper. The PDF remains in **All links**. **Papers** and citation exports keep the original article and omit the false citation. All paper URLs from v1.0.0 remain available.
 
 ## 1.0.0 - 2026-12-18
 

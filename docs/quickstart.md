@@ -2,8 +2,8 @@
 title: "Quick Start"
 description: "Find a paper and see where the community discussed it without leaving the archive."
 type: quickstart
-applies_to: "offline-01d78b59462c"
-last_verified: 2026-12-18
+applies_to: "offline-78340a94e9bc"
+last_verified: 2026-12-26
 ---
 
 # Quick Start
@@ -12,13 +12,13 @@ Find a paper and see where the community discussed it without leaving the archiv
 
 ## Before you begin
 
-Use a browser with JavaScript enabled. No Discord account, token, Python installation or local service is required. These checks use the **Member archive** with data from snapshot 56dbda5. The file includes identifiable discussions. [Read the privacy notes](security.md) before sharing a file or screenshot.
+Use a browser with JavaScript enabled. No Discord account, token, Python installation or local service is required. These checks use the **Member archive** from v1.0.1. The file includes identifiable discussions. [Read the privacy notes](security.md) before sharing a file or screenshot.
 
 ## Open the archive
 
 [Extract the reader package](install/index.md) and open **index.html** in your browser. The HTML file contains everything you need to search offline.
 
-Wait for **Opening the library…** to disappear. Look for **Research papers**, **Anecdotes** and **All links**. With a fresh address and no filters, the summary reads **1–20 of 22,057 results**. This identifies the snapshot used here. Other copies may contain different records.
+Wait for **Opening the library…** to disappear. Look for **Research papers**, **Anecdotes** and **All links**. With a fresh address and no filters, the summary reads **1–20 of 22,135 results**. This identifies the snapshot used here. Other copies may contain different records.
 
 ## Find the discussion
 

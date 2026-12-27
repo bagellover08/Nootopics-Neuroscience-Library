@@ -2,8 +2,8 @@
 title: "Find messages by a member"
 description: "Distinguish a member’s own words from replies in the same conversation."
 type: how-to
-applies_to: "offline-01d78b59462c"
-last_verified: 2026-12-18
+applies_to: "offline-78340a94e9bc"
+last_verified: 2026-12-26
 ---
 
 # Find messages by a member

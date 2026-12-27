@@ -1,6 +1,6 @@
 # NooTopics Neuroscience Library
 
-> Offline Member archive 01d78b59462c, data from 56dbda5. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v1.0.1 (78340a94e9bc), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
 
@@ -23,6 +23,6 @@
 - [What leaves your browser](security.md): The Member archive contains names, comments and personal reports in the downloaded HTML itself.
 - [Troubleshoot the Member archive](troubleshooting.md): Start with the symptom in your downloaded copy. Protect unsaved notes before reloading.
 - [Archive glossary](glossary.md): These terms distinguish search results from material you save.
-- [Check a reader change](contributing.md): The public repository at 56dbda5 contains only the generated HTML file.
+- [Check a reader change](contributing.md): Check the full reader and its documentation against the same archive snapshot.
 - [Public reader maintenance](../AGENTS.md): These instructions apply to this documentation package and the corresponding public archive, not the private generator workspace.
 - [Changelog](../CHANGELOG.md): This record covers the documented snapshot, not reconstructed release history.
