@@ -2,7 +2,7 @@
 title: "Archive glossary"
 description: "These terms distinguish search results from material you save."
 type: reference
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 

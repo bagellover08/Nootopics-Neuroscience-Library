@@ -2,7 +2,7 @@
 title: "Export selected references"
 description: "Create a bibliography from Papers or Saved without exporting personal notes."
 type: how-to
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -15,6 +15,8 @@ Create a bibliography from Papers or Saved without exporting personal notes.
 3. Choose **Export selected**. Confirm **Selected papers** shows two records.
 4. Choose **RIS** under **File format** and confirm the export count.
 5. Open the downloaded file as text. Verify two records ending in **ER  -** and compare their source URLs to your selections.
+
+When **Group by publication** is on, each exported citation represents one group. JSON lists its matching source URLs, their combined shares and the full set of publication sources. Use **Show every source** to export a separate citation for each matching URL.
 
 ## Related
 

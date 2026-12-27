@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 

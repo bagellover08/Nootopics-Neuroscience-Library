@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -13,6 +13,8 @@ The reader distinguishes the archive, browser storage, private backups and citat
 ## Archive
 
 `index.html` contains UTF-8 markup, styles, assets, scripts and a JSON block named `dataset`. The paper tuples contain title, URL, identifier, year, journal, source, topic, study type, flags, shares, first share, compounds, authors, publication date, DOI and PMID in order. Flag bits 1 and 2 mark preprint and retraction respectively.
+
+The v2 dataset adds `research`. It holds citation evidence, source groups, review flags, version links, a study pilot and the compound dictionary. Group positions refer to the paper array in this copy.
 
 The `community` object holds shared links in `rows` and threads in `anec`. Tables include `anecAuthors`, `compoundCats`, `sources`, `channels`, `servers`, `studyTypes`, `subtopics`, `topics` and `compounds`. Links can point to paper positions. Threads contain start, main participant, tags, firsthand marker, doses, routes, durations, previous thread and messages. This internal layout differs from every download below.
 
@@ -64,7 +66,9 @@ Anecdotes sort messages by timestamp within each thread. CSV has one row per mes
 ### Paper formats
 
 - **JSON** contains an array of `title`, `authors`, `journal`, `publication_date`, `doi`, `pmid`, `url`, `study_type`, `topic`, `compounds`, `preprint`, `retracted`, `first_shared` and `shares` fields. Authors and compounds are arrays. Status fields are booleans. Missing bibliographic values can be null.
-- **CSV** uses that field order, readable headers by default (**Include column headers**), UTF-8 with byte order mark, quoted cells and semicolon-separated arrays. Formula-like prefixes receive an apostrophe.
+- Additional JSON fields include `pmcid`, `publication_sources`, `publication_shares`, `matching_sources` and `evidence`. In grouped exports `shares` sums only the matching sources. Other citation fields describe the displayed source. Evidence includes status sources, available retrieval dates, review state and any associated versions. The grouped evidence lists the matching source records.
+- Expanded searches include `compound_rule` in JSON and CSV, and an inclusion note in Markdown or citation files. It describes the option and tag matches. Expansion changes tag matching only.
+- **CSV** uses that field order with extra evidence encoded as JSON, readable headers by default (**Include column headers**), UTF-8 with byte order mark, quoted cells and semicolon-separated arrays. Formula-like prefixes receive an apostrophe.
 - **RIS** and **BibTeX** use journal article types for non-preprints with journals, generic or miscellaneous otherwise. Notes can include status flags and identifiers. BibTeX keys derive from the URL.
 
 Result files exclude personal notes and collections. Filenames can include search terms and filters, a page or selection suffix and the local date. A JSON export cannot restore Saved.
@@ -74,6 +78,8 @@ Result files exclude personal notes and collections. Filenames can include searc
 **Download compound data** in a compound’s detail dialog covers the whole snapshot, independent of the current result page. **Compound information**, **Research papers**, **All links** and **Anecdotes** start checked. At least one is required.
 
 **Include additional keyword matches** starts off. A name substring can match a title, journal, identifier, DOI, URL, comment or message body, ignoring case and accents. The test excludes assigned tags and member names. Unlike a [Papers search](reader.md#sections), it does not split the compound name into separate terms or search all indexed fields.
+
+Version 2 packages include an `expansion` manifest entry with both switches and the names tested. Each record lists `matched_tags` and `matched_keywords`. Keywords refer to the included names. Leaving keyword expansion off still records text matches on already tagged records.
 
 Each record has an `association`: `tagged` for an assigned label alone, `keyword` for text alone or `both`. The default includes tagged and both. Expanding adds keyword-only records. A record appears once per category. A link and its associated paper can both appear.
 

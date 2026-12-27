@@ -2,7 +2,7 @@
 title: "Download a compound’s papers, links and discussions"
 description: "Get the associated records rather than a summary of compound counts."
 type: how-to
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: 2026-12-26
 ---
 
@@ -16,6 +16,8 @@ In the Member archive, **Export results** on the Compounds list downloads summar
 2. Choose **Download compound data**. Leave the categories you need checked.
 3. Leave **Include additional keyword matches** off for assigned tags only. Turn it on to add text mentions. A mention does not establish that a study tested the compound.
 4. Choose **ZIP** for separate files or **JSON** for one structured dataset. Select **Download**.
+
+**Include synonyms** and **Include related forms** use the [compound name rules](find-papers.md#expand-compound-names). They start off independently of the keyword option. With only related forms enabled, the Caffeine package contains 307 paper sources, 346 links and 393 threads. The package counts each matching record once. It retains all citation sources even if you grouped results in Papers.
 
 ## Verify the package
 

@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -10,7 +10,14 @@ last_verified: null
 
 This record covers the documented snapshot, not reconstructed release history.
 
-## 1.1.0 - Candidate
+## 1.2.0 - Candidate
+
+- [Group matching sources by publication](docs/how-to/find-papers.md#compare-publications-and-sources) and switch between their original records, notes and discussions.
+- [Expand compound tags](docs/how-to/find-papers.md#expand-compound-names) using synonyms or related forms. Compound packages record the included names.
+- Inspect study evidence, version links and recorded status in paper details. The source catalog and saved backup format are unchanged.
+- [Paper and compound downloads](docs/reference/files.md#exports) include new fields. Scripts that read a fixed set of CSV columns should use the headers.
+
+## 1.1.0 - 2026-12-27
 
 - [Copy a link to a record or a specific reply](docs/how-to/trace-discussions.md#share-a-record-or-reply). The reader opens the linked detail and expands a collapsed reply. A missing or ambiguous link shows an explanation.
 - [Advanced search](docs/reference/reader.md#advanced-search) supports phrases, AND, OR, exclusions, fields, publication years, first-share dates, identifiers and recorded publication flags. Excerpts highlight the words that matched.

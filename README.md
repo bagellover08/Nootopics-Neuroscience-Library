@@ -2,7 +2,7 @@
 title: "NooTopics Neuroscience Library"
 description: "Search research papers, shared links and member discussions from NooTopics in a standalone browser archive."
 type: landing
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -10,7 +10,7 @@ last_verified: null
 
 Search research papers, shared links and member discussions from NooTopics in a standalone browser archive.
 
-This v1.1.0 reader uses the same December 23, 2026 archive as v1.0.2. [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
+This v1.2.0 candidate keeps the December 23, 2026 archive and adds [publication groups and compound names](docs/how-to/find-papers.md#compare-publications-and-sources). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
 
 **Privacy:** The file contains identifiable comments and personal reports. Read [what travels with the file](docs/security.md) before sharing it.
 

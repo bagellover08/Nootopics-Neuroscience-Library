@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -36,7 +36,7 @@ Type directly in **Search library** or open **Advanced search**. The field short
 | `author:"Example Researcher"` | Match part of one publication credit. |
 | `channel:example` | Match a recorded channel name on a link or a link associated with the paper. |
 | `study:review journal:sleep topic:memory` | Match text within the study type, journal and primary topic. |
-| `has:doi` | Require a recorded DOI. Other choices are `has:pmid`, `has:pmcid` and `has:identifier`. Use `doi:` or `pmid:` with a specific value to match that identifier. |
+| `has:doi` | Require a recorded DOI. Other choices are `has:pmid`, `has:pmcid` and `has:identifier`. Use `doi:`, `pmid:` or `pmcid:` (for example, `pmcid:PMC6611468`) with a specific value to match that identifier. |
 | `is:preprint` or `is:retracted` | Require a recorded publication flag. A missing flag does not establish publication status. |
 
 Only uppercase AND, OR and NOT act as operators. Ordinary URLs, hyphenated words and DOI punctuation such as parentheses stay intact. Parentheses do not group expressions. Use quotes for field values containing spaces. Dates are inclusive. A record with an unknown date cannot match a range.
@@ -80,6 +80,8 @@ The preview shows the selected member’s first qualifying message. Opening a th
 
 ## Details
 
+Open **Study evidence and status** for study design, species or model, publication status and the available sources. Unknown means the archive lacks a classification. Unverified flags can be incomplete or out of date. Different sources can disagree. The pilot record `pmid:34836235` also includes sample size, population, measured outcomes, funding and access with a citation. Source links require an internet connection.
+
 A topic offers **View papers** and its paper count. A compound opens counts and shortcuts for nonempty sections. **Record details** includes available bibliographic fields, first share, share count, **Related compounds** and linked **Community discussion**. Selecting an author, compound or name under **Shared by** starts a new paper search. **Preprint** and **Retracted** reflect recorded flags only. **Open source** opens an external HTTP or HTTPS address in a new tab.
 
 **View paper** appears on linked records with a paper reference. Threads show timestamps in UTC, replies and **First-hand report** labels. Without a search some short replies collapse. **Read earlier thread** follows a recorded predecessor. **Back to later thread** retraces that path.
@@ -91,6 +93,8 @@ The URL fragment stores search state. The `member` value is a sharer in **Papers
 **sort** values by section: **recent**, **relevance**, **year**, **shares** for papers, saved and links; **name**, **links** for topics and compounds, plus **anecdotes** for compounds; **newest**, **oldest**, **longest** for anecdotes. Unsupported choices use the first available sort.
 
 Filter keys are **author**, **journal**, **year**, **study_type**, **topic**, **compound**, **source**, **channel**, **server**, **member**, **firsthand** and **dose**. The last two accept **yes**. Repeat `compound` for multiple tags and add `match=all` to require all of them. The default is any. Advanced controls use `year_from`, `year_to`, `shared_from`, `shared_to`, `has`, `is` and `literal=yes`.
+
+Use `grouped=yes` in Papers for [publication groups](../how-to/find-papers.md#compare-publications-and-sources). The flags `synonyms=yes` and `related=yes` enable [compound expansion](../how-to/find-papers.md#expand-compound-names). All three default to off.
 
 The `record` key opens a [specific detail or message](../how-to/trace-discussions.md#share-a-record-or-reply). Back and Forward restore search and detail state. A reviewed correction may redirect an old ID. A missing or ambiguous ID opens an explanation. Collections, selections and personal notes stay out of the address.
 

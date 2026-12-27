@@ -2,7 +2,7 @@
 title: "How the Member archive works"
 description: "The reader searches a fixed copy of shared material in the browser."
 type: explanation
-applies_to: "offline-bd4f3bf5776e"
+applies_to: "offline-d4e6193bf1d1"
 last_verified: null
 ---
 
@@ -24,7 +24,7 @@ Saved papers use a separate list of URLs. The reader compares those URLs with th
 
 ## Why counts differ
 
-The December 23, 2026 snapshot contains 22,135 paper URLs, 26,186 shared links, 5,933 threads with 27,022 messages, 970 compounds and 77 topics. Links can point to papers, so adding these counts would double-count material. Multiple URLs can refer to one study. The **Through** date comes from the first paper’s first-share timestamp, not an audit of Discord coverage.
+The December 23, 2026 snapshot contains 22,135 paper URLs, 26,186 shared links, 5,933 threads with 27,022 messages, 970 compounds and 77 topics. Links can point to papers, so adding these counts would double-count material. Multiple URLs can refer to one study. The reader groups the 22,135 citation URLs into 20,642 provisional publications. These include 1,376 groups with more than one URL. The **Through** date comes from the first paper’s first-share timestamp, not an audit of Discord coverage.
 
 ## Related
 
