@@ -2,7 +2,7 @@
 title: "Trace a paper to its discussion"
 description: "Use the Member archive to separate the original citation from comments and personal reports."
 type: how-to
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: 2026-12-26
 ---
 

@@ -2,7 +2,7 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -10,7 +10,13 @@ last_verified: null
 
 This record covers the documented snapshot, not reconstructed release history.
 
-## 1.3.0 - Candidate
+## 1.4.0 - Candidate
+
+- [Save papers, shared links, compounds, threads, messages and searches](docs/reference/files.md#organizing). Add notes and tags, track reading status and reorder a reading queue.
+- [Export a collection or move the whole library](docs/how-to/move-saved.md) between the website and offline copies. Version 2 backups include private annotations. The reader still imports version 1.
+- Saved now uses IndexedDB. You can download the old data before upgrading and retry after a storage failure. The archive dataset is unchanged.
+
+## 1.3.0 - 2026-12-27
 
 - [Explore a compound](docs/how-to/download-compound.md#explore-a-profile) by publication year or topic. Use **Has structure** to find six profiles with chemical identifiers and offline drawings.
 - [Compound packages](docs/reference/files.md#compound-packages) now include the profile and separate counts for exact tags, expanded tags and additional keyword matches. The saved backup format is unchanged.

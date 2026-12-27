@@ -2,7 +2,7 @@
 title: "Member archive documentation"
 description: "Choose a task for the offline NooTopics Member archive."
 type: landing
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -25,7 +25,8 @@ Choose a task for the offline NooTopics Member archive.
 - [Find papers by keyword or tag](how-to/find-papers.md)
 - [Trace a paper to its discussion](how-to/trace-discussions.md)
 - [Export selected references](how-to/export-references.md)
-- [Move saved papers](how-to/move-saved.md)
+- [Save records, tag items and manage the queue](reference/files.md#organizing)
+- [Move your personal library](how-to/move-saved.md)
 
 ## Reference
 

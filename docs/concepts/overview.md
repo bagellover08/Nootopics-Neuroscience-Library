@@ -2,7 +2,7 @@
 title: "How the Member archive works"
 description: "The reader searches a fixed copy of shared material in the browser."
 type: explanation
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -13,14 +13,14 @@ The reader searches a fixed copy of shared material in the browser.
 ```text
 HTML file → embedded data → searchable records → matching rows → result page
                                   ↑                  ↓
-                           saved URL list       result export
+                           saved references       result export
                                   ↕
                             private backup
 ```
 
 At startup the reader parses the embedded data, expands table references and builds normalized text for each record. A search scans the active section, applies filters, sorts matches and normally displays 20 rows. An export can include matches beyond that page. A [compound package](../reference/files.md#compound-packages) instead searches the complete snapshot for one compound and records the dataset fingerprint.
 
-Saved papers use a separate list of URLs. The reader compares those URLs with the snapshot to show saved citations. A backup preserves that list and your notes independently of the archive.
+Saved keeps record IDs and search parameters in this browser. The reader retrieves titles and messages from the archive when you open Saved. A private backup preserves references and annotations independently of the archive.
 
 ## Why counts differ
 

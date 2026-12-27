@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -38,13 +38,15 @@ You exported the Compounds list. Open the compound and select [Download compound
 
 Choose **Reset search**. Retry the [Quick Start](quickstart.md) in the same file without address parameters. If it still fails, note the browser version and any nonidentifying error text.
 
-## Saved papers disappeared or changes are temporary
+## Saved items disappeared or changes are temporary
 
-Return to the original browser profile and file location. If the tab reports temporary changes, back up before closing it. For unreadable saved data, preserve **Download original data** before attempting recovery. Check for a different catalog or collection before assuming the links were deleted.
+Return to the original browser profile and file location. Choose **All items** and **All collections** and clear filters. Check **Unavailable** for records missing in this copy.
+
+If storage fails, download a backup before closing the tab. Allow browser storage or free space and select **Retry storage**. An interrupted upgrade leaves the old data in place. If another tab made a change, copy your draft before closing the editor. For unreadable data, choose **Download original data** before attempting recovery. [Import a known good copy](how-to/move-saved.md) in a clean profile.
 
 ## Could not read this backup
 
-Check whether the file came from **Back up**, not **Export results**. Compare its size and fields to the [backup schema](reference/files.md#backups). Use an intact copy. Do not post it publicly.
+Choose a JSON file from **Back up** or **Export collection**. Result exports cannot be restored. Compare its size and fields to the [backup schema](reference/files.md#backups). Use an intact copy. Do not post it publicly.
 
 ## Still stuck
 

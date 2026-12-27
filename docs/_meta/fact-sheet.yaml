@@ -1,19 +1,19 @@
 product: NooTopics Neuroscience Library (Member archive)
-version_documented: "offline-90c16057e30c"
+version_documented: "offline-2c24c74612ed"
 commit: null
 dataset_source_commit: null
 dataset_sha256: f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad
 snapshot_date: "2026-12-23"
-html_sha256: 90c16057e30c95e9565b591891ee3f574fb333fed759fa648323ca085576af49
+html_sha256: 2c24c74612edc8fc19fe9dc66fdc7bb03673572f1fe4342394dec8f9f596402b
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]
 install_methods: {recommended: Open the downloaded HTML file}
 config: {locations: [URL fragment, browser storage], precedence: independent settings}
 terminology: {backup: private saved data, export: downloaded results including conversation context where applicable, thread: grouped messages}
-top_tasks: [find papers, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, move saved papers]
+top_tasks: [find papers, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, organize saved items, move a personal library]
 ranking_basis: Interface and About text, not usage analytics
-common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved papers]
+common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved items]
 audit: The snapshot includes the appendix correction. Use the HTML and dataset fingerprints to verify a copy.
 open_questions: [Browser support policy, project license, private reporting channel]
 phases: [discovery, architecture, quickstart, reference, guides, tutorial, explanation, supporting, verification, report]

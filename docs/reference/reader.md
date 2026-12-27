@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -47,7 +47,7 @@ Highlights mark matching text. An excerpt can show a match in a field missing fr
 
 ## Sections
 
-The first sort listed is the default. For Papers, Saved and All links, a nonempty query adds **Relevance** as the default. It counts terms found in the title, retaining input order for ties. **Newest publication** compares publication dates, falling back to year. A year alone follows more precise dates in that year.
+The first sort listed is the default. For Papers and All links, a nonempty query adds **Relevance** as the default. It counts terms found in the title, retaining input order for ties. **Newest publication** compares publication dates, falling back to year. A year alone follows more precise dates in that year.
 
 | Section | Searchable text | Filters | Sort choices |
 |---|---|---|---|
@@ -56,7 +56,7 @@ The first sort listed is the default. For Papers, Saved and All links, a nonempt
 | Compounds | Compound name | Has structure | A–Z, Most links, Most anecdotes |
 | Anecdotes | Messages, participant names, compounds, extracted doses, routes and durations | Compound, Member, First-hand only, Mentions a dose | Newest first, Oldest first, Longest threads (message count) |
 | All links | Title, URL, identifier, journal, year, study type, topics, compounds, comment, sharers, channels, servers and source | Topic, Compound, Source, Channel, Server, Study type, Publication year | Recently shared, Newest publication, Most shared |
-| Saved | Same as Papers, excluding notes and collection names | Paper filters except Member, plus the current collection | Same as Papers |
+| Saved | Archive text for saved records, individual reply text for messages, terms and filters for searches. Personal notes are excluded. | Item type, reading status, tag, collection and queue. Choose Paper for the paper filters except Member. | Recently saved, Relevance with a query, Recently shared, Newest publication, Most shared. The queue uses its own order. |
 
 Filters combine by intersection across all alternatives in the query. Most pickers choose one exact value. **Compound** → **Choose several** supports **Match any** and **Match all** for assigned tags. **Topic** tests the primary topic. In **Papers**, [Member](../how-to/find-papers.md#find-papers-a-member-shared) matches a name recorded on any link to that paper. **Author** matches a publication credit. Member, author and journal counts reflect the other filters and keywords. These paper filters and lists over 15 entries have a search box. Enter selects the first match. **Show more** adds up to 60 choices.
 
@@ -90,7 +90,9 @@ A topic offers **View papers** and its paper count. A [compound profile](../how-
 
 The URL fragment stores search state. The `member` value is a sharer in **Papers** and a participant in **Anecdotes**. Only **Anecdotes** uses `mode` with a selected member. It accepts `messages` (default and fallback), `started` or `involved`. For example, `#view=papers&q=caffeine` opens a keyword search. **view** accepts **papers** (fallback), **topics**, **compounds**, **anecdotes**, **links** and **saved**. **q** defaults to empty. **offset** defaults to zero, clamps to 0–1,000,000 and resets if the page is empty.
 
-**sort** values by section: **recent**, **relevance**, **year**, **shares** for papers, saved and links; **name**, **links** for topics and compounds, plus **anecdotes** for compounds; **newest**, **oldest**, **longest** for anecdotes. Unsupported choices use the first available sort.
+Saved uses `sort=added` by default. Collection, queue, item type, tag and status choices stay out of the address. [Organize saved items](files.md#organizing) or [move a collection](../how-to/move-saved.md).
+
+Other **sort** values include **recent**, **relevance**, **year**, **shares** for papers, saved and links; **name**, **links** for topics and compounds, plus **anecdotes** for compounds; **newest**, **oldest**, **longest** for anecdotes. Unsupported choices use the first available sort.
 
 Filter keys are **author**, **journal**, **year**, **study_type**, **topic**, **compound**, **source**, **channel**, **server**, **member**, **firsthand** and **dose**. The last two accept **yes**. Repeat `compound` for multiple tags and add `match=all` to require all of them. The default is any. Advanced controls use `year_from`, `year_to`, `shared_from`, `shared_to`, `has`, `is` and `literal=yes`.
 

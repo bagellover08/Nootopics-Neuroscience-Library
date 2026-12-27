@@ -2,7 +2,7 @@
 title: "NooTopics Neuroscience Library"
 description: "Search research papers, shared links and member discussions from NooTopics in a standalone browser archive."
 type: landing
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -10,7 +10,7 @@ last_verified: null
 
 Search research papers, shared links and member discussions from NooTopics in a standalone browser archive.
 
-This v1.3.0 candidate keeps the December 23, 2026 archive and adds [offline compound profiles](docs/how-to/download-compound.md#explore-a-profile). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
+This v1.4.0 candidate keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
 
 **Privacy:** The file contains identifiable comments and personal reports. Read [what travels with the file](docs/security.md) before sharing it.
 

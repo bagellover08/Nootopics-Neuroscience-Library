@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -20,7 +20,7 @@ Use **Copy link** to omit search terms, local paths and personal notes. The copi
 
 The downloaded reader searches locally. No analytics or search requests appear in its standalone script. Downloading the archive contacts the host. **Open source** visits another site, which can receive network information. The reader uses a no-referrer policy.
 
-Import reads the file you choose. Backups include notes and collection names. Result exports omit those fields but can reveal research interests through filenames and citations. Anyone using the same browser profile may see saved data.
+Import reads the file you choose. Backups and collection exports include private notes, tags, saved queries, reading status, queue order and collection names. Result exports omit those fields but can reveal research interests through filenames, citations or selected IDs. Message titles in mixed results can identify participants. Anyone using the same browser profile may see saved data, including the previous version retained after an upgrade.
 
 **Anecdotes** exports contain full conversations with original names, even after filtering by member. **All links** can include comments and sharer names. Both categories start selected in [compound packages](how-to/download-compound.md). Review those files before sharing them.
 

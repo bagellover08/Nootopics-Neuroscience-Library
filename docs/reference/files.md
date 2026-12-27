@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -18,34 +18,46 @@ The v3 dataset adds `profiles`, keyed by exact archive label. It retains `resear
 
 The `community` object holds shared links in `rows` and threads in `anec`. Tables include `anecAuthors`, `compoundCats`, `sources`, `channels`, `servers`, `studyTypes`, `subtopics`, `topics` and `compounds`. Links can point to paper positions. Threads contain start, main participant, tags, firsthand marker, doses, routes, durations, previous thread and messages. This internal layout differs from every download below.
 
-A separate `record-index` block maps [record links](../how-to/trace-discussions.md#share-a-record-or-reply) to this snapshot. The numeric row and message positions in downloads are local to that snapshot. Saved papers still use their citation URLs.
+A separate `record-index` block maps [record links](../how-to/trace-discussions.md#share-a-record-or-reply) to this snapshot. The numeric row and message positions in downloads are local to that snapshot. Saved records use stable IDs. Paper bookmarks retain the citation URL for recovery.
 
 ## Storage
 
-Browser `localStorage` holds `nt.theme` (dark when set to dark, otherwise light) and `nt.nootopics.reading.v1` (backup schema). Only when the latter is absent does the reader try `nt.saved`, a legacy JSON array of URLs, defaulting to empty. There is no account sync. Failed writes can leave changes only in the current tab. **Download original data** preserves unreadable data when available.
+Saved uses the browser’s IndexedDB database `nootopics.reading.v2`. Downloaded files use a separate entry per file path. Browsers may further isolate local files. The hosted reader uses its own entry. There is no account or automatic sync. Use [backup and import](../how-to/move-saved.md) to transfer your library.
+
+The theme stays in `localStorage` under `nt.theme`. If no v2 snapshot exists, the reader checks `nt.nootopics.reading.v1`, then the legacy `nt.saved` URL array. **Back up original** lets you save a copy before upgrading. The reader validates the new data and reads it back within a single transaction. It leaves both old keys untouched.
+
+If storage fails, back up changes in the current tab before leaving. **Retry storage** attempts to save them again. If you see **Download original data**, preserve the unreadable file before [troubleshooting](../troubleshooting.md).
 
 ## Organizing
 
-The bookmark toggles **Save paper** and **Remove from saved**. Removing an annotated or grouped paper requires **Remove paper**, deleting its note and memberships. An unannotated, ungrouped bookmark can disappear immediately.
+Bookmark a paper, shared link or thread from the results. You can also open its details to save it with a note. Use **Save compound** in a profile or **Save message** beside a specific timestamp. Expand a short reply first if needed. An item marked **No unique link** cannot be saved individually.
 
-**Organize & add note** or **Organize & edit note** opens membership checkboxes, **New collection (optional)** and **Personal note**. **Save changes** updates the entry. Closing with a changed note can prompt “Discard your unsaved note changes?”
+Use **Save search** after entering a query or choosing filters outside Saved. Selecting the search in Saved runs it on the current copy from the first page, with the original section, filters and sort. A query can return different results in another snapshot.
 
-**Collection** defaults to **All saved papers**. **New collection** and **Create collection** add a name. **Rename** updates memberships. **Delete collection** leaves the papers and notes intact. Selecting a collection resets the Saved search.
+- Choose **Organize** to edit a **Personal note**, choose collections, enter comma-separated **Tags**, or change **Reading status** to **Unread**, **Reading** or **Read**. Select **Save changes**. Closing a changed form asks whether to discard the edits.
+- Check **In reading queue** or choose **Add to queue** in Saved. Open **Reading queue** to change priority with **Move up** and **Move down**. These controls swap consecutive visible items. **Remove from queue** keeps the bookmark. Status and queue membership are independent.
+- Choose **All collections** or one named collection. **New collection** adds a name. **Rename** updates memberships. **Delete collection** leaves items and notes intact. Selecting a collection clears the keyword search.
+- The filled bookmark removes a saved item. Removing an annotated, tagged, grouped, queued or in-progress item and removing a saved search require confirmation. Removing an item also removes its personal data. A plain unread bookmark can disappear immediately.
 
 ## Backups
 
-**Back up** → **Download backup** writes a private JSON object dated in UTC. **Import** → **Choose backup** previews changes. **Merge backup** combines collection memberships by URL, retains nonempty local notes and fills blank notes. Conflicting incoming notes are skipped. Links absent from this catalog remain in backups.
+**Back up** → **Download backup** writes all of Saved. **Export collection** downloads one complete collection. Both are private JSON files, including personal notes and saved queries. **Import** previews the changes before **Merge backup**. Existing nonempty notes and reading statuses take priority. The reader combines tags and memberships and appends new queue entries. Keep the original files to recover skipped versions.
 
-| Field | Constraint |
+| Field | Version 2 rules |
 |---|---|
-| `format`, `version` | String `nootopics-saved`, numeric 1 |
-| `collections` | Array of distinct trimmed names, 1–80 UTF-16 units, no ASCII controls below 32. Comparison uses NFC normalization and lowercase. |
-| `papers` | Array of unique entries by exact `url` |
-| `url` | Lowercase HTTPS prefix followed by non-whitespace, at most 4,096 UTF-16 units total |
-| `note` | String, at most 10,000 UTF-16 units |
-| Per-paper `collections` | Array of distinct names present in the top-level list, spelling must match |
+| `format`, `version` | String `nootopics-saved`, numeric 2 |
+| `collections` | Distinct trimmed names of 1–80 UTF-16 units, no ASCII controls below 32. Comparison uses NFC normalization and lowercase. |
+| `items` | Unique entries in save order. Each contains `ref`, `note`, `tags`, `status` and `collections`. |
+| `ref` | A record `type` and stable `id` for a paper, link, compound, thread or message. A paper keeps its HTTPS `url` even without an ID. A search uses `type` of `search` and a `query` of reader parameters without the leading #, page offset or detail ID. |
+| `note` | String of at most 10,000 UTF-16 units |
+| `tags` | Distinct names with the same limits as collection names. Commas separate tags in the editor. |
+| `status` | `unread`, `reading` or `read` |
+| Item `collections` | Distinct names present in the top-level list, with matching spelling |
+| `queue` | Ordered, unique item keys. Each is a record ID, a fallback paper URL or `search:` followed by the saved query. |
 
-File and serialized list checks reject sizes above 16,777,216 bytes. Browser storage can run out sooner. The legacy array is not an import file.
+Version 1 backups use `papers` with a unique `url`, `note` and `collections` per paper. URLs must start with lowercase HTTPS, contain no whitespace and use at most 4,096 UTF-16 units. Imported v1 entries start unread with no tags or queue positions. Missing URLs remain recoverable. The bare legacy URL array is read from browser storage only.
+
+The file and serialized library limit is 16,777,216 bytes. Browser storage can run out sooner.
 
 ## Exports
 
@@ -55,7 +67,9 @@ File and serialized list checks reject sizes above 16,777,216 bytes. Browser sto
 
 | Section | Formats | Contents |
 |---|---|---|
-| Papers and Saved | CSV, JSON, RIS, BibTeX | Paper metadata as described below |
+| Papers and Saved results containing only available papers | CSV, JSON, RIS, BibTeX | Paper metadata as described below |
+| Mixed Saved results | CSV, JSON | One row per item with type, stable ID, title and source URL where available. Saved queries and missing URLs are omitted. |
+| Mixed Saved results containing available papers | RIS, BibTeX | Only the available papers in the chosen scope. Check the paper count on the export button. |
 | Topics | CSV, JSON | Topic and paper count |
 | Compounds | CSV, JSON | Name, class, category and record counts, not the underlying records |
 | All links | CSV, JSON | Link metadata, associated paper URL, comments, channels, servers and archived sharer names |
@@ -71,7 +85,7 @@ Anecdotes sort messages by timestamp within each thread. CSV has one row per mes
 - **CSV** uses that field order with extra evidence encoded as JSON, readable headers by default (**Include column headers**), UTF-8 with byte order mark, quoted cells and semicolon-separated arrays. Formula-like prefixes receive an apostrophe.
 - **RIS** and **BibTeX** use journal article types for non-preprints with journals, generic or miscellaneous otherwise. Notes can include status flags and identifiers. BibTeX keys derive from the URL.
 
-Result files exclude personal notes and collections. Filenames can include search terms and filters, a page or selection suffix and the local date. A JSON export cannot restore Saved.
+Result files exclude personal notes, tags, collections, reading status, queue positions and saved search definitions. Filenames outside Saved can include search terms and filters. A JSON result export cannot restore Saved.
 
 ## Compound packages
 
@@ -94,4 +108,4 @@ Each record has an `association`: `tagged` for an assigned label alone, `keyword
 
 ## Related
 
-[Move saved papers](../how-to/move-saved.md) · [Export references](../how-to/export-references.md) · [Messages](errors.md)
+[Move your personal library](../how-to/move-saved.md) · [Export references](../how-to/export-references.md) · [Messages](errors.md)

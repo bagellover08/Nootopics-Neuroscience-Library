@@ -2,7 +2,7 @@
 title: "Check a reader change"
 description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-90c16057e30c"
+applies_to: "offline-2c24c74612ed"
 last_verified: null
 ---
 
@@ -21,7 +21,7 @@ Check [compound profiles](how-to/download-compound.md#explore-a-profile) offline
 1. Identify whether the change affects layout, search, saved data or the embedded records. Request the matching generator source before changing generated output.
 2. Keep data changes separate from interface changes. Retain asset notices and use synthetic examples for notes or user reports.
 3. Compare the 589 keyword hits with 301 tagged papers. Check an empty query, an unmatched query and the last result page.
-4. Test the [reading list](tutorials/01-reading-list.md), a private backup round trip and a rejected result export in the import dialog.
+4. Test the [reading list](tutorials/01-reading-list.md), a version 1 import, a mixed collection export and a rejected result export in the import dialog. Restore a backup in a clean profile and verify a message target, a saved query, a note and the queue order.
 5. Check that [author-specific searches](how-to/search-members.md) reject words found only in another person’s replies. Compare the [compound package counts](how-to/download-compound.md) with the manifest.
 6. Check a [record and reply link](how-to/trace-discussions.md#share-a-record-or-reply) in a fresh tab. Try Back, Forward and an invalid ID. Cancel navigation with an unsaved test note and verify that it survives.
 7. Try an exact phrase and a date range. Compare multi-compound searches in both modes with the exported paper URLs.

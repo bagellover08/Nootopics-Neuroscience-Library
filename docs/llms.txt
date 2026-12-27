@@ -1,6 +1,6 @@
 # NooTopics Neuroscience Library
 
-> Offline Member archive v1.3.0 candidate (90c16057e30c), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v1.4.0 candidate (2c24c74612ed), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
 
@@ -17,7 +17,7 @@
 - [Find papers a member shared](how-to/find-papers.md#find-papers-a-member-shared) explains how to filter by the person who shared the paper.
 - [Trace a paper to its discussion](how-to/trace-discussions.md): Use the Member archive to separate the original citation from comments and personal reports.
 - [Export selected references](how-to/export-references.md): Create a bibliography from Papers or Saved without exporting personal notes.
-- [Move saved papers to another browser](how-to/move-saved.md): Transfer collections and notes between two copies of the reader.
+- [Move your personal library](how-to/move-saved.md): Transfer Saved or a single collection between the website, offline files and browser profiles.
 - [Build a reading list with a research question](tutorials/01-reading-list.md): After the Quick Start, make a one-paper collection and a private backup in a fresh browser profile.
 - [How the Member archive works](concepts/overview.md): The reader searches a fixed copy of shared material in the browser.
 - [Why the reader works offline](concepts/design-decisions.md): These trade-offs follow from the published file. The repository does not record which alternatives its authors considered.
