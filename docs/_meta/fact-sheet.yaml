@@ -1,19 +1,19 @@
 product: NooTopics Neuroscience Library (Member archive)
-version_documented: "offline-087d3b53b534"
+version_documented: "offline-bd4f3bf5776e"
 commit: null
 dataset_source_commit: null
 dataset_sha256: 29eb35a8cd9ed5c1ff99531dcb5c081dadbdb4ec958d10fb6e43a6a6e98d89ee
 snapshot_date: "2026-12-23"
-html_sha256: 087d3b53b534ff738b3cf55ea2004558d0cb936f788455df8dcd6bf32f61f33f
+html_sha256: bd4f3bf5776ea4edbc8fa58efbebaf4046c5caa57fbc61ba3896cf9809c9225e
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]
 install_methods: {recommended: Open the downloaded HTML file}
 config: {locations: [URL fragment, browser storage], precedence: independent settings}
 terminology: {backup: private saved data, export: downloaded results including conversation context where applicable, thread: grouped messages}
-top_tasks: [find papers, search members, download compound records, trace discussions, export references, move saved papers]
+top_tasks: [find papers, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, move saved papers]
 ranking_basis: Interface and About text, not usage analytics
-common_failures: [No matches, Search unavailable, unreadable backup, temporary storage, missing saved papers]
+common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved papers]
 audit: The snapshot includes the appendix correction. Use the HTML and dataset fingerprints to verify a copy.
 open_questions: [Browser support policy, project license, private reporting channel]
 phases: [discovery, architecture, quickstart, reference, guides, tutorial, explanation, supporting, verification, report]

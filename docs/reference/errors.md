@@ -2,7 +2,7 @@
 title: "Reader messages"
 description: "These strings cover application errors, empty states and storage warnings in the standalone archive."
 type: reference
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -20,6 +20,10 @@ Browser exception details can vary. The import dialog translates internal valida
 | Could not load the library | Enable JavaScript and reopen the complete file. |
 | Refresh this page to try again. | Enable JavaScript and reopen the complete file. |
 | Search unavailable | Reset the search. If it repeats, check the file version. |
+| Check your search | Check quotes, field names, operators and date ranges. Use [Advanced search](reader.md#advanced-search) for literal text. |
+| Record unavailable | Check the link in a current copy. The record may be absent, changed or ambiguous. |
+| No unique link | The archive cannot distinguish this item reliably. For a reply, share the thread when possible. |
+| Select and copy the link below. | Clipboard access failed. Copy the selected text in **Link to copy**. |
 | Reset search | Reset the search. If it repeats, check the file version. |
 | No matches | Remove a constraint or switch sections. |
 | Try fewer words or remove a filter. | Remove a constraint or switch sections. |

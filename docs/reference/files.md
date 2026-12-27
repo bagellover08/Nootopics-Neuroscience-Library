@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -15,6 +15,8 @@ The reader distinguishes the archive, browser storage, private backups and citat
 `index.html` contains UTF-8 markup, styles, assets, scripts and a JSON block named `dataset`. The paper tuples contain title, URL, identifier, year, journal, source, topic, study type, flags, shares, first share, compounds, authors, publication date, DOI and PMID in order. Flag bits 1 and 2 mark preprint and retraction respectively.
 
 The `community` object holds shared links in `rows` and threads in `anec`. Tables include `anecAuthors`, `compoundCats`, `sources`, `channels`, `servers`, `studyTypes`, `subtopics`, `topics` and `compounds`. Links can point to paper positions. Threads contain start, main participant, tags, firsthand marker, doses, routes, durations, previous thread and messages. This internal layout differs from every download below.
+
+A separate `record-index` block maps [record links](../how-to/trace-discussions.md#share-a-record-or-reply) to this snapshot. The numeric row and message positions in downloads are local to that snapshot. Saved papers still use their citation URLs.
 
 ## Storage
 
@@ -57,7 +59,7 @@ File and serialized list checks reject sizes above 16,777,216 bytes. Browser sto
 | All links | CSV, JSON | Link metadata, associated paper URL, comments, channels, servers and archived sharer names |
 | Anecdotes | CSV, JSON, Markdown | Complete threads, including other participants’ replies and original names |
 
-Anecdotes sort messages by timestamp within each thread. CSV has one row per message. JSON nests messages under threads. Both preserve the original zero-based message position, reply attribution and first-hand flags. With a member filter, `member_match` marks qualifying messages. Markdown displays them with a **Member match** label. The export count refers to threads, not CSV rows.
+Anecdotes sort messages by timestamp within each thread. CSV has one row per message. JSON nests messages under threads. Both preserve the original zero-based message position, reply attribution and first-hand flags. With the Member picker or a positive `member:` search, `member_match` marks qualifying messages. A thread that matches only a separate OR alternative can have no marked messages. Markdown displays matches with a **Member match** label. The export count refers to threads, not CSV rows.
 
 ### Paper formats
 

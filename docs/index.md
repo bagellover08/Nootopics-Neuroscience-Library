@@ -2,7 +2,7 @@
 title: "Member archive documentation"
 description: "Choose a task for the offline NooTopics Member archive."
 type: landing
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -16,6 +16,9 @@ Choose a task for the offline NooTopics Member archive.
 
 ## Guides
 
+- [Share a record or reply](how-to/trace-discussions.md#share-a-record-or-reply)
+- [Search phrases, dates and fields](reference/reader.md#advanced-search)
+- [Combine compound tags](how-to/find-papers.md#combine-compound-tags)
 - [Find papers a member shared](how-to/find-papers.md#find-papers-a-member-shared)
 - [Find messages by a member](how-to/search-members.md)
 - [Download a compound’s papers, links and discussions](how-to/download-compound.md)

@@ -2,7 +2,7 @@
 title: "Quick Start"
 description: "Find a paper and see where the community discussed it without leaving the archive."
 type: quickstart
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: 2026-12-26
 ---
 
@@ -26,7 +26,7 @@ Wait for **Opening the library…** to disappear. Look for **Research papers**, 
 2. Select the first title, beginning “Caffeine and modafinil promote adult neuronal cell proliferation”. The **Record details** dialog opens. The diagonal arrow beside a result would open a different site instead.
 3. Check the rest of the title. It says “in rat dentate gyrus”. That detail matters if you are looking for human evidence. The title alone does not tell you whether the methods support a conclusion.
 4. Scroll to **Community discussion**. This section shows context from sharing the link. The comments are separate from the paper’s findings.
-5. Select **Close**. The reader returns to the matching papers. Select **Clear all** to restore the full list.
+5. To return to this exact paper, use [Copy link](how-to/trace-discussions.md#share-a-record-or-reply). Select **Close** to return to the matching papers. Select **Clear all** to restore the full list.
 
 ## What happened
 

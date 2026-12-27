@@ -2,7 +2,7 @@
 title: "Check a reader change"
 description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -21,7 +21,9 @@ Use a clean browser profile and the [Quick Start](quickstart.md). Record the rev
 3. Compare the 589 keyword hits with 301 tagged papers. Check an empty query, an unmatched query and the last result page.
 4. Test the [reading list](tutorials/01-reading-list.md), a private backup round trip and a rejected result export in the import dialog.
 5. Check that [author-specific searches](how-to/search-members.md) reject words found only in another person’s replies. Compare the [compound package counts](how-to/download-compound.md) with the manifest.
-6. Include results, affected guides and any unresolved browser differences with the proposed change. Never attach a real backup.
+6. Check a [record and reply link](how-to/trace-discussions.md#share-a-record-or-reply) in a fresh tab. Try Back, Forward and an invalid ID. Cancel navigation with an unsaved test note and verify that it survives.
+7. Try an exact phrase and a date range. Compare multi-compound searches in both modes with the exported paper URLs.
+8. Include results, affected guides and any unresolved browser differences with the proposed change. Never attach a real backup.
 
 The public snapshot supplies no build, automated test, lint or submission configuration. The docs package contains Markdown pages under `docs/` and a machine-readable inventory under `docs/_meta/`.
 

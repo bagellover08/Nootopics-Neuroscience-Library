@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -16,7 +16,34 @@ The Member archive searches the current section, not the entire file at once.
 
 The slash key focuses **Search library** outside input and select fields when no dialog is open and neither Ctrl nor Meta is down. **Search** submits immediately. Typing normally triggers a search after 320 ms. Input stops at 200 UTF-16 code units.
 
-Each whitespace-separated term must occur as a substring somewhere in the searchable text. Matching ignores case and combining marks. Quotes and Boolean operators have no special syntax. **Clear all** resets the section search. **Previous** and **Next** move by 20 records. Switching sections starts a fresh search.
+Plain words match substrings, ignoring case and combining marks. Each word must appear somewhere in the searchable text. **Clear all** resets the section search. **Previous** and **Next** move by 20 records. Switching sections starts a fresh search.
+
+## Advanced search
+
+Type directly in **Search library** or open **Advanced search**. The field shortcuts insert a field name at the cursor. Choose **Apply search** to run the query. **Clear filters** in this dialog clears its extra filters while keeping the terms. **Treat operators and quotes as plain text** restores whitespace-based matching for literal searches.
+
+| Example | Meaning |
+|---|---|
+| `"sleep quality"` | Match the phrase in one field or one message. Inside quotes, use `\"` for a double quote and `\\` for a backslash. |
+| `caffeine sleep` or `caffeine AND sleep` | Require both words. |
+| `caffeine OR tea AND sleep` | Match caffeine, or require tea and sleep together. AND takes precedence over OR. |
+| `sleep -mouse` or `sleep NOT mouse` | Exclude matches for mouse. Exclusions apply before AND and OR. |
+| `year:2019..2024` | Match publication years 2019 through 2024. |
+| `shared:2024-02..2025-01-31` | Match the first known share from February 2024 through January 2025. |
+| `shared:2025..` or `year:..2020` | Leave either endpoint open. A single year, month or day can also stand alone for a share date. |
+| `compound:Caffeine` | Require the full compound tag. |
+| `member:example "sleep quality"` | In Anecdotes, require the named participant and the phrase in one message by default. |
+| `author:"Example Researcher"` | Match part of one publication credit. |
+| `channel:example` | Match a recorded channel name on a link or a link associated with the paper. |
+| `study:review journal:sleep topic:memory` | Match text within the study type, journal and primary topic. |
+| `has:doi` | Require a recorded DOI. Other choices are `has:pmid`, `has:pmcid` and `has:identifier`. Use `doi:` or `pmid:` with a specific value to match that identifier. |
+| `is:preprint` or `is:retracted` | Require a recorded publication flag. A missing flag does not establish publication status. |
+
+Only uppercase AND, OR and NOT act as operators. Ordinary URLs, hyphenated words and DOI punctuation such as parentheses stay intact. Parentheses do not group expressions. Use quotes for field values containing spaces. Dates are inclusive. A record with an unknown date cannot match a range.
+
+**Papers**, **Saved** and **All links** support the publication fields above. Linked records can supply author and identifier metadata. Members match complete recorded names, ignoring case but preserving accents. A member and channel on the same record need not describe the same sharing event. **Anecdotes** supports `member:` and `compound:`. **Topics** and **Compounds** search names only. The archive contains no searchable abstracts.
+
+Highlights mark matching text. An excerpt can show a match in a field missing from the visible title or byline. Result downloads include the underlying data without highlight markup.
 
 ## Sections
 
@@ -31,7 +58,7 @@ The first sort listed is the default. For Papers, Saved and All links, a nonempt
 | All links | Title, URL, identifier, journal, year, study type, topics, compounds, comment, sharers, channels, servers and source | Topic, Compound, Source, Channel, Server, Study type, Publication year | Recently shared, Newest publication, Most shared |
 | Saved | Same as Papers, excluding notes and collection names | Paper filters except Member, plus the current collection | Same as Papers |
 
-Filters combine by intersection. One exact value applies per field. **Topic** tests the primary topic. In **Papers**, [Member](../how-to/find-papers.md#find-papers-a-member-shared) matches a name recorded on any link to that paper. **Author** matches a publication credit. Member, author and journal counts reflect the other filters and keywords. These paper filters and lists over 15 entries have a search box. Enter selects the first match. **Show more** adds up to 60 choices.
+Filters combine by intersection across all alternatives in the query. Most pickers choose one exact value. **Compound** → **Choose several** supports **Match any** and **Match all** for assigned tags. **Topic** tests the primary topic. In **Papers**, [Member](../how-to/find-papers.md#find-papers-a-member-shared) matches a name recorded on any link to that paper. **Author** matches a publication credit. Member, author and journal counts reflect the other filters and keywords. These paper filters and lists over 15 entries have a search box. Enter selects the first match. **Show more** adds up to 60 choices.
 
 In **Anecdotes**, **Member** activates [member modes](#member-modes). **Mentions a dose** always tests the thread. Without a member, **First-hand only** also tests the thread.
 
@@ -41,7 +68,7 @@ In **Anecdotes**, the **Member** picker prioritizes exact name matches. Results 
 
 | Mode | Which threads qualify? | Where must keywords match? |
 |---|---|---|
-| Messages by member (default) | The selected person wrote a matching message. | All terms in one message by that person. |
+| Messages by member (default) | The selected person wrote a matching message. | One message by that person must satisfy a complete search alternative. |
 | Threads started by member | The first archived message is by that person. | Anywhere in the searchable thread, including other replies. |
 | Threads involving member | That person participated. | Anywhere in the searchable thread. |
 
@@ -53,7 +80,7 @@ The preview shows the selected member’s first qualifying message. Opening a th
 
 ## Details
 
-A topic opens filtered papers. A compound opens counts and shortcuts for nonempty sections. **Record details** includes available bibliographic fields, first share, share count, **Related compounds** and linked **Community discussion**. Selecting an author, compound or name under **Shared by** starts a new paper search. **Preprint** and **Retracted** reflect recorded flags only. **Open source** opens an external HTTP or HTTPS address in a new tab.
+A topic offers **View papers** and its paper count. A compound opens counts and shortcuts for nonempty sections. **Record details** includes available bibliographic fields, first share, share count, **Related compounds** and linked **Community discussion**. Selecting an author, compound or name under **Shared by** starts a new paper search. **Preprint** and **Retracted** reflect recorded flags only. **Open source** opens an external HTTP or HTTPS address in a new tab.
 
 **View paper** appears on linked records with a paper reference. Threads show timestamps in UTC, replies and **First-hand report** labels. Without a search some short replies collapse. **Read earlier thread** follows a recorded predecessor. **Back to later thread** retraces that path.
 
@@ -63,7 +90,9 @@ The URL fragment stores search state. The `member` value is a sharer in **Papers
 
 **sort** values by section: **recent**, **relevance**, **year**, **shares** for papers, saved and links; **name**, **links** for topics and compounds, plus **anecdotes** for compounds; **newest**, **oldest**, **longest** for anecdotes. Unsupported choices use the first available sort.
 
-Filter keys are **author**, **journal**, **year**, **study_type**, **topic**, **compound**, **source**, **channel**, **server**, **member**, **firsthand** and **dose**. The last two accept **yes**. Unknown values and unavailable fields are ignored. Collection, selection and open dialogs are absent from the address.
+Filter keys are **author**, **journal**, **year**, **study_type**, **topic**, **compound**, **source**, **channel**, **server**, **member**, **firsthand** and **dose**. The last two accept **yes**. Repeat `compound` for multiple tags and add `match=all` to require all of them. The default is any. Advanced controls use `year_from`, `year_to`, `shared_from`, `shared_to`, `has`, `is` and `literal=yes`.
+
+The `record` key opens a [specific detail or message](../how-to/trace-discussions.md#share-a-record-or-reply). Back and Forward restore search and detail state. A reviewed correction may redirect an old ID. A missing or ambiguous ID opens an explanation. Collections, selections and personal notes stay out of the address.
 
 ## Related
 

@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -18,9 +18,17 @@ Check that the browser opened the raw file, not GitHub’s preview. Check JavaSc
 
 Use **Clear all** and repeat one word in the right section. For member comments use **All links**. For thread messages use **Anecdotes**. In **Saved**, also check the active collection. A keyword match does not require a matching tag.
 
+## Check your search
+
+Close quoted phrases and check the spelling of [field names](reference/reader.md#advanced-search). Use uppercase operators only between complete terms, or select **Treat operators and quotes as plain text**. Confirm that the start of a date range comes before its end.
+
+## A copied link does not open the record
+
+Use a reader from v1.1.0 or later. If the text begins with `#`, [attach the fragment to the reader address](how-to/trace-discussions.md#share-a-record-or-reply). **Record unavailable** can mean the item was removed, its identifying fields changed or the archive could not distinguish it from another item.
+
 ## My search shows someone else’s words
 
-Choose **Member** rather than typing a name into the main search. In [Messages by member](how-to/search-members.md), all terms must occur together in that person’s message. Thread modes can match another participant’s words. Downloads preserve everyone’s replies.
+Choose **Member** or use the `member:` field. A name typed as an ordinary keyword can match anywhere. In [Messages by member](how-to/search-members.md), one message by that person must satisfy a complete search alternative. Thread modes can match another participant’s words. Downloads preserve everyone’s replies.
 
 ## My compound download contains only counts
 

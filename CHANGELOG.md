@@ -2,13 +2,20 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 1.1.0 - Candidate
+
+- [Copy a link to a record or a specific reply](docs/how-to/trace-discussions.md#share-a-record-or-reply). The reader opens the linked detail and expands a collapsed reply. A missing or ambiguous link shows an explanation.
+- [Advanced search](docs/reference/reader.md#advanced-search) supports phrases, AND, OR, exclusions, fields, publication years, first-share dates, identifiers and recorded publication flags. Excerpts highlight the words that matched.
+- [Choose several compounds](docs/how-to/find-papers.md#combine-compound-tags) and match any or all of the tags. The same search controls results and downloads.
+- The archive data, saved-paper backups and numeric identifiers in exports retain their v1.0.2 formats.
 
 ## 1.0.2 - 2026-12-27
 

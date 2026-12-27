@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -13,6 +13,8 @@ The Member archive contains names, comments and personal reports in the download
 ## Public archive
 
 Anyone with the file can read the embedded dataset. The page asks crawlers not to index or follow it. That request is not authentication or a confidentiality guarantee. Treat screenshots, copied addresses and the full file as potentially identifying. Search phrases and member filters can appear in browser history.
+
+Use **Copy link** to omit search terms, local paths and personal notes. The copied ID can still identify a specific person’s comments to anyone with the archive. Review the target and surrounding discussion before sharing.
 
 ## Network and files
 

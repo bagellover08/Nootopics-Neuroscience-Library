@@ -2,7 +2,7 @@
 title: "Find papers by keyword or tag"
 description: "Use the Papers section to distinguish text matches from assigned compound labels."
 type: how-to
-applies_to: "offline-087d3b53b534"
+applies_to: "offline-bd4f3bf5776e"
 last_verified: null
 ---
 
@@ -16,6 +16,16 @@ Use the Papers section to distinguish text matches from assigned compound labels
 4. To narrow these records, choose **Author** or **Journal**. Check the count next to a choice before selecting it.
 
 Verify the active compound label above the results. A tag is not proof that the paper tested that compound.
+
+## Combine compound tags
+
+Open **Compound** and select **Choose several**. Search for **Caffeine**, select it, then search for **Nicotine** and select it too. The selected names stay above the choices. Use **Match any** to include either tag or **Match all** to require both. Apply the selection and check the summary. Reopen **Compound** to remove a name or change the matching rule.
+
+## Limit a search by date
+
+Open **Advanced search**. Enter `"sleep quality"` in **Search terms**. Under **Publication year**, choose the first and last years to include. **First shared** uses the earliest known archive share for a paper or link. A paper published in 2018 could first appear in the archive in 2025.
+
+Choose **Identifier present** or **Recorded flag** if needed. Select **Apply search**. Missing metadata does not qualify for a positive filter. Check the source record before drawing conclusions from an absent flag.
 
 ## Find papers a member shared
 
