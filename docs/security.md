@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-d29392b56b6e"
+applies_to: "offline-b82b2dee21a0"
 last_verified: null
 ---
 

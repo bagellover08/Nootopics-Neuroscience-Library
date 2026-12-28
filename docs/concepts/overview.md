@@ -2,7 +2,7 @@
 title: "How the Member archive works"
 description: "The reader searches a fixed copy of shared material in the browser."
 type: explanation
-applies_to: "offline-d29392b56b6e"
+applies_to: "offline-b82b2dee21a0"
 last_verified: null
 ---
 

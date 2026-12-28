@@ -2,7 +2,7 @@
 title: "Public reader maintenance"
 description: "These instructions apply to this documentation package and the corresponding public archive, not the private generator workspace."
 type: reference
-applies_to: "offline-d29392b56b6e"
+applies_to: "offline-b82b2dee21a0"
 last_verified: null
 ---
 

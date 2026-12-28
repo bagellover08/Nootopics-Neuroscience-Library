@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-d29392b56b6e"
+applies_to: "offline-b82b2dee21a0"
 last_verified: null
 ---
 
@@ -42,6 +42,10 @@ Type directly in **Search library** or open **Advanced search**. The field short
 Only uppercase AND, OR and NOT act as operators. Ordinary URLs, hyphenated words and DOI punctuation such as parentheses stay intact. Parentheses do not group expressions. Use quotes for field values containing spaces. Dates are inclusive. A record with an unknown date cannot match a range.
 
 **Papers**, **Saved** and **All links** support the publication fields above. Linked records can supply author and identifier metadata. Members match complete recorded names, ignoring case but preserving accents. A member and channel on the same record need not describe the same sharing event. **Anecdotes** supports `member:` and `compound:`. **Topics** and **Compounds** search names only. The archive contains no searchable abstracts.
+
+### External papers
+
+Select **Find related external papers** in a paper’s details to check the separate list included with your edition. This edition includes no external papers. The button works offline and sends no search to another service. It is unavailable for retracted papers.
 
 ### Related papers
 

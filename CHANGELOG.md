@@ -2,13 +2,18 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-d29392b56b6e"
+applies_to: "offline-b82b2dee21a0"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.3.0 - 2026-12-28
+
+- Choose **Find related external papers** in paper details to check for matches outside the archive. This release contains no external papers.
+- Archive contents, related paper suggestions and Saved backups are unchanged.
 
 ## 2.2.0 - 2026-12-28
 
