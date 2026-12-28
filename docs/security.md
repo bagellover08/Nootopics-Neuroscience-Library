@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 
@@ -30,7 +30,9 @@ Import reads the file you choose. Backups and collection exports include private
 
 [Install MCP](how-to/install-mcp.md) builds a separate download locally. It contains paper metadata, scientific authors, compound information, stable links and executable server code. It excludes participant lists, discussion text, comments, browser searches, backups and Saved notes. The complete reader still contains identifiable conversations. Opening a paper’s library link may show them.
 
-The server reads the bundled files without sending network requests. Your AI client controls which results go to a model provider. Review the downloaded code and your client’s permissions before installing. The package does not need credentials, a browser profile or access to your personal files.
+The server searches local files. With automatic updates enabled it periodically contacts nootopicslibrary.com for a release description and, when necessary, compressed public data. The host receives standard request information, including your IP address. The update check sends no queries, tool inputs, credentials or Saved data. Only data changes automatically. Clear **Automatically update library data** before downloading for a copy that makes no requests.
+
+The verified cache is shared between automatic installations on the same computer. Your AI client controls which results go to a model provider. Review the downloaded code and your client’s permissions before installing. The package does not need credentials, a browser profile or access to your personal files.
 
 ## Interpretation and reporting
 

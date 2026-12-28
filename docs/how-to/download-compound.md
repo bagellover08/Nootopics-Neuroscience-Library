@@ -2,7 +2,7 @@
 title: "Download a compound’s papers, links and discussions"
 description: "Get the associated records rather than a summary of compound counts."
 type: how-to
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: 2026-12-27
 ---
 

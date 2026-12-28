@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 

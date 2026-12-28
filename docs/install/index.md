@@ -2,7 +2,7 @@
 title: "Open or update the offline archive"
 description: "A browser runs the downloaded Member archive directly."
 type: how-to
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 
@@ -13,14 +13,14 @@ A browser runs the downloaded Member archive directly.
 ## Open a copy
 
 1. If you received a ZIP containing this reader, extract it. Locate **index.html** beside the README. A compound ZIP contains records, not the reader.
-2. Check that the extracted HTML file is 29,478,254 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
+2. Check that the extracted HTML file is 29,492,340 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
 3. Confirm **Member archive** and the [first search result](../quickstart.md). The public repository has no package manifest or build step.
 
-For an exact check, the SHA-256 of this HTML file is `dbdb032776661e24134a097ae78955b1c2d7ff1806f531e62425f6c1f8099975`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
+For an exact check, the SHA-256 of this HTML file is `0e28689c798db779c64e284615db53db7a9f21835b3bd78bcd022c1168068e83`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
 
 ## Connect an AI assistant
 
-Choose **Install MCP** in the reader for an optional local extension or server ZIP. [Follow the setup guide for your app](../how-to/install-mcp.md). The reader works without this step.
+Choose **Install MCP** in the reader for an optional local extension or server ZIP. [Follow the setup guide for your app](../how-to/install-mcp.md). The reader works without this step. The `mcp/` folder in the full reader ZIP contains public update data. Use **Install MCP** to download the runnable package.
 
 ## Update or remove
 

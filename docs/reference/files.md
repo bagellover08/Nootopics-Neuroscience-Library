@@ -2,7 +2,7 @@
 title: "Saved data and file formats"
 description: "The reader distinguishes the archive, browser storage, private backups and citation exports."
 type: reference
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 

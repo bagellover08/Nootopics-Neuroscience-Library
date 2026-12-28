@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 
@@ -17,6 +17,10 @@ Check that the browser opened the raw file, not GitHub’s preview. Check JavaSc
 ## NooTopics tools are missing
 
 Check that the app supports local stdio servers and that you installed the [MCP package](how-to/install-mcp.md) for your client. Restart the app or open a fresh chat. For ZIP installs, run `node server.cjs --check` in the extracted folder. If a path changed, regenerate the settings. Starting `node server.cjs` alone waits for the client to send a request.
+
+## NooTopics results look out of date
+
+Check the [active release](how-to/install-mcp.md#check-the-active-release). The server follows published releases only. Older packages from v1.5.0 and offline-only installations need a fresh download with automatic updates enabled. If the network is unavailable or verification fails, the prior copy stays searchable. Try again after the next check. Check free space and user cache permissions if the result says `memory-only`.
 
 ## No matches
 

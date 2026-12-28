@@ -2,13 +2,19 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-dbdb03277666"
+applies_to: "offline-0e28689c798d"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 1.6.0 - 2026-12-27
+
+- [Install MCP](docs/how-to/install-mcp.md) once to follow published citation and compound updates. If you installed the v1.5.0 package, replace it once to enable this feature.
+- The server checks on startup and every 15 minutes while running. It keeps searching the last verified copy if a check fails. Clear **Automatically update library data** before downloading to stay fully offline.
+- Updates contain data only. The reader archive, stable record links and Saved backup format are unchanged.
 
 ## 1.5.0 - 2026-12-27
 

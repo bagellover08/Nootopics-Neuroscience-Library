@@ -1,10 +1,10 @@
 product: NooTopics Neuroscience Library (Member archive)
-version_documented: "offline-dbdb03277666"
+version_documented: "offline-0e28689c798d"
 commit: null
 dataset_source_commit: null
 dataset_sha256: f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad
 snapshot_date: "2026-12-23"
-html_sha256: dbdb032776661e24134a097ae78955b1c2d7ff1806f531e62425f6c1f8099975
+html_sha256: 0e28689c798db779c64e284615db53db7a9f21835b3bd78bcd022c1168068e83
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]
@@ -14,7 +14,7 @@ terminology: {backup: private saved data, export: downloaded results including c
 top_tasks: [find papers, install local MCP, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, organize saved items, move a personal library]
 ranking_basis: Interface and About text, not usage analytics
 common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved items]
-mcp: {version: "1.0.0", transport: stdio, data: "paper citations and compound profiles", updates: manual}
+mcp: {version: "1.1.0", transport: stdio, data: "paper citations and compound profiles", updates: "published data on startup and every 15 minutes while running, optional"}
 audit: The snapshot includes the appendix correction. Use the HTML and dataset fingerprints to verify a copy.
 open_questions: [Browser support policy, project license, private reporting channel]
 phases: [discovery, architecture, quickstart, reference, guides, tutorial, explanation, supporting, verification, report]
