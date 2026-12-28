@@ -2,7 +2,7 @@
 title: "Reader messages"
 description: "These strings cover application errors, empty states and storage warnings in the standalone archive."
 type: reference
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 

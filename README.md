@@ -2,7 +2,7 @@
 title: "NooTopics Neuroscience Library"
 description: "Search research papers, shared links and member discussions from NooTopics in a standalone browser archive."
 type: landing
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
@@ -12,7 +12,9 @@ Search research papers, shared links and member discussions from NooTopics in a 
 
 [The library has moved to nootopicslibrary.com](https://nootopicslibrary.com/). If your Saved list looks empty, [recover your bookmarks and notes from the old site](docs/how-to/move-saved.md#recover-saved-after-the-domain-change).
 
-Version 1.4.1 keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
+[Install NooTopics MCP](https://nootopicslibrary.com/#install-mcp) to search papers and compounds from a local AI assistant. The [setup guide](docs/how-to/install-mcp.md) covers Claude Desktop, Codex, Claude Code, T3 Code, VS Code and other local clients. The MCP download excludes conversations and Saved.
+
+Version 1.5.0 keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
 
 **Privacy:** The file contains identifiable comments and personal reports. Read [what travels with the file](docs/security.md) before sharing it.
 

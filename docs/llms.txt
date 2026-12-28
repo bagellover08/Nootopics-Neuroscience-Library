@@ -1,8 +1,10 @@
 # NooTopics Neuroscience Library
 
-> Offline Member archive v1.4.1 (2fe5e4bb6bd2), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v1.5.0 (dbdb03277666), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
+
+- [Install NooTopics MCP](how-to/install-mcp.md) for local access to paper citations and compounds. The package excludes community discussions and Saved data.
 
 - [Compound profiles](how-to/download-compound.md#explore-a-profile) include offline structures, sources and publication counts.
 

@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
@@ -12,7 +12,7 @@ The Member archive searches the current section, not the entire file at once.
 
 ## Navigation
 
-**Skip to results** targets the main area. **About the library** explains scope and labeling. **Dark mode** and **Light mode** switch the [stored theme](files.md#storage). **Close**, Escape or a click outside a dialog dismisses it, subject to an unsaved-note prompt.
+**Skip to results** targets the main area. **About the library** explains scope and labeling. [**Install MCP**](../how-to/install-mcp.md) prepares a local assistant package with paper citations and compounds. **Dark mode** and **Light mode** switch the [stored theme](files.md#storage). **Close**, Escape or a click outside a dialog dismisses it, subject to an unsaved-note prompt.
 
 The slash key focuses **Search library** outside input and select fields when no dialog is open and neither Ctrl nor Meta is down. **Search** submits immediately. Typing normally triggers a search after 320 ms. Input stops at 200 UTF-16 code units.
 

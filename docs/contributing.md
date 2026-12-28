@@ -2,7 +2,7 @@
 title: "Check a reader change"
 description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
@@ -25,7 +25,8 @@ Check [compound profiles](how-to/download-compound.md#explore-a-profile) offline
 5. Check that [author-specific searches](how-to/search-members.md) reject words found only in another person’s replies. Compare the [compound package counts](how-to/download-compound.md) with the manifest.
 6. Check a [record and reply link](how-to/trace-discussions.md#share-a-record-or-reply) in a fresh tab. Try Back, Forward and an invalid ID. Cancel navigation with an unsaved test note and verify that it survives.
 7. Try an exact phrase and a date range. Compare multi-compound searches in both modes with the exported paper URLs.
-8. Include results, affected guides and any unresolved browser differences with the proposed change. Never attach a real backup.
+8. Test [Install MCP](how-to/install-mcp.md) on the site and offline. Verify the two downloads match, search for the example trial and confirm a synthetic private note stays out of the package.
+9. Include results, affected guides and any unresolved browser differences with the proposed change. Never attach a real backup.
 
 The public snapshot supplies no build, automated test, lint or submission configuration. The docs package contains Markdown pages under `docs/` and a machine-readable inventory under `docs/_meta/`.
 

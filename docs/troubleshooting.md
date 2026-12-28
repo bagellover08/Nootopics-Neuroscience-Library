@@ -2,7 +2,7 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
@@ -13,6 +13,10 @@ Start with the symptom in your downloaded copy. Protect unsaved notes before rel
 ## Opening the library… or Could not load the library
 
 Check that the browser opened the raw file, not GitHub’s preview. Check JavaScript permissions and the [file size](install/index.md). Reopen an intact copy. If **Anecdotes** and **All links** are missing, check whether you opened a citations-only edition.
+
+## NooTopics tools are missing
+
+Check that the app supports local stdio servers and that you installed the [MCP package](how-to/install-mcp.md) for your client. Restart the app or open a fresh chat. For ZIP installs, run `node server.cjs --check` in the extracted folder. If a path changed, regenerate the settings. Starting `node server.cjs` alone waits for the client to send a request.
 
 ## No matches
 

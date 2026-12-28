@@ -2,13 +2,19 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 1.5.0 - 2026-12-27
+
+- [Install NooTopics MCP](docs/how-to/install-mcp.md) from the website or the offline reader. Choose a Claude Desktop extension or a ZIP for other local MCP clients.
+- Search paper citations, retrieve original sources and look up compounds from an AI assistant. The read-only package excludes member conversations and Saved data.
+- The archive, record links and version 2 backup format are unchanged.
 
 ## 1.4.1 - 2026-12-27
 

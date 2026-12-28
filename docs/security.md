@@ -2,7 +2,7 @@
 title: "What leaves your browser"
 description: "The Member archive contains names, comments and personal reports in the downloaded HTML itself."
 type: explanation
-applies_to: "offline-2fe5e4bb6bd2"
+applies_to: "offline-dbdb03277666"
 last_verified: null
 ---
 
@@ -25,6 +25,12 @@ The [recovery page](how-to/move-saved.md#recover-saved-after-the-domain-change) 
 Import reads the file you choose. Backups and collection exports include private notes, tags, saved queries, reading status, queue order and collection names. Result exports omit those fields but can reveal research interests through filenames, citations or selected IDs. Message titles in mixed results can identify participants. Anyone using the same browser profile may see saved data, including the previous version retained after an upgrade.
 
 **Anecdotes** exports contain full conversations with original names, even after filtering by member. **All links** can include comments and sharer names. Both categories start selected in [compound packages](how-to/download-compound.md). Review those files before sharing them.
+
+## Local MCP server
+
+[Install MCP](how-to/install-mcp.md) builds a separate download locally. It contains paper metadata, scientific authors, compound information, stable links and executable server code. It excludes participant lists, discussion text, comments, browser searches, backups and Saved notes. The complete reader still contains identifiable conversations. Opening a paper’s library link may show them.
+
+The server reads the bundled files without sending network requests. Your AI client controls which results go to a model provider. Review the downloaded code and your client’s permissions before installing. The package does not need credentials, a browser profile or access to your personal files.
 
 ## Interpretation and reporting
 
