@@ -1,17 +1,17 @@
 product: NooTopics Neuroscience Library (Member archive)
-version_documented: "offline-b82b2dee21a0"
+version_documented: "offline-3ae8205805dd"
 commit: null
 dataset_source_commit: null
 dataset_sha256: f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad
 snapshot_date: "2026-12-23"
-html_sha256: b82b2dee21a001e275cbd44591624ced09f9c799e865f39b52a3494fa15927d1
+html_sha256: 3ae8205805dd345072243633055402fb313715d1e83a6a36ab01066a1d428861
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]
 install_methods: {recommended: Open the downloaded HTML file}
 config: {locations: [URL fragment, browser storage], precedence: independent settings}
 terminology: {backup: private saved data, export: downloaded results including conversation context where applicable, thread: grouped messages}
-top_tasks: [find papers, install local MCP, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, organize saved items, move a personal library]
+top_tasks: [find papers, read reviewed summaries, install local MCP, search members, share a record or reply, refine a search, download compound records, trace discussions, export references, organize saved items, move a personal library]
 ranking_basis: Interface and About text, not usage analytics
 common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved items]
 mcp: {version: "1.1.0", transport: stdio, data: "paper citations and compound profiles", updates: "published data on startup and every 15 minutes while running, optional"}

@@ -2,7 +2,7 @@
 title: "Why the reader works offline"
 description: "These trade-offs follow from the published file. The repository does not record which alternatives its authors considered."
 type: explanation
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 
@@ -12,7 +12,7 @@ These trade-offs follow from the published file. The repository does not record 
 
 ## One file instead of a search service
 
-The archive includes the interface and data in 29,706,186 bytes. A downloaded copy needs no server for searches. The website downloads papers and sharing context first. It fetches the remaining community records when needed and checks both files against the revision named by the page. Changing a filter cannot restrict access to the underlying records. Updating the archive requires a new copy.
+The archive includes the interface and data in 29,710,487 bytes. A downloaded copy needs no server for searches. The website downloads papers and sharing context first. It fetches the remaining community records when needed and checks both files against the revision named by the page. Changing a filter cannot restrict access to the underlying records. Updating the archive requires a new copy.
 
 ## Text matching instead of a ranked full-text index
 

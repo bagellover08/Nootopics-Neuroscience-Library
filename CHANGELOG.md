@@ -2,13 +2,18 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.4.0 - 2026-12-28
+
+- Open **Reviewed summaries** to read AI-assisted summaries reviewed against their source abstracts. Expand **Abstract evidence** to see the excerpt behind a claim.
+- The first summary covers a randomized crossover trial of cocoa flavanols and caffeine. The summary works offline in the complete reader.
 
 ## 2.3.0 - 2026-12-28
 

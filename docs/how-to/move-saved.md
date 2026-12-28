@@ -2,7 +2,7 @@
 title: "Move your personal library"
 description: "Transfer Saved or a single collection between the website, offline files and browser profiles."
 type: how-to
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 

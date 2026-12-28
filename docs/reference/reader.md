@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 
@@ -50,6 +50,12 @@ Select **Find related external papers** in a paper’s details to check the sepa
 ### Related papers
 
 Open a paper to see up to three suggestions. Select a title to open its record, then use Back to return. A paper may have no close matches. Suggestions use title similarity and shared words. Read each source to check its methods and conclusions. Similar titles can describe different findings. Suggestions work offline and do not use your searches, notes or Saved list.
+
+### Reviewed summaries
+
+Choose **Reviewed summaries** in the sidebar to read AI-assisted summaries reviewed against public abstracts. On a narrow screen, use the document icon labeled **Reviewed summaries**. Expand **Abstract evidence** beside a finding to read the source excerpt. **Source abstract** opens the article on Europe PMC.
+
+Summaries work offline in the complete reader. When a summary shares a PMID with an archive paper, it also appears in that paper’s details. The summaries view can include papers outside the archive. Citation searches and exports use archive records.
 
 Highlights mark matching text. An excerpt can show a match in a field missing from the visible title or byline. Result downloads include the underlying data without highlight markup.
 

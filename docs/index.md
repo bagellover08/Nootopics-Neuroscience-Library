@@ -2,7 +2,7 @@
 title: "Member archive documentation"
 description: "Choose a task for the offline NooTopics Member archive."
 type: landing
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 
@@ -17,6 +17,7 @@ Choose a task for the offline NooTopics Member archive.
 ## Guides
 
 - [Install NooTopics MCP](how-to/install-mcp.md)
+- [Read reviewed summaries and their evidence](reference/reader.md#reviewed-summaries)
 - [Share a record or reply](how-to/trace-discussions.md#share-a-record-or-reply)
 - [Search phrases, dates and fields](reference/reader.md#advanced-search)
 - [Combine compound tags](how-to/find-papers.md#combine-compound-tags)

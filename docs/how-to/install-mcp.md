@@ -2,7 +2,7 @@
 title: "Install NooTopics MCP"
 description: "Give a local AI assistant read-only access to paper citations and compound profiles."
 type: how-to
-applies_to: "offline-b82b2dee21a0"
+applies_to: "offline-3ae8205805dd"
 last_verified: null
 ---
 
