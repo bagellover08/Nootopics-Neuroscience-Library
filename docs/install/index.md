@@ -2,7 +2,7 @@
 title: "Open or update the offline archive"
 description: "A browser runs the downloaded Member archive directly."
 type: how-to
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
@@ -10,13 +10,17 @@ last_verified: null
 
 A browser runs the downloaded Member archive directly.
 
+## On the website
+
+Open [the library](https://nootopicslibrary.com/). If loading fails, choose **Retry** or [open the complete reader](https://nootopicslibrary.com/standalone.html). Both use the same browser storage on this site. Saving the homepage alone leaves out the data files. Get the [offline ZIP](https://github.com/bagellover08/Nootopics-Neuroscience-Library/releases/download/v2.0.0/NooTopics-offline-v2.0.0.zip) for use without a connection.
+
 ## Open a copy
 
 1. If you received a ZIP containing this reader, extract it. Locate **index.html** beside the README. A compound ZIP contains records, not the reader.
-2. Check that the extracted HTML file is 29,492,340 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
+2. Check that the extracted HTML file is 29,492,625 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
 3. Confirm **Member archive** and the [first search result](../quickstart.md). The public repository has no package manifest or build step.
 
-For an exact check, the SHA-256 of this HTML file is `0e28689c798db779c64e284615db53db7a9f21835b3bd78bcd022c1168068e83`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
+For an exact check, the SHA-256 of this HTML file is `5e1e5bffd3561f04294a01a66a43b31043dfed493388bcb23e7acef9cedbd822`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
 
 ## Connect an AI assistant
 

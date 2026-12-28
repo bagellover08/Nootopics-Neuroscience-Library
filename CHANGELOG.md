@@ -2,13 +2,19 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.0.0 - 2026-12-28
+
+- Open Papers and Topics with a smaller initial download. The website checks each file before using it. Choose **Retry** or **Open complete reader** if a download fails.
+- Direct links to community records start both downloads together. Saved waits for the complete record index.
+- The December 23 archive, record links, backups and MCP data are unchanged. Use the [offline ZIP](docs/install/index.md) for a self-contained copy.
 
 ## 1.6.0 - 2026-12-27
 

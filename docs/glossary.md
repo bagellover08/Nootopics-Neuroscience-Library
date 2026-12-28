@@ -2,7 +2,7 @@
 title: "Archive glossary"
 description: "These terms distinguish search results from material you save."
 type: reference
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
@@ -17,7 +17,7 @@ These terms distinguish search results from material you save.
 - **Manifest:** Record of a compound package’s dataset, selected categories, matching rules and counts.
 - **First shared:** When a link first appeared in the indexed material, distinct from publication date.
 - **PMID:** PubMed identifier for a bibliographic record.
-- **Snapshot:** Fixed set of records embedded in one archive file.
+- **Snapshot:** Fixed set of records distributed together in the offline reader or in checked files on the website.
 - **Thread:** Group of messages displayed together in Anecdotes.
 
 ## Related

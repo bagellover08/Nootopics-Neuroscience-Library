@@ -2,13 +2,17 @@
 title: "Troubleshoot the Member archive"
 description: "Start with the symptom in your downloaded copy. Protect unsaved notes before reloading."
 type: troubleshooting
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
 # Troubleshoot the Member archive
 
 Start with the symptom in your downloaded copy. Protect unsaved notes before reloading.
+
+## Could not load the papers or the community archive
+
+Choose **Retry** after reconnecting. If the error persists, choose **Open complete reader** to keep the current link and use the self-contained copy on the same site. For offline reading, [extract the full ZIP](install/index.md). Keep your browser storage intact.
 
 ## Opening the library… or Could not load the library
 

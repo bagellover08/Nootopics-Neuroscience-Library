@@ -2,7 +2,7 @@
 title: "Public reader maintenance"
 description: "These instructions apply to this documentation package and the corresponding public archive, not the private generator workspace."
 type: reference
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
@@ -12,7 +12,7 @@ These instructions apply to this documentation package and the corresponding pub
 
 ## Scope
 
-The public baseline contains one generated `index.html`. The documentation package adds reader guides and reference pages in `docs/`. Keep the revision, inventory and site map together in `docs/_meta/`. The public baseline has no build, test or lint commands.
+The offline ZIP contains a self-contained `index.html`. The website uses a smaller `index.html`, two checksum-named data files and a complete `standalone.html` fallback. Inventory line numbers refer to the offline file. The documentation package adds reader guides and reference pages in `docs/`. Keep the revision, inventory and site map together in `docs/_meta/`. The public baseline has no build, test or lint commands.
 
 ## Checks
 

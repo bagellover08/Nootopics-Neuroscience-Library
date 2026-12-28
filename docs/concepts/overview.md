@@ -2,7 +2,7 @@
 title: "How the Member archive works"
 description: "The reader searches a fixed copy of shared material in the browser."
 type: explanation
-applies_to: "offline-0e28689c798d"
+applies_to: "offline-5e1e5bffd356"
 last_verified: null
 ---
 
@@ -18,7 +18,7 @@ HTML file → embedded data → searchable records → matching rows → result 
                             private backup
 ```
 
-At startup the reader parses the embedded data, expands table references and builds normalized text for each record. A search scans the active section, applies filters, sorts matches and normally displays 20 rows. An export can include matches beyond that page. A [compound package](../reference/files.md#compound-packages) instead searches the complete snapshot for one compound and records the dataset fingerprint.
+The website loads data in two stages. The diagram describes the offline ZIP. At startup the offline reader parses the embedded data, expands table references and builds normalized text for each record. A search scans the active section, applies filters, sorts matches and normally displays 20 rows. An export can include matches beyond that page. A [compound package](../reference/files.md#compound-packages) instead searches the complete snapshot for one compound and records the dataset fingerprint.
 
 Saved keeps record IDs and search parameters in this browser. The reader retrieves titles and messages from the archive when you open Saved. A private backup preserves references and annotations independently of the archive.
 
