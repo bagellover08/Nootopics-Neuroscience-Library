@@ -2,7 +2,7 @@
 title: "NooTopics Neuroscience Library"
 description: "Search research papers, shared links and member discussions from NooTopics in a standalone browser archive."
 type: landing
-applies_to: "offline-5e1e5bffd356"
+applies_to: "offline-d29392b56b6e"
 last_verified: null
 ---
 
@@ -14,7 +14,7 @@ Search research papers, shared links and member discussions from NooTopics in a 
 
 [Install NooTopics MCP](https://nootopicslibrary.com/#install-mcp) to search papers and compounds from a local AI assistant. The [setup guide](docs/how-to/install-mcp.md) covers Claude Desktop, Codex, Claude Code, T3 Code, VS Code and other local clients. Automatic data updates follow published releases. For an offline-only copy, clear **Automatically update library data** before downloading. The package excludes conversations and Saved.
 
-Version 2.0.0 opens Papers and Topics first. The website loads the rest of the archive when you open All links, Anecdotes, Compounds or Saved. A direct link to one of those sections starts both downloads together. The complete offline ZIP keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
+Version 2.2.0 adds up to three related papers to eligible paper details. Suggestions use title similarity and work offline. The website opens Papers and Topics first. The website loads the rest of the archive when you open All links, Anecdotes, Compounds or Saved. A direct link to one of those sections starts both downloads together. The complete offline ZIP keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
 
 **Privacy:** The file contains identifiable comments and personal reports. Read [what travels with the file](docs/security.md) before sharing it.
 

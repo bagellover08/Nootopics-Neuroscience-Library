@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-5e1e5bffd356"
+applies_to: "offline-d29392b56b6e"
 last_verified: null
 ---
 
@@ -42,6 +42,10 @@ Type directly in **Search library** or open **Advanced search**. The field short
 Only uppercase AND, OR and NOT act as operators. Ordinary URLs, hyphenated words and DOI punctuation such as parentheses stay intact. Parentheses do not group expressions. Use quotes for field values containing spaces. Dates are inclusive. A record with an unknown date cannot match a range.
 
 **Papers**, **Saved** and **All links** support the publication fields above. Linked records can supply author and identifier metadata. Members match complete recorded names, ignoring case but preserving accents. A member and channel on the same record need not describe the same sharing event. **Anecdotes** supports `member:` and `compound:`. **Topics** and **Compounds** search names only. The archive contains no searchable abstracts.
+
+### Related papers
+
+Open a paper to see up to three suggestions. Select a title to open its record, then use Back to return. A paper may have no close matches. Suggestions use title similarity and shared words. Read each source to check its methods and conclusions. Similar titles can describe different findings. Suggestions work offline and do not use your searches, notes or Saved list.
 
 Highlights mark matching text. An excerpt can show a match in a field missing from the visible title or byline. Result downloads include the underlying data without highlight markup.
 

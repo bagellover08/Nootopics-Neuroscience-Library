@@ -2,7 +2,7 @@
 title: "Check a reader change"
 description: "Check the full reader and its documentation against the same archive snapshot."
 type: how-to
-applies_to: "offline-5e1e5bffd356"
+applies_to: "offline-d29392b56b6e"
 last_verified: null
 ---
 

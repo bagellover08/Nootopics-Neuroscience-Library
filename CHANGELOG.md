@@ -2,13 +2,18 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-5e1e5bffd356"
+applies_to: "offline-d29392b56b6e"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.2.0 - 2026-12-28
+
+- Open a paper and select a title under **Related papers** to explore similar work. Use Back to return.
+- Suggestions work offline. Search, Saved backups and the December 23 archive are unchanged.
 
 ## 2.0.0 - 2026-12-28
 

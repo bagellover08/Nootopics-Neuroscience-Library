@@ -1,14 +1,14 @@
 {
-  "version": "offline-5e1e5bffd356",
+  "version": "offline-d29392b56b6e",
   "commit": null,
   "dataset_source_commit": null,
-  "html_sha256": "5e1e5bffd3561f04294a01a66a43b31043dfed493388bcb23e7acef9cedbd822",
+  "html_sha256": "d29392b56b6e364448167cf846080bcbd220f2f2d2635db38774d8c8b557d12f",
   "dataset_sha256": "f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad",
   "items": [
     {
       "kind": "fragment_example",
       "name": "#view=papers&q=caffeine",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "total": 589
       },
@@ -152,7 +152,7 @@
     {
       "kind": "view",
       "name": "Papers",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -161,7 +161,7 @@
     {
       "kind": "view",
       "name": "Topics",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -170,7 +170,7 @@
     {
       "kind": "view",
       "name": "Compounds",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -179,7 +179,7 @@
     {
       "kind": "view",
       "name": "Anecdotes",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -188,7 +188,7 @@
     {
       "kind": "view",
       "name": "All links",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -197,7 +197,7 @@
     {
       "kind": "view",
       "name": "Saved",
-      "source": "index.html:4001",
+      "source": "index.html:4002",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -206,7 +206,7 @@
     {
       "kind": "filter",
       "name": "Topic",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -215,7 +215,7 @@
     {
       "kind": "filter",
       "name": "Compound",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One tag or multiple tags with any/all matching"
       },
@@ -224,7 +224,7 @@
     {
       "kind": "filter",
       "name": "Study type",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -233,7 +233,7 @@
     {
       "kind": "filter",
       "name": "Publication year",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -242,7 +242,7 @@
     {
       "kind": "filter",
       "name": "Author",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -251,7 +251,7 @@
     {
       "kind": "filter",
       "name": "Journal",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -260,7 +260,7 @@
     {
       "kind": "filter",
       "name": "Source",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -269,7 +269,7 @@
     {
       "kind": "filter",
       "name": "Channel",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -278,7 +278,7 @@
     {
       "kind": "filter",
       "name": "Server",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -287,7 +287,7 @@
     {
       "kind": "filter",
       "name": "Member",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "People who shared papers in Papers and message authors in Anecdotes"
       },
@@ -296,7 +296,7 @@
     {
       "kind": "filter",
       "name": "First-hand only",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -305,7 +305,7 @@
     {
       "kind": "filter",
       "name": "Mentions a dose",
-      "source": "index.html:4007",
+      "source": "index.html:4008",
       "facts": {
         "context": "One value per field"
       },
@@ -314,7 +314,7 @@
     {
       "kind": "sort",
       "name": "Recently shared",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -323,7 +323,7 @@
     {
       "kind": "sort",
       "name": "Relevance",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -332,7 +332,7 @@
     {
       "kind": "sort",
       "name": "Newest publication",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -341,7 +341,7 @@
     {
       "kind": "sort",
       "name": "Most shared",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -350,7 +350,7 @@
     {
       "kind": "sort",
       "name": "A–Z",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -359,7 +359,7 @@
     {
       "kind": "sort",
       "name": "Most links",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -368,7 +368,7 @@
     {
       "kind": "sort",
       "name": "Most anecdotes",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -377,7 +377,7 @@
     {
       "kind": "sort",
       "name": "Newest first",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -386,7 +386,7 @@
     {
       "kind": "sort",
       "name": "Oldest first",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -395,7 +395,7 @@
     {
       "kind": "sort",
       "name": "Longest threads",
-      "source": "index.html:4094",
+      "source": "index.html:4095",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -494,7 +494,7 @@
     {
       "kind": "fragment",
       "name": "view",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -503,7 +503,7 @@
     {
       "kind": "fragment",
       "name": "papers",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -512,7 +512,7 @@
     {
       "kind": "fragment",
       "name": "topics",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -521,7 +521,7 @@
     {
       "kind": "fragment",
       "name": "compounds",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -530,7 +530,7 @@
     {
       "kind": "fragment",
       "name": "anecdotes",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -539,7 +539,7 @@
     {
       "kind": "fragment",
       "name": "links",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -548,7 +548,7 @@
     {
       "kind": "fragment",
       "name": "saved",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -557,7 +557,7 @@
     {
       "kind": "fragment",
       "name": "q",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -566,7 +566,7 @@
     {
       "kind": "fragment",
       "name": "sort",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -575,7 +575,7 @@
     {
       "kind": "fragment",
       "name": "offset",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -584,7 +584,7 @@
     {
       "kind": "fragment",
       "name": "author",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -593,7 +593,7 @@
     {
       "kind": "fragment",
       "name": "journal",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -602,7 +602,7 @@
     {
       "kind": "fragment",
       "name": "year",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -611,7 +611,7 @@
     {
       "kind": "fragment",
       "name": "study_type",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -620,7 +620,7 @@
     {
       "kind": "fragment",
       "name": "topic",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -629,7 +629,7 @@
     {
       "kind": "fragment",
       "name": "compound",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -638,7 +638,7 @@
     {
       "kind": "fragment",
       "name": "source",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -647,7 +647,7 @@
     {
       "kind": "fragment",
       "name": "channel",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -656,7 +656,7 @@
     {
       "kind": "fragment",
       "name": "server",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -665,7 +665,7 @@
     {
       "kind": "fragment",
       "name": "member",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -674,7 +674,7 @@
     {
       "kind": "fragment",
       "name": "firsthand",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -683,7 +683,7 @@
     {
       "kind": "fragment",
       "name": "dose",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -692,7 +692,7 @@
     {
       "kind": "fragment",
       "name": "yes",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -701,7 +701,7 @@
     {
       "kind": "fragment",
       "name": "recent",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -710,7 +710,7 @@
     {
       "kind": "fragment",
       "name": "relevance",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -719,7 +719,7 @@
     {
       "kind": "fragment",
       "name": "shares",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -728,7 +728,7 @@
     {
       "kind": "fragment",
       "name": "name",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -737,7 +737,7 @@
     {
       "kind": "fragment",
       "name": "newest",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -746,7 +746,7 @@
     {
       "kind": "fragment",
       "name": "oldest",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -755,7 +755,7 @@
     {
       "kind": "fragment",
       "name": "longest",
-      "source": "index.html:4020",
+      "source": "index.html:4021",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -1430,7 +1430,7 @@
     {
       "kind": "error",
       "name": "Could not load the library",
-      "source": "index.html:4401",
+      "source": "index.html:4409",
       "facts": {
         "context": "Enable JavaScript and reopen the complete file."
       },
@@ -1439,7 +1439,7 @@
     {
       "kind": "error",
       "name": "Refresh this page to try again.",
-      "source": "index.html:4401",
+      "source": "index.html:4409",
       "facts": {
         "context": "Enable JavaScript and reopen the complete file."
       },
@@ -1448,7 +1448,7 @@
     {
       "kind": "error",
       "name": "Search unavailable",
-      "source": "index.html:4351",
+      "source": "index.html:4359",
       "facts": {
         "context": "Reset the search. If it repeats, check the file version."
       },
@@ -1457,7 +1457,7 @@
     {
       "kind": "error",
       "name": "Reset search",
-      "source": "index.html:4351",
+      "source": "index.html:4359",
       "facts": {
         "context": "Reset the search. If it repeats, check the file version."
       },
@@ -1466,7 +1466,7 @@
     {
       "kind": "error",
       "name": "No matches",
-      "source": "index.html:4155",
+      "source": "index.html:4156",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1475,7 +1475,7 @@
     {
       "kind": "error",
       "name": "Try fewer words or remove a filter.",
-      "source": "index.html:4341",
+      "source": "index.html:4349",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1484,7 +1484,7 @@
     {
       "kind": "error",
       "name": "No matches. Try another name or clear a filter.",
-      "source": "index.html:4155",
+      "source": "index.html:4156",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1646,7 +1646,7 @@
     {
       "kind": "control",
       "name": "Member search mode",
-      "source": "index.html:4081",
+      "source": "index.html:4082",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1655,7 +1655,7 @@
     {
       "kind": "control",
       "name": "Messages by member",
-      "source": "index.html:4081",
+      "source": "index.html:4082",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1664,7 +1664,7 @@
     {
       "kind": "control",
       "name": "Threads started by member",
-      "source": "index.html:4081",
+      "source": "index.html:4082",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1673,7 +1673,7 @@
     {
       "kind": "control",
       "name": "Threads involving member",
-      "source": "index.html:4081",
+      "source": "index.html:4082",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1700,7 +1700,7 @@
     {
       "kind": "fragment",
       "name": "mode",
-      "source": "index.html:4035",
+      "source": "index.html:4036",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1709,7 +1709,7 @@
     {
       "kind": "fragment",
       "name": "messages",
-      "source": "index.html:4035",
+      "source": "index.html:4036",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1718,7 +1718,7 @@
     {
       "kind": "fragment",
       "name": "started",
-      "source": "index.html:4035",
+      "source": "index.html:4036",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1727,7 +1727,7 @@
     {
       "kind": "fragment",
       "name": "involved",
-      "source": "index.html:4035",
+      "source": "index.html:4036",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -2195,7 +2195,7 @@
     {
       "kind": "control",
       "name": "View papers",
-      "source": "index.html:4256",
+      "source": "index.html:4264",
       "facts": {
         "context": "Topic details"
       },
@@ -2321,7 +2321,7 @@
     {
       "kind": "fragment",
       "name": "record",
-      "source": "index.html:4024",
+      "source": "index.html:4025",
       "facts": {
         "context": "Direct record or message link"
       },
@@ -2519,7 +2519,7 @@
     {
       "kind": "message",
       "name": "Check your search",
-      "source": "index.html:4351",
+      "source": "index.html:4359",
       "facts": {
         "context": "Search or sharing"
       },
