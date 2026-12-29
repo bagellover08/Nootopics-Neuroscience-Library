@@ -2,7 +2,7 @@
 title: "Open or update the offline archive"
 description: "A browser runs the downloaded Member archive directly."
 type: how-to
-applies_to: "offline-3ae8205805dd"
+applies_to: "offline-cfcfd3c0012c"
 last_verified: null
 ---
 
@@ -12,15 +12,15 @@ A browser runs the downloaded Member archive directly.
 
 ## On the website
 
-Open [the library](https://nootopicslibrary.com/). If loading fails, choose **Retry** or [open the complete reader](https://nootopicslibrary.com/standalone.html). Both use the same browser storage on this site. Saving the homepage alone leaves out the data files. Get the [offline ZIP](https://github.com/bagellover08/Nootopics-Neuroscience-Library/releases/download/v2.4.0/NooTopics-offline-v2.4.0.zip) for use without a connection.
+Open [the library](https://nootopicslibrary.com/). If loading fails, choose **Retry** or [open the complete reader](https://nootopicslibrary.com/standalone.html). Both use the same browser storage on this site. Saving the homepage alone leaves out the data files. Get the matching offline ZIP from [Releases](https://github.com/bagellover08/Nootopics-Neuroscience-Library/releases) for use without a connection.
 
 ## Open a copy
 
 1. If you received a ZIP containing this reader, extract it. Locate **index.html** beside the README. A compound ZIP contains records, not the reader.
-2. Check that the extracted HTML file is 29,710,487 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
-3. Confirm **Member archive** and the [first search result](../quickstart.md). The public repository has no package manifest or build step.
+2. Check that the v2.4.1 HTML file is 29,710,558 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
+3. Open **About the library** to confirm it says **Member archive**, then check the [first search result](../quickstart.md). The public repository has no package manifest or build step.
 
-For an exact check, the SHA-256 of this HTML file is `3ae8205805dd345072243633055402fb313715d1e83a6a36ab01066a1d428861`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
+For an exact check, the SHA-256 of this HTML file is `cfcfd3c0012ca43223744140a6ce64e02c563bc1b63ea33d18cb1f488443363b`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
 
 ## Connect an AI assistant
 

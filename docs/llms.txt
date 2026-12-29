@@ -1,6 +1,6 @@
-# NooTopics Neuroscience Library
+# NooTopics Library
 
-> Offline Member archive v2.4.0 (3ae8205805dd), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v2.4.1 (cfcfd3c0012c), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
 
@@ -25,7 +25,7 @@
 - [Build a reading list with a research question](tutorials/01-reading-list.md): After the Quick Start, make a one-paper collection and a private backup in a fresh browser profile.
 - [How the Member archive works](concepts/overview.md): The reader searches a fixed copy of shared material in the browser.
 - [Why the reader works offline](concepts/design-decisions.md): These trade-offs follow from the published file. The repository does not record which alternatives its authors considered.
-- [NooTopics Neuroscience Library](../README.md): Search research papers, shared links and member discussions from NooTopics in a standalone browser archive.
+- [NooTopics Library](../README.md): Search papers, links and discussions from the NooTopics Discord server’s neuroscience, bioscience and anecdotes channels.
 - [Member archive documentation](index.md): Choose a task for the offline NooTopics Member archive.
 - [Find messages by a member](how-to/search-members.md): Separate author matches from thread context.
 - [Download compound data](how-to/download-compound.md): Choose tagged or expanded packages.

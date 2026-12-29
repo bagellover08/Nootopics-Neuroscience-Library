@@ -1,14 +1,14 @@
 ---
-title: "NooTopics Neuroscience Library"
-description: "Search research papers, shared links and member discussions from NooTopics in a standalone browser archive."
+title: "NooTopics Library"
+description: "Search papers, shared links and discussions from the NooTopics Discord archive."
 type: landing
-applies_to: "offline-3ae8205805dd"
+applies_to: "offline-cfcfd3c0012c"
 last_verified: null
 ---
 
-# NooTopics Neuroscience Library
+# NooTopics Library
 
-Search research papers, shared links and member discussions from NooTopics in a standalone browser archive.
+Search research papers, shared links and discussions from the NooTopics Discord server’s neuroscience, bioscience and anecdotes channels.
 
 [The library has moved to nootopicslibrary.com](https://nootopicslibrary.com/). If your Saved list looks empty, [recover your bookmarks and notes from the old site](docs/how-to/move-saved.md#recover-saved-after-the-domain-change).
 

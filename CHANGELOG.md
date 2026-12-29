@@ -2,13 +2,17 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-3ae8205805dd"
+applies_to: "offline-cfcfd3c0012c"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.4.1 - 2026-12-28
+
+- The reader is now called NooTopics Library, reflecting its coverage of the neuroscience, bioscience and anecdotes channels.
 
 ## 2.4.0 - 2026-12-28
 
