@@ -500,6 +500,9 @@ header{text-align:center;padding:0 0 23px;margin:0 8px 22px;border-bottom:1px so
 #sections [aria-current=page] svg,#sections [aria-current=page] small{color:inherit}
 .utilities{margin-top:auto;gap:0;padding-top:14px;border-top:1px solid var(--rule);color:var(--ink-muted);font-weight:400}
 .utilities button{height:39px}
+.utilities .donate{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:39px;margin-top:5px;padding:0 12px;border:1px solid var(--rule-strong);border-radius:var(--radius-m);color:var(--link);font-weight:600;text-decoration:none}
+.utilities .donate svg{width:15px;height:15px;color:inherit}
+.utilities .donate:hover{background:var(--active);color:var(--link-hover)}
 main{margin-left:var(--rail);padding:45px clamp(36px,5vw,85px) 60px;outline:none!important}
 #workspace{max-width:1000px;margin:auto}
 #title{border:0;margin:0;padding:0}
@@ -585,6 +588,7 @@ dd{margin:0}
  .subbrand{font-size:15px;line-height:1.3}
  .utilities{position:absolute;right:var(--margin);top:25px;display:flex;padding:0;border:0}
  .utilities button{font-size:0;gap:0;width:36px;justify-content:center}
+ .utilities .donate{margin:0 0 0 4px}
  #sections{display:flex;gap:12px;padding:0;overflow-x:auto}
  #sections button{height:41px;flex:none;border-radius:0;border-bottom:3px solid transparent;gap:7px;padding:0 3px}
  #sections [aria-current=page],#sections [aria-current=page]:hover{border-color:var(--accent);background:none;color:var(--link);font-weight:600}
@@ -599,6 +603,8 @@ dd{margin:0}
  .subbrand{font-size:13px}
  .utilities{right:12px;top:19px}
  .utilities button{padding:0;width:32px}
+ .utilities .donate{padding:0 7px;font-size:13px}
+ .utilities .donate svg{display:none}
  #sections{justify-content:space-between;gap:8px}
  #sections button{font-size:13px;padding:0;height:37px}
  #sections svg{display:none}
@@ -1161,6 +1167,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
     <button id="about"><svg><use href="#Info"/></svg>About the library</button>
     <button id="theme"></button>
     <button id="lock" hidden><svg><use href="#LockKeyhole"/></svg>Lock library</button>
+    <a class="donate" href="https://www.paypal.com/donate/?business=XQXHS8MYKN4QS&amp;no_recurring=0&amp;currency_code=USD" target="_blank" rel="noopener noreferrer" aria-label="Donate (opens in a new tab)">Donate<svg aria-hidden="true"><use href="#ArrowUpRight"/></svg></a>
   </div>
 </aside>
 <main id="main" tabindex="-1">
