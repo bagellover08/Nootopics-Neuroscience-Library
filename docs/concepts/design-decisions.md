@@ -2,7 +2,7 @@
 title: "Why the reader works offline"
 description: "These trade-offs follow from the published file. The repository does not record which alternatives its authors considered."
 type: explanation
-applies_to: "offline-ca2e740f7035"
+applies_to: "offline-3e446749a2ed"
 last_verified: null
 ---
 

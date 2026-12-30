@@ -2,13 +2,19 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-ca2e740f7035"
+applies_to: "offline-3e446749a2ed"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.6.0 - 2026-12-29
+
+- Added 19,093 source-reviewed summaries. The collection now contains 19,752 summaries.
+- Search summaries by title or identifier and browse results by page. Preprints and article-text evidence are labeled.
+- The website fetches summary data when requested. The complete reader includes it for offline use.
 
 ## 2.5.0 - 2026-12-29
 

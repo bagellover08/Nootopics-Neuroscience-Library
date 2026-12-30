@@ -1,10 +1,10 @@
 product: NooTopics Library (Member archive)
-version_documented: "offline-ca2e740f7035"
+version_documented: "offline-3e446749a2ed"
 commit: null
 dataset_source_commit: null
 dataset_sha256: f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad
 snapshot_date: "2026-12-23"
-html_sha256: ca2e740f70355032fc64a0e2ac7b7276aa4dfd63bb9c29dc4787fed2c711639c
+html_sha256: 3e446749a2ed320872b80a261c007e201474f86d0eafad3257b18591aca8ca1b
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]
@@ -15,6 +15,6 @@ top_tasks: [find papers, read reviewed summaries, install local MCP, search memb
 ranking_basis: Interface and About text, not usage analytics
 common_failures: [No matches, Check your search, Record unavailable, No unique link, Search unavailable, unreadable backup, temporary storage, missing saved items]
 mcp: {version: "1.1.0", transport: stdio, data: "paper citations and compound profiles", updates: "published data on startup and every 15 minutes while running, optional"}
-audit: Version 2.5.0 includes 659 reviewed summaries. Use the HTML and dataset fingerprints to verify a copy.
+audit: Version 2.6.0 includes 19,752 reviewed summaries. Use the HTML and dataset fingerprints to verify a copy.
 open_questions: [Browser support policy, project license, private reporting channel]
 phases: [discovery, architecture, quickstart, reference, guides, tutorial, explanation, supporting, verification, report]

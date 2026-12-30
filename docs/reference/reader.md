@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-ca2e740f7035"
+applies_to: "offline-3e446749a2ed"
 last_verified: null
 ---
 
@@ -55,9 +55,9 @@ Open a paper to see up to three suggestions. Select a title to open its record, 
 
 ### Reviewed summaries
 
-Choose **Reviewed summaries** in the sidebar to read 659 AI-assisted summaries reviewed against public abstracts. On a narrow screen, use the document icon labeled **Reviewed summaries**. Expand **Abstract evidence** beside a finding to read the source excerpt. **Source abstract** opens the article on Europe PMC.
+Choose **Reviewed summaries** in the sidebar to search 19,752 AI-assisted summaries checked against their sources. On a narrow screen, use the document icon labeled **Reviewed summaries**. Enter a title or identifier in **Find a summary** and use **Previous** and **Next** to page through results. Preprints carry a **Preprint** label.
 
-Summaries work offline in the complete reader. When a summary shares a PMID with an archive paper, it also appears in that paper’s details. The summaries view can include papers outside the archive. Citation searches and exports use archive records.
+Expand **Abstract evidence** or **Article evidence** to read the excerpt behind a finding. **Source abstract** or **Source article** opens the material reviewed. Open a matching paper and choose **Load reviewed summary** when the website offers it. The complete reader includes all summaries and their evidence for offline use. Citation searches and exports use archive records.
 
 Highlights mark matching text. An excerpt can show a match in a field missing from the visible title or byline. Result downloads include the underlying data without highlight markup.
 

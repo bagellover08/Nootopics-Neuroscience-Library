@@ -2,7 +2,7 @@
 title: "NooTopics Library"
 description: "Search papers, shared links and discussions from the NooTopics Discord archive."
 type: landing
-applies_to: "offline-ca2e740f7035"
+applies_to: "offline-3e446749a2ed"
 last_verified: null
 ---
 
@@ -16,7 +16,7 @@ Search research papers, shared links and discussions from the NooTopics Discord 
 
 Version 2.3.0 adds **Find related external papers** to eligible paper details. This edition includes no external papers. You can still explore up to three related papers from the archive. Suggestions use title similarity and work offline. The website opens Papers and Topics first. The website loads the rest of the archive when you open All links, Anecdotes, Compounds or Saved. A direct link to one of those sections starts both downloads together. The complete offline ZIP keeps the December 23, 2026 archive. [Organize your personal library](docs/reference/files.md#organizing) and [move Saved between the site and offline copies](docs/how-to/move-saved.md). [Share a record or reply](docs/how-to/trace-discussions.md#share-a-record-or-reply), [refine a search](docs/reference/reader.md#advanced-search) or [download a compound’s papers, links and conversations](docs/how-to/download-compound.md).
 
-Version 2.4.0 adds [Reviewed summaries](docs/reference/reader.md#reviewed-summaries). Read the summary and its evidence excerpts offline, or open the source abstract when connected.
+Search 19,752 [reviewed paper summaries](docs/reference/reader.md#reviewed-summaries) by title or identifier. Read the evidence excerpts in the complete reader offline and follow source links when connected.
 
 **Privacy:** The file contains identifiable comments and personal reports. Read [what travels with the file](docs/security.md) before sharing it.
 
