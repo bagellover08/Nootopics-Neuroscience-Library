@@ -2,7 +2,7 @@
 title: "Member archive documentation"
 description: "Choose a task for the offline NooTopics Member archive."
 type: landing
-applies_to: "offline-cfcfd3c0012c"
+applies_to: "offline-ca2e740f7035"
 last_verified: null
 ---
 

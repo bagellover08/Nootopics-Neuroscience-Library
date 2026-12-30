@@ -1,6 +1,6 @@
 # NooTopics Library
 
-> Offline Member archive v2.4.1 (cfcfd3c0012c), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
+> Offline Member archive v2.5.0 (ca2e740f7035), December 23, 2026 refresh. The HTML and discussion exports include identifiable conversations.
 
 ## Documentation
 

@@ -2,7 +2,7 @@
 title: "Export selected references"
 description: "Create a bibliography from Papers or Saved without exporting personal notes."
 type: how-to
-applies_to: "offline-cfcfd3c0012c"
+applies_to: "offline-ca2e740f7035"
 last_verified: null
 ---
 

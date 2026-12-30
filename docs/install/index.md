@@ -2,7 +2,7 @@
 title: "Open or update the offline archive"
 description: "A browser runs the downloaded Member archive directly."
 type: how-to
-applies_to: "offline-cfcfd3c0012c"
+applies_to: "offline-ca2e740f7035"
 last_verified: null
 ---
 
@@ -17,10 +17,10 @@ Open [the library](https://nootopicslibrary.com/). If loading fails, choose **Re
 ## Open a copy
 
 1. If you received a ZIP containing this reader, extract it. Locate **index.html** beside the README. A compound ZIP contains records, not the reader.
-2. Check that the v2.4.1 HTML file is 29,710,558 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
+2. Check that the v2.5.0 HTML file is 31,023,708 bytes. Open the file in a browser with JavaScript enabled. Saving changes requires IndexedDB and structured cloning.
 3. Open **About the library** to confirm it says **Member archive**, then check the [first search result](../quickstart.md). The public repository has no package manifest or build step.
 
-For an exact check, the SHA-256 of this HTML file is `cfcfd3c0012ca43223744140a6ce64e02c563bc1b63ea33d18cb1f488443363b`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
+For an exact check, the SHA-256 of this HTML file is `ca2e740f70355032fc64a0e2ac7b7276aa4dfd63bb9c29dc4787fed2c711639c`. The dataset SHA-256 in a [compound download](../how-to/download-compound.md) is `f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad`.
 
 ## Connect an AI assistant
 

@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-cfcfd3c0012c"
+applies_to: "offline-ca2e740f7035"
 last_verified: null
 ---
 
@@ -11,6 +11,8 @@ last_verified: null
 The Member archive searches the current section, not the entire file at once.
 
 ## Navigation
+
+**Donate** opens the library’s PayPal donation page in a new tab. It requires an internet connection.
 
 **Skip to results** targets the main area. **About the library** explains scope and labeling. [**Install MCP**](../how-to/install-mcp.md) prepares a local assistant package with paper citations and compounds. **Dark mode** and **Light mode** switch the [stored theme](files.md#storage). **Close**, Escape or a click outside a dialog dismisses it, subject to an unsaved-note prompt.
 
@@ -53,7 +55,7 @@ Open a paper to see up to three suggestions. Select a title to open its record, 
 
 ### Reviewed summaries
 
-Choose **Reviewed summaries** in the sidebar to read AI-assisted summaries reviewed against public abstracts. On a narrow screen, use the document icon labeled **Reviewed summaries**. Expand **Abstract evidence** beside a finding to read the source excerpt. **Source abstract** opens the article on Europe PMC.
+Choose **Reviewed summaries** in the sidebar to read 659 AI-assisted summaries reviewed against public abstracts. On a narrow screen, use the document icon labeled **Reviewed summaries**. Expand **Abstract evidence** beside a finding to read the source excerpt. **Source abstract** opens the article on Europe PMC.
 
 Summaries work offline in the complete reader. When a summary shares a PMID with an archive paper, it also appears in that paper’s details. The summaries view can include papers outside the archive. Citation searches and exports use archive records.
 

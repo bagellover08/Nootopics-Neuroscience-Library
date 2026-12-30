@@ -2,13 +2,20 @@
 title: "Changelog"
 description: "This record covers the documented snapshot, not reconstructed release history."
 type: changelog
-applies_to: "offline-cfcfd3c0012c"
+applies_to: "offline-ca2e740f7035"
 last_verified: null
 ---
 
 # Changelog
 
 This record covers the documented snapshot, not reconstructed release history.
+
+## 2.5.0 - 2026-12-29
+
+- Reviewed summaries now contains 659 paper summaries with evidence excerpts and source links.
+- The complete reader includes the mobile header layout used on the website.
+
+- Choose **Donate** to open the library’s PayPal donation page in a new tab.
 
 ## 2.4.1 - 2026-12-28
 

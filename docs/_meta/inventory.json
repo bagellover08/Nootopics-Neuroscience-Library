@@ -1,14 +1,14 @@
 {
-  "version": "offline-cfcfd3c0012c",
+  "version": "offline-ca2e740f7035",
   "commit": null,
   "dataset_source_commit": null,
-  "html_sha256": "cfcfd3c0012ca43223744140a6ce64e02c563bc1b63ea33d18cb1f488443363b",
+  "html_sha256": "ca2e740f70355032fc64a0e2ac7b7276aa4dfd63bb9c29dc4787fed2c711639c",
   "dataset_sha256": "f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad",
   "items": [
     {
       "kind": "fragment_example",
       "name": "#view=papers&q=caffeine",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "total": 589
       },
@@ -17,7 +17,7 @@
     {
       "kind": "control",
       "name": "Skip to results",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -26,7 +26,7 @@
     {
       "kind": "control",
       "name": "About the library",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -35,7 +35,7 @@
     {
       "kind": "control",
       "name": "Dark mode",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -44,7 +44,7 @@
     {
       "kind": "control",
       "name": "Light mode",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -53,7 +53,7 @@
     {
       "kind": "control",
       "name": "Close",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -62,7 +62,7 @@
     {
       "kind": "control",
       "name": "Search",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -71,7 +71,7 @@
     {
       "kind": "control",
       "name": "Search library",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -80,7 +80,7 @@
     {
       "kind": "control",
       "name": "Clear all",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -89,7 +89,7 @@
     {
       "kind": "control",
       "name": "Previous",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -98,7 +98,7 @@
     {
       "kind": "control",
       "name": "Next",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -107,7 +107,7 @@
     {
       "kind": "control",
       "name": "Show more",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -116,7 +116,7 @@
     {
       "kind": "control",
       "name": "Open source",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -125,7 +125,7 @@
     {
       "kind": "control",
       "name": "/",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -134,7 +134,7 @@
     {
       "kind": "control",
       "name": "Enter",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -143,7 +143,7 @@
     {
       "kind": "control",
       "name": "Escape",
-      "source": "index.html:1151",
+      "source": "index.html:1158",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
@@ -152,7 +152,7 @@
     {
       "kind": "view",
       "name": "Papers",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -161,7 +161,7 @@
     {
       "kind": "view",
       "name": "Topics",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -170,7 +170,7 @@
     {
       "kind": "view",
       "name": "Compounds",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -179,7 +179,7 @@
     {
       "kind": "view",
       "name": "Anecdotes",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -188,7 +188,7 @@
     {
       "kind": "view",
       "name": "All links",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -197,7 +197,7 @@
     {
       "kind": "view",
       "name": "Saved",
-      "source": "index.html:4013",
+      "source": "index.html:4021",
       "facts": {
         "context": "Section buttons reset the search"
       },
@@ -206,7 +206,7 @@
     {
       "kind": "filter",
       "name": "Topic",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -215,7 +215,7 @@
     {
       "kind": "filter",
       "name": "Compound",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One tag or multiple tags with any/all matching"
       },
@@ -224,7 +224,7 @@
     {
       "kind": "filter",
       "name": "Study type",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -233,7 +233,7 @@
     {
       "kind": "filter",
       "name": "Publication year",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -242,7 +242,7 @@
     {
       "kind": "filter",
       "name": "Author",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -251,7 +251,7 @@
     {
       "kind": "filter",
       "name": "Journal",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -260,7 +260,7 @@
     {
       "kind": "filter",
       "name": "Source",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -269,7 +269,7 @@
     {
       "kind": "filter",
       "name": "Channel",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -278,7 +278,7 @@
     {
       "kind": "filter",
       "name": "Server",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -287,7 +287,7 @@
     {
       "kind": "filter",
       "name": "Member",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "People who shared papers in Papers and message authors in Anecdotes"
       },
@@ -296,7 +296,7 @@
     {
       "kind": "filter",
       "name": "First-hand only",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -305,7 +305,7 @@
     {
       "kind": "filter",
       "name": "Mentions a dose",
-      "source": "index.html:4019",
+      "source": "index.html:4027",
       "facts": {
         "context": "One value per field"
       },
@@ -314,7 +314,7 @@
     {
       "kind": "sort",
       "name": "Recently shared",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -323,7 +323,7 @@
     {
       "kind": "sort",
       "name": "Relevance",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -332,7 +332,7 @@
     {
       "kind": "sort",
       "name": "Newest publication",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -341,7 +341,7 @@
     {
       "kind": "sort",
       "name": "Most shared",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -350,7 +350,7 @@
     {
       "kind": "sort",
       "name": "A–Z",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -359,7 +359,7 @@
     {
       "kind": "sort",
       "name": "Most links",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -368,7 +368,7 @@
     {
       "kind": "sort",
       "name": "Most anecdotes",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -377,7 +377,7 @@
     {
       "kind": "sort",
       "name": "Newest first",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -386,7 +386,7 @@
     {
       "kind": "sort",
       "name": "Oldest first",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -395,7 +395,7 @@
     {
       "kind": "sort",
       "name": "Longest threads",
-      "source": "index.html:4106",
+      "source": "index.html:4114",
       "facts": {
         "context": "Choices depend on section and query"
       },
@@ -404,7 +404,7 @@
     {
       "kind": "control",
       "name": "Record details",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -413,7 +413,7 @@
     {
       "kind": "control",
       "name": "Related compounds",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -422,7 +422,7 @@
     {
       "kind": "control",
       "name": "Community discussion",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -431,7 +431,7 @@
     {
       "kind": "control",
       "name": "Shared by",
-      "source": "index.html:3357",
+      "source": "index.html:3365",
       "facts": {
         "context": "Select a member in paper details to see papers they shared"
       },
@@ -440,7 +440,7 @@
     {
       "kind": "control",
       "name": "View paper",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -449,7 +449,7 @@
     {
       "kind": "control",
       "name": "Read earlier thread",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -458,7 +458,7 @@
     {
       "kind": "control",
       "name": "Back to later thread",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -467,7 +467,7 @@
     {
       "kind": "control",
       "name": "Preprint",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -476,7 +476,7 @@
     {
       "kind": "control",
       "name": "Retracted",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -485,7 +485,7 @@
     {
       "kind": "control",
       "name": "First-hand report",
-      "source": "index.html:3362",
+      "source": "index.html:3370",
       "facts": {
         "context": "Conditional detail fields or actions"
       },
@@ -494,7 +494,7 @@
     {
       "kind": "fragment",
       "name": "view",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -503,7 +503,7 @@
     {
       "kind": "fragment",
       "name": "papers",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -512,7 +512,7 @@
     {
       "kind": "fragment",
       "name": "topics",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -521,7 +521,7 @@
     {
       "kind": "fragment",
       "name": "compounds",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -530,7 +530,7 @@
     {
       "kind": "fragment",
       "name": "anecdotes",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -539,7 +539,7 @@
     {
       "kind": "fragment",
       "name": "links",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -548,7 +548,7 @@
     {
       "kind": "fragment",
       "name": "saved",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -557,7 +557,7 @@
     {
       "kind": "fragment",
       "name": "q",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -566,7 +566,7 @@
     {
       "kind": "fragment",
       "name": "sort",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -575,7 +575,7 @@
     {
       "kind": "fragment",
       "name": "offset",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -584,7 +584,7 @@
     {
       "kind": "fragment",
       "name": "author",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -593,7 +593,7 @@
     {
       "kind": "fragment",
       "name": "journal",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -602,7 +602,7 @@
     {
       "kind": "fragment",
       "name": "year",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -611,7 +611,7 @@
     {
       "kind": "fragment",
       "name": "study_type",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -620,7 +620,7 @@
     {
       "kind": "fragment",
       "name": "topic",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -629,7 +629,7 @@
     {
       "kind": "fragment",
       "name": "compound",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -638,7 +638,7 @@
     {
       "kind": "fragment",
       "name": "source",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -647,7 +647,7 @@
     {
       "kind": "fragment",
       "name": "channel",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -656,7 +656,7 @@
     {
       "kind": "fragment",
       "name": "server",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -665,7 +665,7 @@
     {
       "kind": "fragment",
       "name": "member",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -674,7 +674,7 @@
     {
       "kind": "fragment",
       "name": "firsthand",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -683,7 +683,7 @@
     {
       "kind": "fragment",
       "name": "dose",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -692,7 +692,7 @@
     {
       "kind": "fragment",
       "name": "yes",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -701,7 +701,7 @@
     {
       "kind": "fragment",
       "name": "recent",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -710,7 +710,7 @@
     {
       "kind": "fragment",
       "name": "relevance",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -719,7 +719,7 @@
     {
       "kind": "fragment",
       "name": "shares",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -728,7 +728,7 @@
     {
       "kind": "fragment",
       "name": "name",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -737,7 +737,7 @@
     {
       "kind": "fragment",
       "name": "newest",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -746,7 +746,7 @@
     {
       "kind": "fragment",
       "name": "oldest",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -755,7 +755,7 @@
     {
       "kind": "fragment",
       "name": "longest",
-      "source": "index.html:4032",
+      "source": "index.html:4040",
       "facts": {
         "context": "URL fragment, restricted by active section"
       },
@@ -764,7 +764,7 @@
     {
       "kind": "storage",
       "name": "nt.theme",
-      "source": "index.html:3900",
+      "source": "index.html:3908",
       "facts": {
         "context": "Browser theme and preserved legacy data"
       },
@@ -773,7 +773,7 @@
     {
       "kind": "storage",
       "name": "nt.nootopics.reading.v1",
-      "source": "index.html:2409",
+      "source": "index.html:2417",
       "facts": {
         "context": "Browser theme and preserved legacy data"
       },
@@ -782,7 +782,7 @@
     {
       "kind": "storage",
       "name": "nt.saved",
-      "source": "index.html:2409",
+      "source": "index.html:2417",
       "facts": {
         "context": "Browser theme and preserved legacy data"
       },
@@ -791,7 +791,7 @@
     {
       "kind": "storage",
       "name": "localStorage",
-      "source": "index.html:2414",
+      "source": "index.html:2422",
       "facts": {
         "context": "Browser theme and preserved legacy data"
       },
@@ -800,7 +800,7 @@
     {
       "kind": "control",
       "name": "Save paper",
-      "source": "index.html:2958",
+      "source": "index.html:2966",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -809,7 +809,7 @@
     {
       "kind": "control",
       "name": "Remove from saved",
-      "source": "index.html:3011",
+      "source": "index.html:3019",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -818,7 +818,7 @@
     {
       "kind": "control",
       "name": "Remove paper",
-      "source": "index.html:2998",
+      "source": "index.html:3006",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -827,7 +827,7 @@
     {
       "kind": "control",
       "name": "Organize & add note",
-      "source": "index.html:3014",
+      "source": "index.html:3022",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -836,7 +836,7 @@
     {
       "kind": "control",
       "name": "Organize & edit note",
-      "source": "index.html:3014",
+      "source": "index.html:3022",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -845,7 +845,7 @@
     {
       "kind": "control",
       "name": "New collection (optional)",
-      "source": "index.html:2955",
+      "source": "index.html:2963",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -854,7 +854,7 @@
     {
       "kind": "control",
       "name": "Personal note",
-      "source": "index.html:2956",
+      "source": "index.html:2964",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -863,7 +863,7 @@
     {
       "kind": "control",
       "name": "Save changes",
-      "source": "index.html:2958",
+      "source": "index.html:2966",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -872,7 +872,7 @@
     {
       "kind": "control",
       "name": "Collection",
-      "source": "index.html:3146",
+      "source": "index.html:3154",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -881,7 +881,7 @@
     {
       "kind": "control",
       "name": "All collections",
-      "source": "index.html:3146",
+      "source": "index.html:3154",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -890,7 +890,7 @@
     {
       "kind": "control",
       "name": "New collection",
-      "source": "index.html:2913",
+      "source": "index.html:2921",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -899,7 +899,7 @@
     {
       "kind": "control",
       "name": "Create collection",
-      "source": "index.html:2914",
+      "source": "index.html:2922",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -908,7 +908,7 @@
     {
       "kind": "control",
       "name": "Rename",
-      "source": "index.html:2913",
+      "source": "index.html:2921",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -917,7 +917,7 @@
     {
       "kind": "control",
       "name": "Delete collection",
-      "source": "index.html:2929",
+      "source": "index.html:2937",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -926,7 +926,7 @@
     {
       "kind": "control",
       "name": "Discard your unsaved changes?",
-      "source": "index.html:3914",
+      "source": "index.html:3922",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -935,7 +935,7 @@
     {
       "kind": "control",
       "name": "Back up",
-      "source": "index.html:3138",
+      "source": "index.html:3146",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -944,7 +944,7 @@
     {
       "kind": "control",
       "name": "Download backup",
-      "source": "index.html:3055",
+      "source": "index.html:3063",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -953,7 +953,7 @@
     {
       "kind": "control",
       "name": "Import",
-      "source": "index.html:2719",
+      "source": "index.html:2727",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -962,7 +962,7 @@
     {
       "kind": "control",
       "name": "Choose backup",
-      "source": "index.html:3068",
+      "source": "index.html:3076",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -971,7 +971,7 @@
     {
       "kind": "control",
       "name": "Merge backup",
-      "source": "index.html:3088",
+      "source": "index.html:3096",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -980,7 +980,7 @@
     {
       "kind": "control",
       "name": "Download original data",
-      "source": "index.html:2794",
+      "source": "index.html:2802",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -989,7 +989,7 @@
     {
       "kind": "field",
       "name": "nootopics-saved",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -998,7 +998,7 @@
     {
       "kind": "field",
       "name": "format",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -1007,7 +1007,7 @@
     {
       "kind": "field",
       "name": "version",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -1016,7 +1016,7 @@
     {
       "kind": "field",
       "name": "collections",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -1025,7 +1025,7 @@
     {
       "kind": "field",
       "name": "papers",
-      "source": "index.html:1304",
+      "source": "index.html:1312",
       "facts": {
         "context": "Version 1 import"
       },
@@ -1034,7 +1034,7 @@
     {
       "kind": "field",
       "name": "url",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -1043,7 +1043,7 @@
     {
       "kind": "field",
       "name": "note",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup and version 1 import"
       },
@@ -1052,7 +1052,7 @@
     {
       "kind": "control",
       "name": "Select papers",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Paper results only"
       },
@@ -1061,7 +1061,7 @@
     {
       "kind": "control",
       "name": "Cancel selection",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1070,7 +1070,7 @@
     {
       "kind": "control",
       "name": "Select page",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1079,7 +1079,7 @@
     {
       "kind": "control",
       "name": "Export selected",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1088,7 +1088,7 @@
     {
       "kind": "control",
       "name": "Export results",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1097,7 +1097,7 @@
     {
       "kind": "control",
       "name": "File format",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1106,7 +1106,7 @@
     {
       "kind": "control",
       "name": "Include column headers",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1115,7 +1115,7 @@
     {
       "kind": "control",
       "name": "All matching results",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1124,7 +1124,7 @@
     {
       "kind": "control",
       "name": "Current page",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1133,7 +1133,7 @@
     {
       "kind": "control",
       "name": "Selected papers",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Paper results only"
       },
@@ -1142,7 +1142,7 @@
     {
       "kind": "control",
       "name": "Choose papers across pages",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Paper results only"
       },
@@ -1151,7 +1151,7 @@
     {
       "kind": "control",
       "name": "CSV",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1160,7 +1160,7 @@
     {
       "kind": "control",
       "name": "RIS",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Paper results only"
       },
@@ -1169,7 +1169,7 @@
     {
       "kind": "control",
       "name": "BibTeX",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Paper results only"
       },
@@ -1178,7 +1178,7 @@
     {
       "kind": "control",
       "name": "JSON",
-      "source": "index.html:2580",
+      "source": "index.html:2588",
       "facts": {
         "context": "Result export controls for all sections"
       },
@@ -1187,7 +1187,7 @@
     {
       "kind": "field",
       "name": "title",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1196,7 +1196,7 @@
     {
       "kind": "field",
       "name": "authors",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1205,7 +1205,7 @@
     {
       "kind": "field",
       "name": "journal",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1214,7 +1214,7 @@
     {
       "kind": "field",
       "name": "publication_date",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1223,7 +1223,7 @@
     {
       "kind": "field",
       "name": "doi",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1232,7 +1232,7 @@
     {
       "kind": "field",
       "name": "pmid",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1241,7 +1241,7 @@
     {
       "kind": "field",
       "name": "url",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1250,7 +1250,7 @@
     {
       "kind": "field",
       "name": "study_type",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1259,7 +1259,7 @@
     {
       "kind": "field",
       "name": "topic",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1268,7 +1268,7 @@
     {
       "kind": "field",
       "name": "compounds",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1277,7 +1277,7 @@
     {
       "kind": "field",
       "name": "preprint",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1286,7 +1286,7 @@
     {
       "kind": "field",
       "name": "retracted",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1295,7 +1295,7 @@
     {
       "kind": "field",
       "name": "first_shared",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1304,7 +1304,7 @@
     {
       "kind": "field",
       "name": "shares",
-      "source": "index.html:1405",
+      "source": "index.html:1413",
       "facts": {
         "context": "JSON result fields in CSV order"
       },
@@ -1313,7 +1313,7 @@
     {
       "kind": "file",
       "name": "index.html",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1322,7 +1322,7 @@
     {
       "kind": "file",
       "name": "dataset",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1331,7 +1331,7 @@
     {
       "kind": "file",
       "name": "community",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1340,7 +1340,7 @@
     {
       "kind": "file",
       "name": "rows",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1349,7 +1349,7 @@
     {
       "kind": "file",
       "name": "anec",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1358,7 +1358,7 @@
     {
       "kind": "file",
       "name": "anecAuthors",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1367,7 +1367,7 @@
     {
       "kind": "file",
       "name": "compoundCats",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1376,7 +1376,7 @@
     {
       "kind": "file",
       "name": "sources",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1385,7 +1385,7 @@
     {
       "kind": "file",
       "name": "channels",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1394,7 +1394,7 @@
     {
       "kind": "file",
       "name": "servers",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1403,7 +1403,7 @@
     {
       "kind": "file",
       "name": "studyTypes",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1412,7 +1412,7 @@
     {
       "kind": "file",
       "name": "subtopics",
-      "source": "index.html:1200",
+      "source": "index.html:1208",
       "facts": {
         "context": "Embedded snapshot"
       },
@@ -1421,7 +1421,7 @@
     {
       "kind": "error",
       "name": "Turn on JavaScript to search the library.",
-      "source": "index.html:1188",
+      "source": "index.html:1196",
       "facts": {
         "context": "Enable JavaScript and reopen the complete file."
       },
@@ -1430,7 +1430,7 @@
     {
       "kind": "error",
       "name": "Could not load the library",
-      "source": "index.html:4489",
+      "source": "index.html:4497",
       "facts": {
         "context": "Enable JavaScript and reopen the complete file."
       },
@@ -1439,7 +1439,7 @@
     {
       "kind": "error",
       "name": "Refresh this page to try again.",
-      "source": "index.html:4489",
+      "source": "index.html:4497",
       "facts": {
         "context": "Enable JavaScript and reopen the complete file."
       },
@@ -1448,7 +1448,7 @@
     {
       "kind": "error",
       "name": "Search unavailable",
-      "source": "index.html:4439",
+      "source": "index.html:4447",
       "facts": {
         "context": "Reset the search. If it repeats, check the file version."
       },
@@ -1457,7 +1457,7 @@
     {
       "kind": "error",
       "name": "Reset search",
-      "source": "index.html:4439",
+      "source": "index.html:4447",
       "facts": {
         "context": "Reset the search. If it repeats, check the file version."
       },
@@ -1466,7 +1466,7 @@
     {
       "kind": "error",
       "name": "No matches",
-      "source": "index.html:4167",
+      "source": "index.html:4175",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1475,7 +1475,7 @@
     {
       "kind": "error",
       "name": "Try fewer words or remove a filter.",
-      "source": "index.html:4429",
+      "source": "index.html:4437",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1484,7 +1484,7 @@
     {
       "kind": "error",
       "name": "No matches. Try another name or clear a filter.",
-      "source": "index.html:4167",
+      "source": "index.html:4175",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1493,7 +1493,7 @@
     {
       "kind": "error",
       "name": "No results match this search.",
-      "source": "index.html:2667",
+      "source": "index.html:2675",
       "facts": {
         "context": "Remove a constraint or switch sections."
       },
@@ -1502,7 +1502,7 @@
     {
       "kind": "error",
       "name": "No saved items yet",
-      "source": "index.html:3254",
+      "source": "index.html:3262",
       "facts": {
         "context": "Save an item or add it to this collection through **Organize**."
       },
@@ -1511,7 +1511,7 @@
     {
       "kind": "error",
       "name": "No items in this collection view",
-      "source": "index.html:3250",
+      "source": "index.html:3258",
       "facts": {
         "context": "Save an item or add it to this collection through **Organize**."
       },
@@ -1520,7 +1520,7 @@
     {
       "kind": "error",
       "name": "Select at least one paper.",
-      "source": "index.html:2698",
+      "source": "index.html:2706",
       "facts": {
         "context": "Check a paper before exporting."
       },
@@ -1529,7 +1529,7 @@
     {
       "kind": "error",
       "name": "Enter a collection name.",
-      "source": "index.html:2916",
+      "source": "index.html:2924",
       "facts": {
         "context": "Use a nonempty, distinct collection name."
       },
@@ -1538,7 +1538,7 @@
     {
       "kind": "error",
       "name": "A collection with that name already exists.",
-      "source": "index.html:1224",
+      "source": "index.html:1232",
       "facts": {
         "context": "Use a nonempty, distinct collection name."
       },
@@ -1547,7 +1547,7 @@
     {
       "kind": "error",
       "name": "Saved data could not be read. Changes are paused to protect the original.",
-      "source": "index.html:2793",
+      "source": "index.html:2801",
       "facts": {
         "context": "Preserve the original via **Download original data**. Do not clear storage."
       },
@@ -1556,7 +1556,7 @@
     {
       "kind": "error",
       "name": "Changes are paused because saved data could not be read.",
-      "source": "index.html:2857",
+      "source": "index.html:2865",
       "facts": {
         "context": "Preserve the original via **Download original data**. Do not clear storage."
       },
@@ -1565,7 +1565,7 @@
     {
       "kind": "error",
       "name": "Changes are only in this tab. Download a backup before leaving.",
-      "source": "index.html:2796",
+      "source": "index.html:2804",
       "facts": {
         "context": "Back up before closing the tab."
       },
@@ -1574,7 +1574,7 @@
     {
       "kind": "error",
       "name": "Saved in this tab only. Make a backup before leaving.",
-      "source": "index.html:2895",
+      "source": "index.html:2903",
       "facts": {
         "context": "Back up before closing the tab."
       },
@@ -1583,7 +1583,7 @@
     {
       "kind": "error",
       "name": "Saved changed in another tab. Copy any edits or back up this tab, then reload before retrying.",
-      "source": "index.html:2883",
+      "source": "index.html:2891",
       "facts": {
         "context": "Copy your draft or back up this tab. Reload and review the newer data before editing."
       },
@@ -1592,7 +1592,7 @@
     {
       "kind": "error",
       "name": "Saved is too large. Try a smaller backup or shorter notes.",
-      "source": "index.html:2859",
+      "source": "index.html:2867",
       "facts": {
         "context": "Reduce note size or use a smaller backup."
       },
@@ -1601,7 +1601,7 @@
     {
       "kind": "error",
       "name": "Choose a backup up to 16 MB.",
-      "source": "index.html:3093",
+      "source": "index.html:3101",
       "facts": {
         "context": "Reduce note size or use a smaller backup."
       },
@@ -1610,7 +1610,7 @@
     {
       "kind": "error",
       "name": "File too large",
-      "source": "index.html:3075",
+      "source": "index.html:3083",
       "facts": {
         "context": "Reduce note size or use a smaller backup."
       },
@@ -1619,7 +1619,7 @@
     {
       "kind": "error",
       "name": "Choose a valid NooTopics backup (.json).",
-      "source": "index.html:1215",
+      "source": "index.html:1223",
       "facts": {
         "context": "Use an intact backup, not a result export. For a rejected collection name, check the name limits."
       },
@@ -1628,7 +1628,7 @@
     {
       "kind": "error",
       "name": "Could not read this backup. Choose a NooTopics JSON file. Nothing has changed.",
-      "source": "index.html:3093",
+      "source": "index.html:3101",
       "facts": {
         "context": "Use an intact backup, not a result export. For a rejected collection name, check the name limits."
       },
@@ -1637,7 +1637,7 @@
     {
       "kind": "error",
       "name": "Choose a supported format.",
-      "source": "index.html:1441",
+      "source": "index.html:1449",
       "facts": {
         "context": "Choose a listed export format."
       },
@@ -1646,7 +1646,7 @@
     {
       "kind": "control",
       "name": "Member search mode",
-      "source": "index.html:4093",
+      "source": "index.html:4101",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1655,7 +1655,7 @@
     {
       "kind": "control",
       "name": "Messages by member",
-      "source": "index.html:4093",
+      "source": "index.html:4101",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1664,7 +1664,7 @@
     {
       "kind": "control",
       "name": "Threads started by member",
-      "source": "index.html:4093",
+      "source": "index.html:4101",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1673,7 +1673,7 @@
     {
       "kind": "control",
       "name": "Threads involving member",
-      "source": "index.html:4093",
+      "source": "index.html:4101",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1682,7 +1682,7 @@
     {
       "kind": "control",
       "name": "Previous match",
-      "source": "index.html:3432",
+      "source": "index.html:3440",
       "facts": {
         "context": "Multiple matches in one thread"
       },
@@ -1691,7 +1691,7 @@
     {
       "kind": "control",
       "name": "Next match",
-      "source": "index.html:3432",
+      "source": "index.html:3440",
       "facts": {
         "context": "Multiple matches in one thread"
       },
@@ -1700,7 +1700,7 @@
     {
       "kind": "fragment",
       "name": "mode",
-      "source": "index.html:4047",
+      "source": "index.html:4055",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1709,7 +1709,7 @@
     {
       "kind": "fragment",
       "name": "messages",
-      "source": "index.html:4047",
+      "source": "index.html:4055",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1718,7 +1718,7 @@
     {
       "kind": "fragment",
       "name": "started",
-      "source": "index.html:4047",
+      "source": "index.html:4055",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1727,7 +1727,7 @@
     {
       "kind": "fragment",
       "name": "involved",
-      "source": "index.html:4047",
+      "source": "index.html:4055",
       "facts": {
         "context": "Member filter in Anecdotes"
       },
@@ -1736,7 +1736,7 @@
     {
       "kind": "control",
       "name": "Select results",
-      "source": "index.html:2596",
+      "source": "index.html:2604",
       "facts": {
         "context": "Non-paper selections"
       },
@@ -1745,7 +1745,7 @@
     {
       "kind": "control",
       "name": "Selected results",
-      "source": "index.html:2596",
+      "source": "index.html:2604",
       "facts": {
         "context": "Non-paper selections"
       },
@@ -1754,7 +1754,7 @@
     {
       "kind": "control",
       "name": "Selected threads",
-      "source": "index.html:2596",
+      "source": "index.html:2604",
       "facts": {
         "context": "Non-paper selections"
       },
@@ -1763,7 +1763,7 @@
     {
       "kind": "control",
       "name": "Choose results across pages",
-      "source": "index.html:2596",
+      "source": "index.html:2604",
       "facts": {
         "context": "Non-paper selections"
       },
@@ -1772,7 +1772,7 @@
     {
       "kind": "control",
       "name": "Choose threads across pages",
-      "source": "index.html:2596",
+      "source": "index.html:2604",
       "facts": {
         "context": "Non-paper selections"
       },
@@ -1781,7 +1781,7 @@
     {
       "kind": "control",
       "name": "Markdown",
-      "source": "index.html:2670",
+      "source": "index.html:2678",
       "facts": {
         "context": "Anecdote export"
       },
@@ -1790,7 +1790,7 @@
     {
       "kind": "field",
       "name": "thread_id",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1799,7 +1799,7 @@
     {
       "kind": "field",
       "name": "starter",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1808,7 +1808,7 @@
     {
       "kind": "field",
       "name": "previous_thread",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1817,7 +1817,7 @@
     {
       "kind": "field",
       "name": "firsthand",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1826,7 +1826,7 @@
     {
       "kind": "field",
       "name": "position",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1835,7 +1835,7 @@
     {
       "kind": "field",
       "name": "posted",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1844,7 +1844,7 @@
     {
       "kind": "field",
       "name": "body",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1853,7 +1853,7 @@
     {
       "kind": "field",
       "name": "reply_to",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1862,7 +1862,7 @@
     {
       "kind": "field",
       "name": "member_match",
-      "source": "index.html:2345",
+      "source": "index.html:2353",
       "facts": {
         "context": "Message metadata"
       },
@@ -1871,7 +1871,7 @@
     {
       "kind": "control",
       "name": "Download compound data",
-      "source": "index.html:3582",
+      "source": "index.html:3590",
       "facts": {
         "context": "Offline member reader"
       },
@@ -1880,7 +1880,7 @@
     {
       "kind": "control",
       "name": "Compound information",
-      "source": "index.html:3582",
+      "source": "index.html:3590",
       "facts": {
         "context": "Offline member reader"
       },
@@ -1889,7 +1889,7 @@
     {
       "kind": "control",
       "name": "Include additional keyword matches",
-      "source": "index.html:3582",
+      "source": "index.html:3590",
       "facts": {
         "context": "Offline member reader"
       },
@@ -1898,7 +1898,7 @@
     {
       "kind": "control",
       "name": "ZIP",
-      "source": "index.html:3582",
+      "source": "index.html:3590",
       "facts": {
         "context": "Offline member reader"
       },
@@ -1907,7 +1907,7 @@
     {
       "kind": "control",
       "name": "Download",
-      "source": "index.html:3582",
+      "source": "index.html:3590",
       "facts": {
         "context": "Offline member reader"
       },
@@ -1916,7 +1916,7 @@
     {
       "kind": "field",
       "name": "manifest",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1925,7 +1925,7 @@
     {
       "kind": "field",
       "name": "association",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1934,7 +1934,7 @@
     {
       "kind": "field",
       "name": "tagged",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1943,7 +1943,7 @@
     {
       "kind": "field",
       "name": "keyword",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1952,7 +1952,7 @@
     {
       "kind": "field",
       "name": "both",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1961,7 +1961,7 @@
     {
       "kind": "field",
       "name": "schema_version",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1970,7 +1970,7 @@
     {
       "kind": "field",
       "name": "exported_at",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1979,7 +1979,7 @@
     {
       "kind": "field",
       "name": "dataset_sha256",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1988,7 +1988,7 @@
     {
       "kind": "field",
       "name": "association_filter",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -1997,7 +1997,7 @@
     {
       "kind": "field",
       "name": "keyword_rule",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -2006,7 +2006,7 @@
     {
       "kind": "field",
       "name": "warning",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -2015,7 +2015,7 @@
     {
       "kind": "field",
       "name": "included",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -2024,7 +2024,7 @@
     {
       "kind": "field",
       "name": "counts",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound package metadata"
       },
@@ -2033,7 +2033,7 @@
     {
       "kind": "file",
       "name": "README.md",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2042,7 +2042,7 @@
     {
       "kind": "file",
       "name": "manifest.json",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2051,7 +2051,7 @@
     {
       "kind": "file",
       "name": "compound.json",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2060,7 +2060,7 @@
     {
       "kind": "file",
       "name": "research/papers.json",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2069,7 +2069,7 @@
     {
       "kind": "file",
       "name": "research/papers.csv",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2078,7 +2078,7 @@
     {
       "kind": "file",
       "name": "research/references.bib",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2087,7 +2087,7 @@
     {
       "kind": "file",
       "name": "research/references.ris",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2096,7 +2096,7 @@
     {
       "kind": "file",
       "name": "links/links.json",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2105,7 +2105,7 @@
     {
       "kind": "file",
       "name": "links/links.csv",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2114,7 +2114,7 @@
     {
       "kind": "file",
       "name": "anecdotes/threads.json",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2123,7 +2123,7 @@
     {
       "kind": "file",
       "name": "anecdotes/threads.csv",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2132,7 +2132,7 @@
     {
       "kind": "file",
       "name": "anecdotes/threads.md",
-      "source": "index.html:3524",
+      "source": "index.html:3532",
       "facts": {
         "context": "ZIP entries"
       },
@@ -2141,7 +2141,7 @@
     {
       "kind": "error",
       "name": "Select at least one result.",
-      "source": "index.html:2698",
+      "source": "index.html:2706",
       "facts": {
         "context": "Empty export selection"
       },
@@ -2150,7 +2150,7 @@
     {
       "kind": "error",
       "name": "Select at least one thread.",
-      "source": "index.html:2698",
+      "source": "index.html:2706",
       "facts": {
         "context": "Empty export selection"
       },
@@ -2159,7 +2159,7 @@
     {
       "kind": "error",
       "name": "Select at least one category.",
-      "source": "index.html:3590",
+      "source": "index.html:3598",
       "facts": {
         "context": "No package category selected"
       },
@@ -2168,7 +2168,7 @@
     {
       "kind": "error",
       "name": "Package too large. Choose fewer categories.",
-      "source": "index.html:3550",
+      "source": "index.html:3558",
       "facts": {
         "context": "ZIP32 size limit"
       },
@@ -2177,7 +2177,7 @@
     {
       "kind": "control",
       "name": "Copy link",
-      "source": "index.html:1514",
+      "source": "index.html:1522",
       "facts": {
         "context": "Record or individual message"
       },
@@ -2186,7 +2186,7 @@
     {
       "kind": "control",
       "name": "Link to copy",
-      "source": "index.html:1539",
+      "source": "index.html:1547",
       "facts": {
         "context": "Record or individual message"
       },
@@ -2195,7 +2195,7 @@
     {
       "kind": "control",
       "name": "View papers",
-      "source": "index.html:4331",
+      "source": "index.html:4339",
       "facts": {
         "context": "Topic details"
       },
@@ -2204,7 +2204,7 @@
     {
       "kind": "control",
       "name": "Advanced search",
-      "source": "index.html:761",
+      "source": "index.html:768",
       "facts": {
         "context": "Search form"
       },
@@ -2213,7 +2213,7 @@
     {
       "kind": "control",
       "name": "Search terms",
-      "source": "index.html:2187",
+      "source": "index.html:2195",
       "facts": {
         "context": "Search form"
       },
@@ -2222,7 +2222,7 @@
     {
       "kind": "control",
       "name": "Apply search",
-      "source": "index.html:2200",
+      "source": "index.html:2208",
       "facts": {
         "context": "Search form"
       },
@@ -2231,7 +2231,7 @@
     {
       "kind": "control",
       "name": "Clear filters",
-      "source": "index.html:2201",
+      "source": "index.html:2209",
       "facts": {
         "context": "Search form"
       },
@@ -2240,7 +2240,7 @@
     {
       "kind": "control",
       "name": "Treat operators and quotes as plain text",
-      "source": "index.html:2193",
+      "source": "index.html:2201",
       "facts": {
         "context": "Search form"
       },
@@ -2249,7 +2249,7 @@
     {
       "kind": "control",
       "name": "Choose several",
-      "source": "index.html:2244",
+      "source": "index.html:2252",
       "facts": {
         "context": "Multiple tags"
       },
@@ -2258,7 +2258,7 @@
     {
       "kind": "control",
       "name": "Match any",
-      "source": "index.html:2245",
+      "source": "index.html:2253",
       "facts": {
         "context": "Multiple tags"
       },
@@ -2267,7 +2267,7 @@
     {
       "kind": "control",
       "name": "Match all",
-      "source": "index.html:2246",
+      "source": "index.html:2254",
       "facts": {
         "context": "Multiple tags"
       },
@@ -2276,7 +2276,7 @@
     {
       "kind": "control",
       "name": "Clear compounds",
-      "source": "index.html:2256",
+      "source": "index.html:2264",
       "facts": {
         "context": "Multiple tags"
       },
@@ -2285,7 +2285,7 @@
     {
       "kind": "filter",
       "name": "Publication year",
-      "source": "index.html:2196",
+      "source": "index.html:2204",
       "facts": {
         "context": "Inclusive range"
       },
@@ -2294,7 +2294,7 @@
     {
       "kind": "filter",
       "name": "First shared",
-      "source": "index.html:2196",
+      "source": "index.html:2204",
       "facts": {
         "context": "Inclusive range"
       },
@@ -2303,7 +2303,7 @@
     {
       "kind": "filter",
       "name": "Identifier present",
-      "source": "index.html:2197",
+      "source": "index.html:2205",
       "facts": {
         "context": "Publication metadata"
       },
@@ -2312,7 +2312,7 @@
     {
       "kind": "filter",
       "name": "Recorded flag",
-      "source": "index.html:2198",
+      "source": "index.html:2206",
       "facts": {
         "context": "Publication metadata"
       },
@@ -2321,7 +2321,7 @@
     {
       "kind": "fragment",
       "name": "record",
-      "source": "index.html:4036",
+      "source": "index.html:4044",
       "facts": {
         "context": "Direct record or message link"
       },
@@ -2330,7 +2330,7 @@
     {
       "kind": "fragment",
       "name": "match",
-      "source": "index.html:2137",
+      "source": "index.html:2145",
       "facts": {
         "context": "Compound match rule"
       },
@@ -2339,7 +2339,7 @@
     {
       "kind": "fragment",
       "name": "year_from",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2348,7 +2348,7 @@
     {
       "kind": "fragment",
       "name": "year_to",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2357,7 +2357,7 @@
     {
       "kind": "fragment",
       "name": "shared_from",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2366,7 +2366,7 @@
     {
       "kind": "fragment",
       "name": "shared_to",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2375,7 +2375,7 @@
     {
       "kind": "fragment",
       "name": "has",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2384,7 +2384,7 @@
     {
       "kind": "fragment",
       "name": "is",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2393,7 +2393,7 @@
     {
       "kind": "fragment",
       "name": "literal",
-      "source": "index.html:2123",
+      "source": "index.html:2131",
       "facts": {
         "context": "Advanced search"
       },
@@ -2402,7 +2402,7 @@
     {
       "kind": "search_field",
       "name": "compound",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2411,7 +2411,7 @@
     {
       "kind": "search_field",
       "name": "member",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2420,7 +2420,7 @@
     {
       "kind": "search_field",
       "name": "channel",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2429,7 +2429,7 @@
     {
       "kind": "search_field",
       "name": "author",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2438,7 +2438,7 @@
     {
       "kind": "search_field",
       "name": "study",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2447,7 +2447,7 @@
     {
       "kind": "search_field",
       "name": "topic",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2456,7 +2456,7 @@
     {
       "kind": "search_field",
       "name": "journal",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2465,7 +2465,7 @@
     {
       "kind": "search_field",
       "name": "year",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2474,7 +2474,7 @@
     {
       "kind": "search_field",
       "name": "shared",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2483,7 +2483,7 @@
     {
       "kind": "search_field",
       "name": "has",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2492,7 +2492,7 @@
     {
       "kind": "search_field",
       "name": "is",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2501,7 +2501,7 @@
     {
       "kind": "search_field",
       "name": "doi",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2510,7 +2510,7 @@
     {
       "kind": "search_field",
       "name": "pmid",
-      "source": "index.html:1799",
+      "source": "index.html:1807",
       "facts": {
         "context": "Search terms by field"
       },
@@ -2519,7 +2519,7 @@
     {
       "kind": "message",
       "name": "Check your search",
-      "source": "index.html:4439",
+      "source": "index.html:4447",
       "facts": {
         "context": "Search or sharing"
       },
@@ -2528,7 +2528,7 @@
     {
       "kind": "message",
       "name": "Record unavailable",
-      "source": "index.html:1583",
+      "source": "index.html:1591",
       "facts": {
         "context": "Search or sharing"
       },
@@ -2537,7 +2537,7 @@
     {
       "kind": "message",
       "name": "No unique link",
-      "source": "index.html:1515",
+      "source": "index.html:1523",
       "facts": {
         "context": "Search or sharing"
       },
@@ -2546,7 +2546,7 @@
     {
       "kind": "message",
       "name": "Select and copy the link below.",
-      "source": "index.html:1536",
+      "source": "index.html:1544",
       "facts": {
         "context": "Search or sharing"
       },
@@ -2555,7 +2555,7 @@
     {
       "kind": "field",
       "name": "record-index",
-      "source": "index.html:1472",
+      "source": "index.html:1480",
       "facts": {
         "context": "Persistent record IDs"
       },
@@ -2564,7 +2564,7 @@
     {
       "kind": "control",
       "name": "Group by publication",
-      "source": "index.html:1658",
+      "source": "index.html:1666",
       "facts": {
         "context": "Papers"
       },
@@ -2573,7 +2573,7 @@
     {
       "kind": "control",
       "name": "Show every source",
-      "source": "index.html:1658",
+      "source": "index.html:1666",
       "facts": {
         "context": "Papers"
       },
@@ -2582,7 +2582,7 @@
     {
       "kind": "control",
       "name": "Publication sources",
-      "source": "index.html:1770",
+      "source": "index.html:1778",
       "facts": {
         "context": "Papers"
       },
@@ -2591,7 +2591,7 @@
     {
       "kind": "control",
       "name": "Include synonyms",
-      "source": "index.html:1712",
+      "source": "index.html:1720",
       "facts": {
         "context": "Advanced search and compound downloads"
       },
@@ -2600,7 +2600,7 @@
     {
       "kind": "control",
       "name": "Include related forms",
-      "source": "index.html:1712",
+      "source": "index.html:1720",
       "facts": {
         "context": "Advanced search and compound downloads"
       },
@@ -2609,7 +2609,7 @@
     {
       "kind": "control",
       "name": "Study evidence and status",
-      "source": "index.html:1778",
+      "source": "index.html:1786",
       "facts": {
         "context": "Citation details"
       },
@@ -2618,7 +2618,7 @@
     {
       "kind": "fragment",
       "name": "grouped",
-      "source": "index.html:2125",
+      "source": "index.html:2133",
       "facts": {
         "context": "Publication grouping and compound tags"
       },
@@ -2627,7 +2627,7 @@
     {
       "kind": "fragment",
       "name": "related",
-      "source": "index.html:2125",
+      "source": "index.html:2133",
       "facts": {
         "context": "Publication grouping and compound tags"
       },
@@ -2636,7 +2636,7 @@
     {
       "kind": "fragment",
       "name": "synonyms",
-      "source": "index.html:2125",
+      "source": "index.html:2133",
       "facts": {
         "context": "Publication grouping and compound tags"
       },
@@ -2645,7 +2645,7 @@
     {
       "kind": "search_field",
       "name": "pmcid",
-      "source": "index.html:1803",
+      "source": "index.html:1811",
       "facts": {
         "context": "PubMed Central identifier"
       },
@@ -2654,7 +2654,7 @@
     {
       "kind": "field",
       "name": "research",
-      "source": "index.html:3962",
+      "source": "index.html:3970",
       "facts": {
         "context": "Publication and compound evidence"
       },
@@ -2663,7 +2663,7 @@
     {
       "kind": "field",
       "name": "expanded names",
-      "source": "index.html:3501",
+      "source": "index.html:3509",
       "facts": {
         "context": "Compound export"
       },
@@ -2672,7 +2672,7 @@
     {
       "kind": "filter",
       "name": "Has structure",
-      "source": "index.html:3287",
+      "source": "index.html:3295",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2681,7 +2681,7 @@
     {
       "kind": "control",
       "name": "Structure identifiers",
-      "source": "index.html:3680",
+      "source": "index.html:3688",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2690,7 +2690,7 @@
     {
       "kind": "control",
       "name": "Target evidence",
-      "source": "index.html:3691",
+      "source": "index.html:3699",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2699,7 +2699,7 @@
     {
       "kind": "control",
       "name": "Tagged records",
-      "source": "index.html:3523",
+      "source": "index.html:3531",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2708,7 +2708,7 @@
     {
       "kind": "control",
       "name": "Identity unresolved",
-      "source": "index.html:3674",
+      "source": "index.html:3682",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2717,7 +2717,7 @@
     {
       "kind": "control",
       "name": "Identity not reviewed",
-      "source": "index.html:3674",
+      "source": "index.html:3682",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2726,7 +2726,7 @@
     {
       "kind": "control",
       "name": "Paper sources",
-      "source": "index.html:3714",
+      "source": "index.html:3722",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2735,7 +2735,7 @@
     {
       "kind": "control",
       "name": "Paper topic",
-      "source": "index.html:3708",
+      "source": "index.html:3716",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2744,7 +2744,7 @@
     {
       "kind": "field",
       "name": "exact_tag",
-      "source": "index.html:3486",
+      "source": "index.html:3494",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2753,7 +2753,7 @@
     {
       "kind": "field",
       "name": "expanded_tag",
-      "source": "index.html:3486",
+      "source": "index.html:3494",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2762,7 +2762,7 @@
     {
       "kind": "field",
       "name": "keyword_only",
-      "source": "index.html:3486",
+      "source": "index.html:3494",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2771,7 +2771,7 @@
     {
       "kind": "field",
       "name": "manifest.associations",
-      "source": "index.html:3503",
+      "source": "index.html:3511",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2780,7 +2780,7 @@
     {
       "kind": "field",
       "name": "compound.profile",
-      "source": "index.html:3496",
+      "source": "index.html:3504",
       "facts": {
         "context": "Compound profiles"
       },
@@ -2789,7 +2789,7 @@
     {
       "kind": "storage",
       "name": "IndexedDB",
-      "source": "index.html:2422",
+      "source": "index.html:2430",
       "facts": {
         "context": "Version 2 browser storage"
       },
@@ -2798,7 +2798,7 @@
     {
       "kind": "storage",
       "name": "nootopics.reading.v2",
-      "source": "index.html:2407",
+      "source": "index.html:2415",
       "facts": {
         "context": "Version 2 browser storage"
       },
@@ -2807,7 +2807,7 @@
     {
       "kind": "storage",
       "name": "snapshots",
-      "source": "index.html:2429",
+      "source": "index.html:2437",
       "facts": {
         "context": "Version 2 browser storage"
       },
@@ -2816,7 +2816,7 @@
     {
       "kind": "field",
       "name": "items",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2825,7 +2825,7 @@
     {
       "kind": "field",
       "name": "ref",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2834,7 +2834,7 @@
     {
       "kind": "field",
       "name": "type",
-      "source": "index.html:1265",
+      "source": "index.html:1273",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2843,7 +2843,7 @@
     {
       "kind": "field",
       "name": "id",
-      "source": "index.html:1265",
+      "source": "index.html:1273",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2852,7 +2852,7 @@
     {
       "kind": "field",
       "name": "query",
-      "source": "index.html:1265",
+      "source": "index.html:1273",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2861,7 +2861,7 @@
     {
       "kind": "field",
       "name": "tags",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2870,7 +2870,7 @@
     {
       "kind": "field",
       "name": "status",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2879,7 +2879,7 @@
     {
       "kind": "field",
       "name": "queue",
-      "source": "index.html:1247",
+      "source": "index.html:1255",
       "facts": {
         "context": "Version 2 backup"
       },
@@ -2888,7 +2888,7 @@
     {
       "kind": "control",
       "name": "Save link",
-      "source": "index.html:3025",
+      "source": "index.html:3033",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2897,7 +2897,7 @@
     {
       "kind": "control",
       "name": "Save thread",
-      "source": "index.html:3025",
+      "source": "index.html:3033",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2906,7 +2906,7 @@
     {
       "kind": "control",
       "name": "Save message",
-      "source": "index.html:3025",
+      "source": "index.html:3033",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2915,7 +2915,7 @@
     {
       "kind": "control",
       "name": "Save compound",
-      "source": "index.html:3025",
+      "source": "index.html:3033",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2924,7 +2924,7 @@
     {
       "kind": "control",
       "name": "Save search",
-      "source": "index.html:3036",
+      "source": "index.html:3044",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2933,7 +2933,7 @@
     {
       "kind": "control",
       "name": "All items",
-      "source": "index.html:2929",
+      "source": "index.html:2937",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2942,7 +2942,7 @@
     {
       "kind": "control",
       "name": "Reading queue",
-      "source": "index.html:3143",
+      "source": "index.html:3151",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2951,7 +2951,7 @@
     {
       "kind": "control",
       "name": "Unavailable",
-      "source": "index.html:3144",
+      "source": "index.html:3152",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2960,7 +2960,7 @@
     {
       "kind": "control",
       "name": "In reading queue",
-      "source": "index.html:2952",
+      "source": "index.html:2960",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2969,7 +2969,7 @@
     {
       "kind": "control",
       "name": "Reading status",
-      "source": "index.html:2950",
+      "source": "index.html:2958",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2978,7 +2978,7 @@
     {
       "kind": "control",
       "name": "Unread",
-      "source": "index.html:1209",
+      "source": "index.html:1217",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2987,7 +2987,7 @@
     {
       "kind": "control",
       "name": "Reading",
-      "source": "index.html:1209",
+      "source": "index.html:1217",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -2996,7 +2996,7 @@
     {
       "kind": "control",
       "name": "Read",
-      "source": "index.html:1209",
+      "source": "index.html:1217",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3005,7 +3005,7 @@
     {
       "kind": "control",
       "name": "Tags",
-      "source": "index.html:2953",
+      "source": "index.html:2961",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3014,7 +3014,7 @@
     {
       "kind": "control",
       "name": "Item type",
-      "source": "index.html:3172",
+      "source": "index.html:3180",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3023,7 +3023,7 @@
     {
       "kind": "control",
       "name": "All tags",
-      "source": "index.html:3174",
+      "source": "index.html:3182",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3032,7 +3032,7 @@
     {
       "kind": "control",
       "name": "Add to queue",
-      "source": "index.html:3222",
+      "source": "index.html:3230",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3041,7 +3041,7 @@
     {
       "kind": "control",
       "name": "Remove from queue",
-      "source": "index.html:3222",
+      "source": "index.html:3230",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3050,7 +3050,7 @@
     {
       "kind": "control",
       "name": "Move up",
-      "source": "index.html:3223",
+      "source": "index.html:3231",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3059,7 +3059,7 @@
     {
       "kind": "control",
       "name": "Move down",
-      "source": "index.html:3223",
+      "source": "index.html:3231",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3068,7 +3068,7 @@
     {
       "kind": "control",
       "name": "Recently saved",
-      "source": "index.html:2763",
+      "source": "index.html:2771",
       "facts": {
         "context": "Organizing Saved"
       },
@@ -3077,7 +3077,7 @@
     {
       "kind": "control",
       "name": "Back up original",
-      "source": "index.html:2802",
+      "source": "index.html:2810",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3086,7 +3086,7 @@
     {
       "kind": "control",
       "name": "Upgrade Saved",
-      "source": "index.html:2801",
+      "source": "index.html:2809",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3095,7 +3095,7 @@
     {
       "kind": "control",
       "name": "Upgrade and save",
-      "source": "index.html:2867",
+      "source": "index.html:2875",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3104,7 +3104,7 @@
     {
       "kind": "control",
       "name": "Retry storage",
-      "source": "index.html:2799",
+      "source": "index.html:2807",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3113,7 +3113,7 @@
     {
       "kind": "control",
       "name": "Download previous v1 data",
-      "source": "index.html:3054",
+      "source": "index.html:3062",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3122,7 +3122,7 @@
     {
       "kind": "control",
       "name": "Export collection",
-      "source": "index.html:3149",
+      "source": "index.html:3157",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3131,7 +3131,7 @@
     {
       "kind": "control",
       "name": "Download collection",
-      "source": "index.html:3055",
+      "source": "index.html:3063",
       "facts": {
         "context": "Private data transfer or recovery"
       },
@@ -3140,7 +3140,7 @@
     {
       "kind": "error",
       "name": "Browser storage is unavailable. Saved may be incomplete. Enable storage and retry.",
-      "source": "index.html:2797",
+      "source": "index.html:2805",
       "facts": {
         "context": "Check storage permissions and select **Retry storage**. Back up before closing."
       },
@@ -3149,7 +3149,7 @@
     {
       "kind": "error",
       "name": "Your reading queue is empty",
-      "source": "index.html:3252",
+      "source": "index.html:3260",
       "facts": {
         "context": "Choose **Add to queue** on a saved item."
       },
@@ -3158,7 +3158,7 @@
     {
       "kind": "error",
       "name": "Unavailable in this copy",
-      "source": "index.html:2949",
+      "source": "index.html:2957",
       "facts": {
         "context": "Keep a backup and try another reader snapshot."
       },
@@ -3167,7 +3167,7 @@
     {
       "kind": "error",
       "name": "Use up to 80 characters per tag.",
-      "source": "index.html:2969",
+      "source": "index.html:2977",
       "facts": {
         "context": "Shorten the tag and separate tags with commas."
       },
@@ -3176,7 +3176,7 @@
     {
       "kind": "error",
       "name": "Could not verify these changes. Your library is unchanged.",
-      "source": "index.html:2862",
+      "source": "index.html:2870",
       "facts": {
         "context": "Check the item fields and keep a separate backup."
       },
@@ -3185,7 +3185,7 @@
     {
       "kind": "error",
       "name": "Please wait for Saved to finish writing.",
-      "source": "index.html:2856",
+      "source": "index.html:2864",
       "facts": {
         "context": "Retry after the previous change finishes."
       },
@@ -3194,7 +3194,7 @@
     {
       "kind": "fragment",
       "name": "added",
-      "source": "index.html:2763",
+      "source": "index.html:2771",
       "facts": {
         "context": "Saved sort order"
       },
@@ -3203,7 +3203,7 @@
     {
       "kind": "control",
       "name": "Recover your saved items",
-      "source": "index.html:3063",
+      "source": "index.html:3071",
       "facts": {
         "context": "Hosted Saved and Import"
       },
@@ -3212,7 +3212,7 @@
     {
       "kind": "control",
       "name": "Install MCP",
-      "source": "index.html:3863",
+      "source": "index.html:3871",
       "facts": {
         "context": "Local MCP installer"
       },
@@ -3221,24 +3221,6 @@
     {
       "kind": "control",
       "name": "Download .mcpb",
-      "source": "index.html:3806",
-      "facts": {
-        "context": "Local MCP installer"
-      },
-      "doc_anchor": "how-to/install-mcp.md"
-    },
-    {
-      "kind": "control",
-      "name": "Download ZIP",
-      "source": "index.html:3806",
-      "facts": {
-        "context": "Local MCP installer"
-      },
-      "doc_anchor": "how-to/install-mcp.md"
-    },
-    {
-      "kind": "control",
-      "name": "Copy setup command",
       "source": "index.html:3814",
       "facts": {
         "context": "Local MCP installer"
@@ -3247,8 +3229,26 @@
     },
     {
       "kind": "control",
+      "name": "Download ZIP",
+      "source": "index.html:3814",
+      "facts": {
+        "context": "Local MCP installer"
+      },
+      "doc_anchor": "how-to/install-mcp.md"
+    },
+    {
+      "kind": "control",
+      "name": "Copy setup command",
+      "source": "index.html:3822",
+      "facts": {
+        "context": "Local MCP installer"
+      },
+      "doc_anchor": "how-to/install-mcp.md"
+    },
+    {
+      "kind": "control",
       "name": "Automatically update library data",
-      "source": "index.html:3839",
+      "source": "index.html:3847",
       "facts": {
         "context": "Local MCP installer"
       },
@@ -3257,11 +3257,20 @@
     {
       "kind": "control",
       "name": "Reviewed summaries",
-      "source": "index.html:1160",
+      "source": "index.html:1167",
       "facts": {
         "context": "Reader navigation and dialogs"
       },
       "doc_anchor": "reference/reader.md#reviewed-summaries"
+    },
+    {
+      "kind": "control",
+      "name": "Donate",
+      "source": "index.html:1171",
+      "facts": {
+        "context": "Opens the library’s PayPal page in a new tab"
+      },
+      "doc_anchor": "reference/reader.md#navigation"
     }
   ]
 }
