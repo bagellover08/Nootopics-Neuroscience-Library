@@ -2,7 +2,7 @@
 title: "Quick Start"
 description: "Find a paper and see where the community discussed it without leaving the archive."
 type: quickstart
-applies_to: "offline-3e446749a2ed"
+applies_to: "offline-b7ddce429401"
 last_verified: 2026-12-26
 ---
 

@@ -1,10 +1,10 @@
 product: NooTopics Library (Member archive)
-version_documented: "offline-3e446749a2ed"
+version_documented: "offline-b7ddce429401"
 commit: null
 dataset_source_commit: null
 dataset_sha256: f5a5e8354cb5f09f0a702dcaa73d9e809640b82ee03abef761c9daa0143380ad
 snapshot_date: "2026-12-23"
-html_sha256: 3e446749a2ed320872b80a261c007e201474f86d0eafad3257b18591aca8ca1b
+html_sha256: b7ddce429401a9cea7980b2b7ff9046c486172860856dd069706212fe48c4f01
 one_sentence: Readers search shared papers, links and member discussions in a standalone browser archive.
 audiences: [reader, contributor]
 platforms: [JavaScript-enabled browser; minimum versions unspecified]

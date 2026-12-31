@@ -2,7 +2,7 @@
 title: "Find papers by keyword or tag"
 description: "Use the Papers section to distinguish text matches from assigned compound labels."
 type: how-to
-applies_to: "offline-3e446749a2ed"
+applies_to: "offline-b7ddce429401"
 last_verified: null
 ---
 

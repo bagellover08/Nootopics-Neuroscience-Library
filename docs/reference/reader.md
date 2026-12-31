@@ -2,7 +2,7 @@
 title: "Reader controls and search"
 description: "The Member archive searches the current section, not the entire file at once."
 type: reference
-applies_to: "offline-3e446749a2ed"
+applies_to: "offline-b7ddce429401"
 last_verified: null
 ---
 
@@ -22,7 +22,7 @@ Plain words match substrings, ignoring case and combining marks. Each word must 
 
 ## Advanced search
 
-Type directly in **Search library** or open **Advanced search**. The field shortcuts insert a field name at the cursor. Choose **Apply search** to run the query. **Clear filters** in this dialog clears its extra filters while keeping the terms. **Treat operators and quotes as plain text** restores whitespace-based matching for literal searches.
+Type directly in **Search library** or open **Advanced search**. The field shortcuts insert a field name at the cursor. Choose **Apply search** to run the query. Select the active query below the main search box to edit it. From Compounds or Topics, Advanced search searches Research papers. **Clear filters** in this dialog clears its extra filters while keeping the terms. **Treat operators and quotes as plain text** restores whitespace-based matching for literal searches.
 
 | Example | Meaning |
 |---|---|
